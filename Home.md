@@ -16,7 +16,6 @@ WIKIDOC CONFIG -->
 <head>
 <STYLE type='text/css'>
 	html { font-family: Verdana, Geneva, sans-serif; font-size: 13px; }
-	.covertitle { padding-top: 40%; text-align: right; font-size: 40px; }
 	.generated { font-size: 12px; }
 
 	table { border-collapse: collapse;  margin: 1em auto 1em auto; width: 90%;}
@@ -65,13 +64,13 @@ WIKIDOC HTMLFOOT -->
 <!-- WIKIDOC COVER
 <div class='covertitle'>
     <h1 align="center">
-        Projet CSC4102 : « Suivi d’activité de projet »
+        Projet CSC4102 : &laquo; Suivi d&apos;activit&eacute; de projet &raquo;
     </h1>
     <p align="center">
-        Guillemet Samuel, Safon Clément
+        Guillemet Samuel, Safon Cl&eacute;ment
         <br>
         <br>
-        Année 2022-2023 - 1er février 2023
+        Ann&eacute;e 2022-2023 - 1er f&eacute;vrier 2023
     </p>
 </div>
 WIKIDOC COVER -->
@@ -147,7 +146,7 @@ WIKIDOC TOCXSL -->
 
 <p align="center" class="wiki_only">
     <h1 align="center">
-        Projet CSC4102 : « Suivi d’activité de projet »
+        Projet CSC4102 : « Suivi d’activité de projet » oui
     </h1>
     <p align="center">
         Guillemet Samuel, Safon Clément
