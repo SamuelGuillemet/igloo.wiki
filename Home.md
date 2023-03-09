@@ -144,3 +144,15 @@ WIKIDOC COVER -->
 WIKIDOC TOCXSL -->
 
 <!-- end of config section -->
+
+<p align="center" class="wiki_only">
+    <h1>
+        Projet CSC4102 : « Suivi d’activité de projet »
+    </h1>
+    <p>
+        Guillemet Samuel, Safon Clément
+        <br>
+        <br>
+        Année 2022-2023 - 1er février 2023
+    </p>
+</p>
