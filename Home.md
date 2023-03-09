@@ -146,7 +146,7 @@ WIKIDOC TOCXSL -->
 
 <p align="center" class="wiki_only">
     <h1 align="center">
-        Projet CSC4102 : « Suivi d’activité de projet » oui
+        Projet CSC4102 : « Suivi d’activité de projet »
     </h1>
     <p align="center">
         Guillemet Samuel, Safon Clément
