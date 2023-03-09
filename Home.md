@@ -146,10 +146,10 @@ WIKIDOC TOCXSL -->
 <!-- end of config section -->
 
 <p align="center" class="wiki_only">
-    <h1>
+    <h1 align="center">
         Projet CSC4102 : « Suivi d’activité de projet »
     </h1>
-    <p>
+    <p align="center">
         Guillemet Samuel, Safon Clément
         <br>
         <br>
