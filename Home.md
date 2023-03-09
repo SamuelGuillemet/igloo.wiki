@@ -23,12 +23,14 @@ WIKIDOC CONFIG -->
 
 	tr td:first-child { border-right: 1px solid #ccc; width: 2.5cm !important;  }
 	tr.topborder td { border-top: 1px solid #ccc; }
-	table tr:first-child { background-color: #ddd; }
-	table td { font-family: Verdana,Geneva,sans-serif; font-size: 8pt; vertical-align: top; padding: 5px; }
+
+    th {border: 1px solid #ccc; background-color: #eee;}
+	table td { font-family: Verdana,Geneva,sans-serif; font-size: 8pt; vertical-align: top; padding: 5px; border: 1px solid #ccc;}
 
 	h1 { page-break-before: always; font-size: 26.6px; }
 	h2 { margin-top: 3ex; font-size: 20px; }
-	h3 { margin-top: 3ex; 13.3px}
+	h3 { margin-top: 5ex; font-size: 16px; }
+  h4 { margin-top: 2ex; font-size: 12px; }
 
 	table.datafifo td, table.combinedtime td { border:1px solid grey; text-align: center;}
 	table.datafifo td:first-child { text-align: left; }

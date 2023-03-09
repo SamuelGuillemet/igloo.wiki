@@ -9,12 +9,14 @@
 
 	tr td:first-child { border-right: 1px solid #ccc; width: 2.5cm !important;  }
 	tr.topborder td { border-top: 1px solid #ccc; }
-	table tr:first-child { background-color: #ddd; }
-	table td { font-family: Verdana,Geneva,sans-serif; font-size: 8pt; vertical-align: top; padding: 5px; }
+
+    th {border: 1px solid #ccc; background-color: #eee;}
+	table td { font-family: Verdana,Geneva,sans-serif; font-size: 8pt; vertical-align: top; padding: 5px; border: 1px solid #ccc;}
 
 	h1 { page-break-before: always; font-size: 26.6px; }
 	h2 { margin-top: 3ex; font-size: 20px; }
-	h3 { margin-top: 3ex; 13.3px}
+	h3 { margin-top: 5ex; font-size: 16px; }
+  h4 { margin-top: 2ex; font-size: 12px; }
 
 	table.datafifo td, table.combinedtime td { border:1px solid grey; text-align: center;}
 	table.datafifo td:first-child { text-align: left; }
@@ -66,12 +68,14 @@ WIKIDOC CONFIG -->
 
     tr td:first-child { border-right: 1px solid #ccc; width: 2.5cm !important;  }
     tr.topborder td { border-top: 1px solid #ccc; }
-    table tr:first-child { background-color: #ddd; }
-    table td { font-family: Verdana,Geneva,sans-serif; font-size: 8pt; vertical-align: top; padding: 5px; }
+
+    th {border: 1px solid #ccc; background-color: #eee;}
+    table td { font-family: Verdana,Geneva,sans-serif; font-size: 8pt; vertical-align: top; padding: 5px; border: 1px solid #ccc;}
 
     h1 { page-break-before: always; font-size: 26.6px; }
     h2 { margin-top: 3ex; font-size: 20px; }
-    h3 { margin-top: 3ex; 13.3px}
+    h3 { margin-top: 5ex; font-size: 16px; }
+  h4 { margin-top: 2ex; font-size: 12px; }
 
     table.datafifo td, table.combinedtime td { border:1px solid grey; text-align: center;}
     table.datafifo td:first-child { text-align: left; }
@@ -198,8 +202,7 @@ WIKIDOC TOCXSL -->
         Ann&eacute;e 2022-2023 - 1er f&eacute;vrier 2023
     </p>
 </div>
-<h1>1 Specification</h1>
-
+<h1 id="specification">Specification</h1>
 <div class="wiki_only">
     <p>
         Vous trouverez ci-dessous la liste des documents de sp&eacute;cifications du projet.
@@ -247,4 +250,525 @@ WIKIDOC TOCXSL -->
 
 <div class="breakafter"></div>
 <h2 id="12-priorit&eacute;s-et-pr&eacute;conditions-et-postconditions-des-cas-dutilisation">1.2 Priorit&eacute;s, et pr&eacute;conditions et postconditions des cas d&rsquo;utilisation</h2>
+<h3 id="cr&eacute;er-un-d&eacute;veloppeur"><strong>Cr&eacute;er un d&eacute;veloppeur</strong></h3>
+<blockquote>
+<p>Priorit&eacute; : 1</p>
+</blockquote>
+<h4 id="pr&eacute;conditions">Pr&eacute;conditions:</h4>
+<ul>
+<li>nom fourni non null et non vide</li>
+<li>prenom fourni non null et non vide</li>
+<li>alias fourni non null et non vide</li>
+<li>alias unique</li>
+</ul>
+<h4 id="postconditions">Postconditions:</h4>
+<ul>
+<li>Cr&eacute;ation d'un d&eacute;veloppeur</li>
+</ul>
+<h3 id="cr&eacute;er-une-activit&eacute;"><strong>Cr&eacute;er une activit&eacute;</strong></h3>
+<blockquote>
+<p>Priorit&eacute; : 1</p>
+</blockquote>
+<h4 id="pr&eacute;conditions-1">Pr&eacute;conditions:</h4>
+<ul>
+<li>nom fourni non null et non vide</li>
+<li>id fourni non null et non vide</li>
+<li>id unique</li>
+</ul>
+<h4 id="postconditions-1">Postconditions:</h4>
+<ul>
+<li>Cr&eacute;ation d'une activit&eacute;</li>
+</ul>
+<h3 id="cr&eacute;er-une-t&acirc;che"><strong>Cr&eacute;er une t&acirc;che</strong></h3>
+<blockquote>
+<p>Priorit&eacute; : 1</p>
+</blockquote>
+<h4 id="pr&eacute;conditions-2">Pr&eacute;conditions:</h4>
+<ul>
+<li>nom fourni non null et non vide</li>
+<li>id fourni non null et non vide</li>
+<li>activite fournie non null et non vide</li>
+<li>activite existante</li>
+<li>activite active</li>
+<li>id unique</li>
+</ul>
+<h4 id="postconditions-2">Postconditions:</h4>
+<ul>
+<li>Cr&eacute;ation d'une t&acirc;che</li>
+</ul>
+<h3 id="cr&eacute;er-une-p&eacute;riode-de-travail"><strong>Cr&eacute;er une p&eacute;riode de travail</strong></h3>
+<blockquote>
+<p>Priorit&eacute; : 1</p>
+</blockquote>
+<h4 id="pr&eacute;conditions-3">Pr&eacute;conditions:</h4>
+<ul>
+<li>date_de_debut fournie non null et non vide</li>
+<li>date_de_date_de_fin fournie non null et non vide</li>
+<li>date_de_debut &lt; date_de_fin</li>
+<li>t&acirc;che fournie non null et non vide</li>
+<li>t&acirc;che existante</li>
+<li>t&acirc;che active</li>
+<li>d&eacute;veloppeur(s) fourni(s) non null et non vide</li>
+<li>d&eacute;veloppeur(s) existant(s)</li>
+<li>d&eacute;veloppeur(s) actif(s)</li>
+<li>Pas de chevauchement avec une autre p&eacute;riode de travail</li>
+</ul>
+<h4 id="postconditions-3">Postconditions:</h4>
+<ul>
+<li>Cr&eacute;ation d'une p&eacute;riode de travail</li>
+</ul>
+<h1 id="pr&eacute;paration-des-tests-de-validation">Pr&eacute;paration des tests de validation</h1>
+<div class="wiki_only">
+    <p>
+        Vous trouverez ci-dessous la liste des documents de sp&eacute;cifications du projet.
+    </p>
+    <ul>
+    </ul>
+</div>
+<h2 id="21-tables-de-d&eacute;cision-des-tests-de-validation">2.1 Tables de d&eacute;cision des tests de validation</h2>
+<h3 id="cr&eacute;er-un-d&eacute;veloppeur"><strong>Cr&eacute;er un d&eacute;veloppeur</strong></h3>
+<h4 id="table-de-decision">Table de decision:</h4>
+<table>
+<thead>
+<tr class="header">
+<th>Pr&eacute;conditions</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><em>nom fourni</em></td>
+<td>Non</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+</tr>
+<tr class="even">
+<td><em>prenom fourni</em></td>
+<td></td>
+<td>Non</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+</tr>
+<tr class="odd">
+<td><em>alias fourni</em></td>
+<td></td>
+<td></td>
+<td>Non</td>
+<td>Oui</td>
+<td>Oui</td>
+</tr>
+<tr class="even">
+<td><em>alias unique</em></td>
+<td></td>
+<td></td>
+<td></td>
+<td>Non</td>
+<td>Oui</td>
+</tr>
+<tr class="odd">
+<td><strong>Postconditions</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td><em>Cr&eacute;ation d'un d&eacute;veloppeur</em></td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Oui</td>
+</tr>
+<tr class="odd">
+<td><strong>Nombre de tests</strong></td>
+<td>1</td>
+<td>2</td>
+<td>2</td>
+<td>1</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<h4 id="tests-7">Tests <code>7</code></h4>
+<h3 id="cr&eacute;er-une-activit&eacute;"><strong>Cr&eacute;er une activit&eacute;</strong></h3>
+<h4 id="table-de-decision-1">Table de decision:</h4>
+<table>
+<thead>
+<tr class="header">
+<th>Pr&eacute;conditions</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><em>nom fourni</em></td>
+<td>Non</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+</tr>
+<tr class="even">
+<td><em>id fourni</em></td>
+<td></td>
+<td>Non</td>
+<td>Oui</td>
+<td>Oui</td>
+</tr>
+<tr class="odd">
+<td><em>id unique</em></td>
+<td></td>
+<td></td>
+<td>Non</td>
+<td>Oui</td>
+</tr>
+<tr class="even">
+<td><strong>Postconditions</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><em>Cr&eacute;ation d'une activit&eacute;</em></td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Oui</td>
+</tr>
+<tr class="even">
+<td><strong>Nombre de tests</strong></td>
+<td>1</td>
+<td>2</td>
+<td>2</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<h4 id="tests-6">Tests <code>6</code>:</h4>
+<h3 id="cr&eacute;er-une-t&acirc;che"><strong>Cr&eacute;er une t&acirc;che</strong></h3>
+<h4 id="table-de-decision-2">Table de decision:</h4>
+<table>
+<thead>
+<tr class="header">
+<th>Pr&eacute;conditions</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
+<th>7</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><em>nom fourni</em></td>
+<td>Non</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+</tr>
+<tr class="even">
+<td><em>id fourni</em></td>
+<td></td>
+<td>Non</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+</tr>
+<tr class="odd">
+<td><em>activite fournie</em></td>
+<td></td>
+<td></td>
+<td>Non</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+</tr>
+<tr class="even">
+<td><em>activite existante</em></td>
+<td></td>
+<td></td>
+<td></td>
+<td>Non</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+</tr>
+<tr class="odd">
+<td><em>activite active</em></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>Non</td>
+<td>Oui</td>
+<td>Oui</td>
+</tr>
+<tr class="even">
+<td><em>id unique</em></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>Non</td>
+<td>Oui</td>
+</tr>
+<tr class="odd">
+<td><strong>Postconditions</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td><em>Cr&eacute;ation d'une t&acirc;che</em></td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Oui</td>
+</tr>
+<tr class="odd">
+<td><strong>Nombre de tests</strong></td>
+<td>1</td>
+<td>2</td>
+<td>2</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<h4 id="tests-6-1">Tests <code>6</code>:</h4>
+<h3 id="cr&eacute;er-une-p&eacute;riode-de-travail"><strong>Cr&eacute;er une p&eacute;riode de travail</strong></h3>
+<h4 id="table-de-decision-3">Table de decision:</h4>
+<table>
+<thead>
+<tr class="header">
+<th>Pr&eacute;conditions</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
+<th>7</th>
+<th>8</th>
+<th>9</th>
+<th>10</th>
+<th>11</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><em>date_de_debut fourni</em></td>
+<td>Non</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+</tr>
+<tr class="even">
+<td><em>date_de_fin fournie</em></td>
+<td></td>
+<td>Non</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+</tr>
+<tr class="odd">
+<td><em>date_de_debut &lt; date_de_fin</em></td>
+<td></td>
+<td></td>
+<td>Non</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+</tr>
+<tr class="even">
+<td><em>t&acirc;che fournie</em></td>
+<td></td>
+<td></td>
+<td></td>
+<td>Non</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+</tr>
+<tr class="odd">
+<td><em>t&acirc;che existante</em></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>Non</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+</tr>
+<tr class="even">
+<td><em>t&acirc;che active</em></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>Non</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+</tr>
+<tr class="odd">
+<td><em>d&eacute;veloppeur fourni</em></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>Non</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+</tr>
+<tr class="even">
+<td><em>d&eacute;veloppeur existant</em></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>Non</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+</tr>
+<tr class="odd">
+<td><em>d&eacute;veloppeur actif</em></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>Non</td>
+<td>Oui</td>
+<td>Oui</td>
+</tr>
+<tr class="even">
+<td><em>Pas de chevauchement avec une autre p&eacute;riode de travail</em></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>Non</td>
+<td>Oui</td>
+</tr>
+<tr class="odd">
+<td><strong>Postconditions</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td><em>Cr&eacute;ation d'une p&eacute;riode de travail</em></td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Oui</td>
+</tr>
+<tr class="odd">
+<td><strong>Nombre de tests</strong></td>
+<td>1</td>
+<td>2</td>
+<td>2</td>
+<td>1</td>
+<td>2</td>
+<td>1</td>
+<td>1</td>
+<td>2</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<h4 id="tests-15">Tests <code>15</code>:</h4>
 </body></html>

@@ -1,6 +1,4 @@
-<!-- WIKIDOC PDFONLY
-<h1>###_WIKIDOC_TITLE_###</h1>
-WIKIDOC PDFONLY -->
+# Specification
 
 <div class="wiki_only">
     <p>
