@@ -144,7 +144,7 @@ WIKIDOC TOCXSL -->
 
 <!-- end of config section -->
 
-<p align="center" class="wiki_only">
+<div class="wiki_only" align="center">
     <h1 align="center">
         Projet CSC4102 : « Suivi d’activité de projet »
     </h1>
@@ -154,4 +154,4 @@ WIKIDOC TOCXSL -->
         <br>
         Année 2022-2023 - 1er février 2023
     </p>
-</p>
+</div>
