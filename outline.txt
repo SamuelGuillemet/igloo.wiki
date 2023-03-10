@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<outline xmlns="http://wkhtmltopdf.org/outline">
+  <item title="" page="0" link="" backLink=""/>
+  <item title="Table of Contents" page="1" link="__WKANCHOR_1o" backLink="__WKANCHOR_1o">
+    <item title="Table des matières" page="2" link="__WKANCHOR_1q" backLink="__WKANCHOR_1q"/>
+  </item>
+  <item title="" page="2" link="__WKANCHOR_0" backLink="__WKANCHOR_1">
+    <item title="1 Specification" page="3" link="__WKANCHOR_2" backLink="__WKANCHOR_3">
+      <item title="1.1 Diagrammes de cas d’utilisation" page="3" link="__WKANCHOR_4" backLink="__WKANCHOR_5"/>
+      <item title="1.2 Priorités, et préconditions et postconditions des cas d’utilisation" page="5" link="__WKANCHOR_6" backLink="__WKANCHOR_7">
+        <item title="Créer un développeur" page="5" link="__WKANCHOR_8" backLink="__WKANCHOR_9">
+          <item title="Préconditions:" page="5" link="__WKANCHOR_a" backLink="__WKANCHOR_b"/>
+          <item title="Postconditions:" page="5" link="__WKANCHOR_c" backLink="__WKANCHOR_d"/>
+        </item>
+        <item title="Créer une activité" page="5" link="__WKANCHOR_e" backLink="__WKANCHOR_f">
+          <item title="Préconditions:" page="5" link="__WKANCHOR_g" backLink="__WKANCHOR_h"/>
+          <item title="Postconditions:" page="5" link="__WKANCHOR_i" backLink="__WKANCHOR_j"/>
+        </item>
+        <item title="Créer une tâche" page="5" link="__WKANCHOR_k" backLink="__WKANCHOR_l">
+          <item title="Préconditions:" page="5" link="__WKANCHOR_m" backLink="__WKANCHOR_n"/>
+          <item title="Postconditions:" page="5" link="__WKANCHOR_o" backLink="__WKANCHOR_p"/>
+        </item>
+        <item title="Créer une période de travail" page="5" link="__WKANCHOR_q" backLink="__WKANCHOR_r">
+          <item title="Préconditions:" page="5" link="__WKANCHOR_s" backLink="__WKANCHOR_t"/>
+          <item title="Postconditions:" page="5" link="__WKANCHOR_u" backLink="__WKANCHOR_v"/>
+        </item>
+      </item>
+    </item>
+    <item title="2 Préparation des tests de validation" page="6" link="__WKANCHOR_w" backLink="__WKANCHOR_x">
+      <item title="2.1 Tables de décision des tests de validation" page="6" link="__WKANCHOR_y" backLink="__WKANCHOR_z">
+        <item title="Créer un développeur" page="6" link="__WKANCHOR_10" backLink="__WKANCHOR_11">
+          <item title="Table de decision:" page="6" link="__WKANCHOR_12" backLink="__WKANCHOR_13"/>
+          <item title="Tests 7" page="6" link="__WKANCHOR_14" backLink="__WKANCHOR_15"/>
+        </item>
+        <item title="Créer une activité" page="6" link="__WKANCHOR_16" backLink="__WKANCHOR_17">
+          <item title="Table de decision:" page="6" link="__WKANCHOR_18" backLink="__WKANCHOR_19"/>
+          <item title="Tests 6:" page="6" link="__WKANCHOR_1a" backLink="__WKANCHOR_1b"/>
+        </item>
+        <item title="Créer une tâche" page="6" link="__WKANCHOR_1c" backLink="__WKANCHOR_1d">
+          <item title="Table de decision:" page="6" link="__WKANCHOR_1e" backLink="__WKANCHOR_1f"/>
+          <item title="Tests 6:" page="6" link="__WKANCHOR_1g" backLink="__WKANCHOR_1h"/>
+        </item>
+        <item title="Créer une période de travail" page="6" link="__WKANCHOR_1i" backLink="__WKANCHOR_1j">
+          <item title="Table de decision:" page="6" link="__WKANCHOR_1k" backLink="__WKANCHOR_1l"/>
+          <item title="Tests 15:" page="7" link="__WKANCHOR_1m" backLink="__WKANCHOR_1n"/>
+        </item>
+      </item>
+    </item>
+  </item>
+</outline>

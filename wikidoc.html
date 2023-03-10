@@ -18,6 +18,9 @@
 	h3 { margin-top: 5ex; font-size: 16px; }
   h4 { margin-top: 2ex; font-size: 12px; }
 
+  .h3 { font-size: 16px; font-weight: bold; }
+  .h4 { font-size: 12px; font-weight: semi-bold; margin-left: 1ex; text-decoration: underline; }
+
 	table.datafifo td, table.combinedtime td { border:1px solid grey; text-align: center;}
 	table.datafifo td:first-child { text-align: left; }
 	table.datafifo tr:first-child td { font-weight: bold; }
@@ -54,6 +57,7 @@
 --footer-font-size 9
 --footer-spacing 10
 --footer-right [page]
+--outline-depth 2
 WIKIDOC CONFIG -->
 
 <!-- WIKIDOC HTMLHEAD
@@ -76,6 +80,9 @@ WIKIDOC CONFIG -->
     h2 { margin-top: 3ex; font-size: 20px; }
     h3 { margin-top: 5ex; font-size: 16px; }
   h4 { margin-top: 2ex; font-size: 12px; }
+
+  .h3 { font-size: 16px; font-weight: bold; }
+  .h4 { font-size: 12px; font-weight: semi-bold; margin-left: 1ex; text-decoration: underline; }
 
     table.datafifo td, table.combinedtime td { border:1px solid grey; text-align: center;}
     table.datafifo td:first-child { text-align: left; }
@@ -142,11 +149,10 @@ WIKIDOC COVER -->
             font-size: 26.6px;
             font-family: verdana;
           }
-          div {border-bottom: 1px dashed rgb(200,200,200);}
           span {float: right;}
           li {list-style: none;}
           ul {
-            font-size: 13px;
+            font-size: 16px;
             font-family: verdana;
           }
           ul ul {font-size: 85%; }
@@ -154,19 +160,19 @@ WIKIDOC COVER -->
           ul ul {padding-left: 1em;}
           a {text-decoration:none; color: black;}
           ul.toplevel li { margin-bottom: 1em;  }
-          ul.sublevels li { margin-bottom: 0em;  }
+          ul.sublevels li { margin-bottom: 0.25em;  }
           ul li:last-child { margin-bottom: 1em; }
         </style>
       </head>
       <body>
-        <h1>Contents</h1>
+        <h1>Table des mati&egrave;res</h1>
         <ul class="toplevel"><xsl:apply-templates select="outline:item/outline:item"/></ul>
       </body>
     </html>
   </xsl:template>
   <xsl:template match="outline:item">
      <li>
-      <xsl:if test="(@title!='') and (@title!='Contents')">
+      <xsl:if test="(@title!='') and (@title!='Table des mati&egrave;res')">
         <div>
           <a>
             <xsl:if test="@link">
@@ -187,6 +193,7 @@ WIKIDOC COVER -->
     </li>
   </xsl:template>
 </xsl:stylesheet>
+
 WIKIDOC TOCXSL -->
 
 <!-- end of config section -->
@@ -202,7 +209,7 @@ WIKIDOC TOCXSL -->
         Ann&eacute;e 2022-2023 - 1er f&eacute;vrier 2023
     </p>
 </div>
-<h1 id="specification">Specification</h1>
+<h1 id="1-specification">1 Specification</h1>
 <div class="wiki_only">
     <p>
         Vous trouverez ci-dessous la liste des documents de sp&eacute;cifications du projet.
@@ -250,40 +257,48 @@ WIKIDOC TOCXSL -->
 
 <div class="breakafter"></div>
 <h2 id="12-priorit&eacute;s-et-pr&eacute;conditions-et-postconditions-des-cas-dutilisation">1.2 Priorit&eacute;s, et pr&eacute;conditions et postconditions des cas d&rsquo;utilisation</h2>
-<h3 id="cr&eacute;er-un-d&eacute;veloppeur"><strong>Cr&eacute;er un d&eacute;veloppeur</strong></h3>
+<p class="h3">Cr&eacute;er un d&eacute;veloppeur</p>
+
 <blockquote>
 <p>Priorit&eacute; : 1</p>
 </blockquote>
-<h4 id="pr&eacute;conditions">Pr&eacute;conditions:</h4>
+<p class="h4"> Pr&eacute;conditions: </p></p>
+
 <ul>
 <li>nom fourni non null et non vide</li>
 <li>prenom fourni non null et non vide</li>
 <li>alias fourni non null et non vide</li>
 <li>alias unique</li>
 </ul>
-<h4 id="postconditions">Postconditions:</h4>
+<p class="h4"> Postconditions:</p>
+
 <ul>
 <li>Cr&eacute;ation d'un d&eacute;veloppeur</li>
 </ul>
-<h3 id="cr&eacute;er-une-activit&eacute;"><strong>Cr&eacute;er une activit&eacute;</strong></h3>
+<p class="h3">Cr&eacute;er une activit&eacute;</p>
+
 <blockquote>
 <p>Priorit&eacute; : 1</p>
 </blockquote>
-<h4 id="pr&eacute;conditions-1">Pr&eacute;conditions:</h4>
+<p class="h4"> Pr&eacute;conditions:</p>
+
 <ul>
 <li>nom fourni non null et non vide</li>
 <li>id fourni non null et non vide</li>
 <li>id unique</li>
 </ul>
-<h4 id="postconditions-1">Postconditions:</h4>
+<p class="h4"> Postconditions:</p>
+
 <ul>
 <li>Cr&eacute;ation d'une activit&eacute;</li>
 </ul>
-<h3 id="cr&eacute;er-une-t&acirc;che"><strong>Cr&eacute;er une t&acirc;che</strong></h3>
+<p class="h3">Cr&eacute;er une t&acirc;che</p>
+
 <blockquote>
 <p>Priorit&eacute; : 1</p>
 </blockquote>
-<h4 id="pr&eacute;conditions-2">Pr&eacute;conditions:</h4>
+<p class="h4"> Pr&eacute;conditions:</p>
+
 <ul>
 <li>nom fourni non null et non vide</li>
 <li>id fourni non null et non vide</li>
@@ -292,15 +307,18 @@ WIKIDOC TOCXSL -->
 <li>activite active</li>
 <li>id unique</li>
 </ul>
-<h4 id="postconditions-2">Postconditions:</h4>
+<p class="h4"> Postconditions:</p>
+
 <ul>
 <li>Cr&eacute;ation d'une t&acirc;che</li>
 </ul>
-<h3 id="cr&eacute;er-une-p&eacute;riode-de-travail"><strong>Cr&eacute;er une p&eacute;riode de travail</strong></h3>
+<p class="h3">Cr&eacute;er une p&eacute;riode de travail</p>
+
 <blockquote>
 <p>Priorit&eacute; : 1</p>
 </blockquote>
-<h4 id="pr&eacute;conditions-3">Pr&eacute;conditions:</h4>
+<p class="h4"> Pr&eacute;conditions:</p>
+
 <ul>
 <li>date_de_debut fournie non null et non vide</li>
 <li>date_de_date_de_fin fournie non null et non vide</li>
@@ -313,11 +331,12 @@ WIKIDOC TOCXSL -->
 <li>d&eacute;veloppeur(s) actif(s)</li>
 <li>Pas de chevauchement avec une autre p&eacute;riode de travail</li>
 </ul>
-<h4 id="postconditions-3">Postconditions:</h4>
+<p class="h4"> Postconditions:</p>
+
 <ul>
 <li>Cr&eacute;ation d'une p&eacute;riode de travail</li>
 </ul>
-<h1 id="pr&eacute;paration-des-tests-de-validation">Pr&eacute;paration des tests de validation</h1>
+<h1 id="2-pr&eacute;paration-des-tests-de-validation">2 Pr&eacute;paration des tests de validation</h1>
 <div class="wiki_only">
     <p>
         Vous trouverez ci-dessous la liste des documents de sp&eacute;cifications du projet.
@@ -326,8 +345,10 @@ WIKIDOC TOCXSL -->
     </ul>
 </div>
 <h2 id="21-tables-de-d&eacute;cision-des-tests-de-validation">2.1 Tables de d&eacute;cision des tests de validation</h2>
-<h3 id="cr&eacute;er-un-d&eacute;veloppeur"><strong>Cr&eacute;er un d&eacute;veloppeur</strong></h3>
-<h4 id="table-de-decision">Table de decision:</h4>
+<p class="h3">Cr&eacute;er un d&eacute;veloppeur</p>
+
+<p class="h4">Table de decision: </p>
+
 <table>
 <thead>
 <tr class="header">
@@ -373,7 +394,7 @@ WIKIDOC TOCXSL -->
 <td>Oui</td>
 </tr>
 <tr class="odd">
-<td><strong>Postconditions</strong></td>
+<td></p>Postconditions</p></td>
 <td></td>
 <td></td>
 <td></td>
@@ -389,7 +410,7 @@ WIKIDOC TOCXSL -->
 <td>Oui</td>
 </tr>
 <tr class="odd">
-<td><strong>Nombre de tests</strong></td>
+<td></p>Nombre de tests</p></td>
 <td>1</td>
 <td>2</td>
 <td>2</td>
@@ -398,9 +419,11 @@ WIKIDOC TOCXSL -->
 </tr>
 </tbody>
 </table>
-<h4 id="tests-7">Tests <code>7</code></h4>
-<h3 id="cr&eacute;er-une-activit&eacute;"><strong>Cr&eacute;er une activit&eacute;</strong></h3>
-<h4 id="table-de-decision-1">Table de decision:</h4>
+<p>Tests <code>7</code></p>
+<p class="h3">Cr&eacute;er une activit&eacute;</p>
+
+<p class="h4">Table de decision: </p>
+
 <table>
 <thead>
 <tr class="header">
@@ -434,7 +457,7 @@ WIKIDOC TOCXSL -->
 <td>Oui</td>
 </tr>
 <tr class="even">
-<td><strong>Postconditions</strong></td>
+<td></p>Postconditions</p></td>
 <td></td>
 <td></td>
 <td></td>
@@ -448,7 +471,7 @@ WIKIDOC TOCXSL -->
 <td>Oui</td>
 </tr>
 <tr class="even">
-<td><strong>Nombre de tests</strong></td>
+<td></p>Nombre de tests</p></td>
 <td>1</td>
 <td>2</td>
 <td>2</td>
@@ -456,9 +479,11 @@ WIKIDOC TOCXSL -->
 </tr>
 </tbody>
 </table>
-<h4 id="tests-6">Tests <code>6</code>:</h4>
-<h3 id="cr&eacute;er-une-t&acirc;che"><strong>Cr&eacute;er une t&acirc;che</strong></h3>
-<h4 id="table-de-decision-2">Table de decision:</h4>
+<p>Tests <code>6</code>:</p>
+<p class="h3">Cr&eacute;er une t&acirc;che</p>
+
+<p class="h4">Table de decision: </p>
+
 <table>
 <thead>
 <tr class="header">
@@ -534,7 +559,7 @@ WIKIDOC TOCXSL -->
 <td>Oui</td>
 </tr>
 <tr class="odd">
-<td><strong>Postconditions</strong></td>
+<td></p>Postconditions</p></td>
 <td></td>
 <td></td>
 <td></td>
@@ -554,7 +579,7 @@ WIKIDOC TOCXSL -->
 <td>Oui</td>
 </tr>
 <tr class="odd">
-<td><strong>Nombre de tests</strong></td>
+<td></p>Nombre de tests</p></td>
 <td>1</td>
 <td>2</td>
 <td>2</td>
@@ -565,9 +590,11 @@ WIKIDOC TOCXSL -->
 </tr>
 </tbody>
 </table>
-<h4 id="tests-6-1">Tests <code>6</code>:</h4>
-<h3 id="cr&eacute;er-une-p&eacute;riode-de-travail"><strong>Cr&eacute;er une p&eacute;riode de travail</strong></h3>
-<h4 id="table-de-decision-3">Table de decision:</h4>
+<p>Tests <code>6</code>:</p>
+<p class="h3">Cr&eacute;er une p&eacute;riode de travail</p>
+
+<p class="h4">Table de decision: </p>
+
 <table>
 <thead>
 <tr class="header">
@@ -727,7 +754,7 @@ WIKIDOC TOCXSL -->
 <td>Oui</td>
 </tr>
 <tr class="odd">
-<td><strong>Postconditions</strong></td>
+<td></p>Postconditions</p></td>
 <td></td>
 <td></td>
 <td></td>
@@ -755,7 +782,7 @@ WIKIDOC TOCXSL -->
 <td>Oui</td>
 </tr>
 <tr class="odd">
-<td><strong>Nombre de tests</strong></td>
+<td></p>Nombre de tests</p></td>
 <td>1</td>
 <td>2</td>
 <td>2</td>
@@ -770,5 +797,5 @@ WIKIDOC TOCXSL -->
 </tr>
 </tbody>
 </table>
-<h4 id="tests-15">Tests <code>15</code>:</h4>
+<p>Tests <code>15</code>:</p>
 </body></html>

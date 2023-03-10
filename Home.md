@@ -9,6 +9,7 @@
 --footer-font-size 9
 --footer-spacing 10
 --footer-right [page]
+--outline-depth 2
 WIKIDOC CONFIG -->
 
 <!-- WIKIDOC HTMLHEAD
@@ -31,6 +32,9 @@ WIKIDOC CONFIG -->
 	h2 { margin-top: 3ex; font-size: 20px; }
 	h3 { margin-top: 5ex; font-size: 16px; }
   h4 { margin-top: 2ex; font-size: 12px; }
+
+  .h3 { font-size: 16px; font-weight: bold; }
+  .h4 { font-size: 12px; font-weight: semi-bold; margin-left: 1ex; text-decoration: underline; }
 
 	table.datafifo td, table.combinedtime td { border:1px solid grey; text-align: center;}
 	table.datafifo td:first-child { text-align: left; }
@@ -97,11 +101,10 @@ WIKIDOC COVER -->
             font-size: 26.6px;
             font-family: verdana;
           }
-          div {border-bottom: 1px dashed rgb(200,200,200);}
           span {float: right;}
           li {list-style: none;}
           ul {
-            font-size: 13px;
+            font-size: 16px;
             font-family: verdana;
           }
           ul ul {font-size: 85%; }
@@ -109,19 +112,19 @@ WIKIDOC COVER -->
           ul ul {padding-left: 1em;}
           a {text-decoration:none; color: black;}
           ul.toplevel li { margin-bottom: 1em;  }
-          ul.sublevels li { margin-bottom: 0em;  }
+          ul.sublevels li { margin-bottom: 0.25em;  }
           ul li:last-child { margin-bottom: 1em; }
         </style>
       </head>
       <body>
-        <h1>Contents</h1>
+        <h1>Table des matières</h1>
         <ul class="toplevel"><xsl:apply-templates select="outline:item/outline:item"/></ul>
       </body>
     </html>
   </xsl:template>
   <xsl:template match="outline:item">
      <li>
-      <xsl:if test="(@title!='') and (@title!='Contents')">
+      <xsl:if test="(@title!='') and (@title!='Table des matières')">
         <div>
           <a>
             <xsl:if test="@link">
@@ -142,6 +145,7 @@ WIKIDOC COVER -->
     </li>
   </xsl:template>
 </xsl:stylesheet>
+
 WIKIDOC TOCXSL -->
 
 <!-- end of config section -->
