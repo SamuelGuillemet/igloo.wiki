@@ -10,37 +10,39 @@ title Création d'une tâche
 
 actor Développeur as Utilisateur #Orange
 control SuiPro as SuiPro
-participant Tâche as Entity
+participant "tache: Tâche" as Entity
 participant Activité as ACT
 
 
-Utilisateur -> SuiPro : CreeTache(nom, id, activiteId)
-activate SuiPro #Gray
+Utilisateur -> SuiPro : creeTache(nom, id, activiteId)
+activate SuiPro
 deactivate Utilisateur
 
 opt nom, id et activiteId non vide et non null
 
-    SuiPro -> SuiPro: activite = ChercherActivite(activiteId): Activité
+    SuiPro -> SuiPro: activite = chercherActivite(activiteId): Activité
 
     opt act est non null
     
-        SuiPro -> ACT ++: active = activite.EstActive(): bool
+        SuiPro -> ACT ++: active = activite.estActive(): bool
         ACT --> SuiPro -- : active: bool
 
         opt active est true
 
-            SuiPro -> ACT ++: tache = activite.ChercherTache(id): Tâche
-            ACT --> SuiPro -- : tache: Tâche
+            SuiPro -> ACT ++: t = activite.chercherTache(id): Tâche
+            ACT --> SuiPro -- : t: Tâche
 
-            opt tache est null
+            opt t est null
                 SuiPro -> Entity **: create(nom, id, activiteId)
                 activate Entity
-                Entity --> SuiPro -- 
+                Entity -> ACT ++ : activite.ajouterTache(tache)
+                ACT --> Entity --
+                Entity --> SuiPro -- : tache: Tâche
             end
         end   
     end
 end
 
-SuiPro --> Utilisateur ++
+SuiPro --> Utilisateur ++ : tache: Tâche
 
 @enduml

@@ -10,24 +10,26 @@ title Création d'un développeur
 
 actor Développeur as Utilisateur #Orange
 control SuiPro as SuiPro
-participant Développeur as Entity
+participant "developpeur : Développeur" as Entity
 
 
-Utilisateur -> SuiPro : CreeDeveloppeur(nom, prenom, alias)
-activate SuiPro #Gray
+Utilisateur -> SuiPro : creeDeveloppeur(nom, prenom, alias)
+activate SuiPro 
 deactivate Utilisateur
 
 opt non, prenom et alias non vide et non null
 
-    SuiPro -> SuiPro: dev = ChercherDeveloppeur(alias): Développeur
+    SuiPro -> SuiPro: dev = chercherDeveloppeur(alias): Développeur
 
     opt dev est null
         SuiPro -> Entity ** : create(nom, prenom, alias)
         activate Entity
-        Entity --> SuiPro -- 
+        Entity --> SuiPro -- : developpeur: Développeur
+
+        SuiPro -> SuiPro: ajouterDeveloppeur(developpeur)
     end 
 end
 
-SuiPro --> Utilisateur ++
+SuiPro --> Utilisateur ++: developpeur: Développeur
 
 @enduml

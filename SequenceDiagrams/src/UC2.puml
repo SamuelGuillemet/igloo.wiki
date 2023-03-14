@@ -10,24 +10,26 @@ title Création d'une activité
 
 actor Développeur as Utilisateur #Orange
 control SuiPro as SuiPro
-participant Activité as Entity
+participant "activite : Activité" as Entity
 
 
-Utilisateur -> SuiPro : CreeActivite(nom, id)
-activate SuiPro #Gray
+Utilisateur -> SuiPro : creeActivite(nom, id)
+activate SuiPro 
 deactivate Utilisateur
 
 opt nom et id non vide et non null
 
-    SuiPro -> SuiPro: act = ChercherActivite(id): Activité
+    SuiPro -> SuiPro: act = chercherActivite(id): Activité
 
     opt act est null
         SuiPro -> Entity ** : create(nom, id)
         activate Entity
-        Entity --> SuiPro -- 
+        Entity --> SuiPro -- : activite: Activité
+
+        SuiPro -> SuiPro: ajouterActivite(activite)
     end 
 end
 
-SuiPro --> Utilisateur ++
+SuiPro --> Utilisateur ++: activite: Activité
 
 @enduml
