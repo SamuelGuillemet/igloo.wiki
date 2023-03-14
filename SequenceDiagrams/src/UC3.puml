@@ -1,4 +1,4 @@
-@startuml UC3
+@startuml UC_3
 skinparam style strictuml
 skinparam sequenceArrowThickness 2
 skinparam backgroundColor #EEEBDC
