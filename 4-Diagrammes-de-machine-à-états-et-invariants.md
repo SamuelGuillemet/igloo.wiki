@@ -13,6 +13,8 @@ Invariant de la classe `Développeur` :
 - `nom` ne peut pas être `null` ou vide
 - `prenom` ne peut pas être `null` ou vide
 
+<div class="wiki_only">
+
 ```java
 public class Développeur {
     // ...
@@ -24,6 +26,9 @@ public class Développeur {
     // ...
 }
 ```
+
+</div>
+<div class="breakafter"></div>
 
 ## 4.2 Diagramme des machines à états des tâches
 
@@ -37,6 +42,8 @@ Invariant de la classe `Tâche` :
 - `nom` ne peut pas être `null` ou vide
 - `id` ne peut pas être `null` ou vide
 
+<div class="wiki_only">
+
 ```java
 public class Tâche {
     // ...
@@ -47,3 +54,6 @@ public class Tâche {
     // ...
 }
 ```
+
+</div>
+<div class="breakafter"></div>
