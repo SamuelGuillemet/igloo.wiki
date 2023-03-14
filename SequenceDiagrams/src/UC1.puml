@@ -1,0 +1,33 @@
+@startuml UC1
+skinparam style strictuml
+skinparam sequenceArrowThickness 2
+skinparam backgroundColor #EEEBDC
+skinparam classFontName Aapex
+
+
+title Création d'un développeur
+
+
+actor Développeur as Utilisateur #Orange
+control SuiPro as SuiPro
+participant Développeur as Entity
+
+
+Utilisateur -> SuiPro : CreeDeveloppeur(nom, prenom, alias)
+activate SuiPro #Gray
+deactivate Utilisateur
+
+opt non, prenom et alias non vide et non null
+
+    SuiPro -> SuiPro: dev = ChercherDeveloppeur(alias): Développeur
+
+    opt dev est null
+        SuiPro -> Entity ** : create(nom, prenom, alias)
+        activate Entity
+        Entity --> SuiPro -- 
+    end 
+end
+
+SuiPro --> Utilisateur ++
+
+@enduml

@@ -1,0 +1,33 @@
+@startuml UC2
+skinparam style strictuml
+skinparam sequenceArrowThickness 2
+skinparam backgroundColor #EEEBDC
+skinparam classFontName Aapex
+
+
+title Création d'une activité
+
+
+actor Développeur as Utilisateur #Orange
+control SuiPro as SuiPro
+participant Activité as Entity
+
+
+Utilisateur -> SuiPro : CreeActivite(nom, id)
+activate SuiPro #Gray
+deactivate Utilisateur
+
+opt nom et id non vide et non null
+
+    SuiPro -> SuiPro: act = ChercherActivite(id): Activité
+
+    opt act est null
+        SuiPro -> Entity ** : create(nom, id)
+        activate Entity
+        Entity --> SuiPro -- 
+    end 
+end
+
+SuiPro --> Utilisateur ++
+
+@enduml
