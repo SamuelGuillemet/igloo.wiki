@@ -152,7 +152,7 @@ WIKIDOC COVER -->
           span {float: right;}
           li {list-style: none;}
           ul {
-            font-size: 16px;
+            font-size: 24px;
             font-family: verdana;
           }
           ul ul {font-size: 85%; }
@@ -161,7 +161,6 @@ WIKIDOC COVER -->
           a {text-decoration:none; color: black;}
           ul.toplevel li { margin-bottom: 1em;  }
           ul.sublevels li { margin-bottom: 0.25em;  }
-          ul li:last-child { margin-bottom: 1em; }
         </style>
       </head>
       <body>
@@ -172,7 +171,7 @@ WIKIDOC COVER -->
   </xsl:template>
   <xsl:template match="outline:item">
      <li>
-      <xsl:if test="(@title!='') and (@title!='Table des mati&egrave;res')">
+      <xsl:if test="(@title!='') and (@title!='Table des mati&egrave;res') and (@title!='Table de decision:') and (@title!='Pr&eacute;conditions:') and (@title!='Postconditions:')">
         <div>
           <a>
             <xsl:if test="@link">
@@ -220,36 +219,43 @@ WIKIDOC TOCXSL -->
     </ul>
 </div>
 <h2 id="11-diagrammes-de-cas-dutilisation">1.1 Diagrammes de cas d&rsquo;utilisation</h2>
+<h3 id="diagramme-des-cas-dutilisations-des-d&eacute;veloppeurs">Diagramme des cas d'utilisations des d&eacute;veloppeurs</h3>
 <figure align="center">
     <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/UseCaseDiagrams/UseCase1.png" alt="Diagramme des cas d'utilisations des d&eacute;veloppeurs" width="50%" >
     <figcaption align="center">Fig.1 - Diagramme des cas d'utilisations des d&eacute;veloppeurs</figcaption>
 </figure>
 
+<h3 id="diagramme-des-cas-dutilisations-des-activit&eacute;s">Diagramme des cas d'utilisations des activit&eacute;s</h3>
 <figure align="center">
     <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/UseCaseDiagrams/UseCase2.png" alt="Diagramme des cas d'utilisations des activit&eacute;s" width="50%">
     <figcaption align="center">Fig.2 - Diagramme des cas d'utilisations des activit&eacute;s</figcaption>
 </figure>
 
+<h3 id="diagramme-des-cas-dutilisations-des-t&acirc;ches">Diagramme des cas d'utilisations des t&acirc;ches</h3>
 <figure align="center">
     <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/UseCaseDiagrams/UseCase3.png" alt="Diagramme des cas d'utilisations des t&acirc;ches" width="50%">
     <figcaption align="center">Fig.3 - Diagramme des cas d'utilisations des t&acirc;ches</figcaption>
 </figure>
 
+<h3 id="diagramme-des-cas-dutilisations-des-p&eacute;riodes-de-travail">Diagramme des cas d'utilisations des p&eacute;riodes de travail</h3>
 <figure align="center">
     <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/UseCaseDiagrams/UseCase4.png" alt="Diagramme des cas d'utilisations des p&eacute;riodes de travail" width="50%">
     <figcaption align="center">Fig.4 - Diagramme des cas d'utilisations des p&eacute;riodes de travail</figcaption>
 </figure>
 
+<h3 id="diagramme-des-cas-dutilisations-des-labels">Diagramme des cas d'utilisations des labels</h3>
 <figure align="center">
     <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/UseCaseDiagrams/UseCase5.png" alt="Diagramme des cas d'utilisations des labels" width="50%">
     <figcaption align="center">Fig.5 - Diagramme des cas d'utilisations des labels</figcaption>
 </figure>
 
+<h3 id="diagramme-des-cas-dutilisations-de-la-corbeille">Diagramme des cas d'utilisations de la corbeille</h3>
 <figure align="center">
     <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/UseCaseDiagrams/UseCase6.png" alt="Diagramme des cas d'utilisations de la corbeille" width="50%">
     <figcaption align="center">Fig.6 - Diagramme des cas d'utilisations de la corbeille</figcaption>
 </figure>
 
+<h3 id="diagramme-des-cas-dutilisations-des-calculs">Diagramme des cas d'utilisations des calculs</h3>
 <figure align="center">
     <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/UseCaseDiagrams/UseCase7.png" alt="Diagramme des cas d'utilisations des calculs" width="50%">
     <figcaption align="center">Fig.7 - Diagramme des cas d'utilisations des calculs</figcaption>
@@ -257,48 +263,40 @@ WIKIDOC TOCXSL -->
 
 <div class="breakafter"></div>
 <h2 id="12-priorit&eacute;s-et-pr&eacute;conditions-et-postconditions-des-cas-dutilisation">1.2 Priorit&eacute;s, et pr&eacute;conditions et postconditions des cas d&rsquo;utilisation</h2>
-<p class="h3">Cr&eacute;er un d&eacute;veloppeur</p>
-
+<h3 id="cr&eacute;er-un-d&eacute;veloppeur"><strong>Cr&eacute;er un d&eacute;veloppeur</strong></h3>
 <blockquote>
 <p>Priorit&eacute; : 1</p>
 </blockquote>
-<p class="h4"> Pr&eacute;conditions: </p></p>
-
+<h4 id="pr&eacute;conditions">Pr&eacute;conditions:</h4>
 <ul>
 <li>nom fourni non null et non vide</li>
 <li>prenom fourni non null et non vide</li>
 <li>alias fourni non null et non vide</li>
 <li>alias unique</li>
 </ul>
-<p class="h4"> Postconditions:</p>
-
+<h4 id="postconditions">Postconditions:</h4>
 <ul>
 <li>Cr&eacute;ation d'un d&eacute;veloppeur</li>
 </ul>
-<p class="h3">Cr&eacute;er une activit&eacute;</p>
-
+<h3 id="cr&eacute;er-une-activit&eacute;"><strong>Cr&eacute;er une activit&eacute;</strong></h3>
 <blockquote>
 <p>Priorit&eacute; : 1</p>
 </blockquote>
-<p class="h4"> Pr&eacute;conditions:</p>
-
+<h4 id="pr&eacute;conditions-1">Pr&eacute;conditions:</h4>
 <ul>
 <li>nom fourni non null et non vide</li>
 <li>id fourni non null et non vide</li>
 <li>id unique</li>
 </ul>
-<p class="h4"> Postconditions:</p>
-
+<h4 id="postconditions-1">Postconditions:</h4>
 <ul>
 <li>Cr&eacute;ation d'une activit&eacute;</li>
 </ul>
-<p class="h3">Cr&eacute;er une t&acirc;che</p>
-
+<h3 id="cr&eacute;er-une-t&acirc;che"><strong>Cr&eacute;er une t&acirc;che</strong></h3>
 <blockquote>
 <p>Priorit&eacute; : 1</p>
 </blockquote>
-<p class="h4"> Pr&eacute;conditions:</p>
-
+<h4 id="pr&eacute;conditions-2">Pr&eacute;conditions:</h4>
 <ul>
 <li>nom fourni non null et non vide</li>
 <li>id fourni non null et non vide</li>
@@ -307,18 +305,15 @@ WIKIDOC TOCXSL -->
 <li>activite active</li>
 <li>id unique</li>
 </ul>
-<p class="h4"> Postconditions:</p>
-
+<h4 id="postconditions-2">Postconditions:</h4>
 <ul>
 <li>Cr&eacute;ation d'une t&acirc;che</li>
 </ul>
-<p class="h3">Cr&eacute;er une p&eacute;riode de travail</p>
-
+<h3 id="cr&eacute;er-une-p&eacute;riode-de-travail"><strong>Cr&eacute;er une p&eacute;riode de travail</strong></h3>
 <blockquote>
 <p>Priorit&eacute; : 1</p>
 </blockquote>
-<p class="h4"> Pr&eacute;conditions:</p>
-
+<h4 id="pr&eacute;conditions-3">Pr&eacute;conditions:</h4>
 <ul>
 <li>date_de_debut fournie non null et non vide</li>
 <li>date_de_date_de_fin fournie non null et non vide</li>
@@ -331,10 +326,39 @@ WIKIDOC TOCXSL -->
 <li>d&eacute;veloppeur(s) actif(s)</li>
 <li>Pas de chevauchement avec une autre p&eacute;riode de travail</li>
 </ul>
-<p class="h4"> Postconditions:</p>
-
+<h4 id="postconditions-3">Postconditions:</h4>
 <ul>
 <li>Cr&eacute;ation d'une p&eacute;riode de travail</li>
+</ul>
+<h3 id="mettre-un-d&eacute;veloppeur-&agrave;-la-corbeille"><strong>Mettre un d&eacute;veloppeur &agrave; la corbeille</strong></h3>
+<blockquote>
+<p>Priorit&eacute; : 2</p>
+</blockquote>
+<h4 id="pr&eacute;conditions-4">Pr&eacute;conditions:</h4>
+<ul>
+<li>alias fourni non null et non vide</li>
+<li>D&eacute;veloppeur existant</li>
+<li>D&eacute;veloppeur actif</li>
+</ul>
+<h4 id="postconditions-4">Postconditions:</h4>
+<ul>
+<li>D&eacute;veloppeur mis &agrave; la corbeille</li>
+<li>P&eacute;riodes de travail du d&eacute;veloppeur mises &agrave; la corbeille</li>
+</ul>
+<h3 id="mettre-une-t&acirc;che-&agrave;-la-corbeille"><strong>Mettre une t&acirc;che &agrave; la corbeille</strong></h3>
+<blockquote>
+<p>Priorit&eacute; : 2</p>
+</blockquote>
+<h4 id="pr&eacute;conditions-5">Pr&eacute;conditions:</h4>
+<ul>
+<li>id fourni non null et non vide</li>
+<li>T&acirc;che existante</li>
+<li>T&acirc;che active</li>
+</ul>
+<h4 id="postconditions-5">Postconditions:</h4>
+<ul>
+<li>T&acirc;che mise &agrave; la corbeille</li>
+<li>P&eacute;riodes de travail de la t&acirc;che mises &agrave; la corbeille</li>
 </ul>
 <h1 id="2-pr&eacute;paration-des-tests-de-validation">2 Pr&eacute;paration des tests de validation</h1>
 <div class="wiki_only">
@@ -342,13 +366,12 @@ WIKIDOC TOCXSL -->
         Vous trouverez ci-dessous la liste des documents de sp&eacute;cifications du projet.
     </p>
     <ul>
+        <li><a href="./2.1-Tables-de-d&eacute;cision-des-tests-de-validation">2.1&#8198; &#8198; Tables de d&eacute;cision des tests de validation</a></li>
     </ul>
 </div>
 <h2 id="21-tables-de-d&eacute;cision-des-tests-de-validation">2.1 Tables de d&eacute;cision des tests de validation</h2>
-<p class="h3">Cr&eacute;er un d&eacute;veloppeur</p>
-
-<p class="h4">Table de decision: </p>
-
+<h3 id="cr&eacute;er-un-d&eacute;veloppeur">Cr&eacute;er un d&eacute;veloppeur</h3>
+<h4 id="table-de-decision">Table de decision:</h4>
 <table>
 <thead>
 <tr class="header">
@@ -394,7 +417,7 @@ WIKIDOC TOCXSL -->
 <td>Oui</td>
 </tr>
 <tr class="odd">
-<td></p>Postconditions</p></td>
+<td><strong>Postconditions</strong></td>
 <td></td>
 <td></td>
 <td></td>
@@ -410,7 +433,7 @@ WIKIDOC TOCXSL -->
 <td>Oui</td>
 </tr>
 <tr class="odd">
-<td></p>Nombre de tests</p></td>
+<td><strong>Nombre de tests</strong></td>
 <td>1</td>
 <td>2</td>
 <td>2</td>
@@ -420,10 +443,8 @@ WIKIDOC TOCXSL -->
 </tbody>
 </table>
 <p>Tests <code>7</code></p>
-<p class="h3">Cr&eacute;er une activit&eacute;</p>
-
-<p class="h4">Table de decision: </p>
-
+<h3 id="cr&eacute;er-une-activit&eacute;">Cr&eacute;er une activit&eacute;</h3>
+<h4 id="table-de-decision-1">Table de decision:</h4>
 <table>
 <thead>
 <tr class="header">
@@ -457,7 +478,7 @@ WIKIDOC TOCXSL -->
 <td>Oui</td>
 </tr>
 <tr class="even">
-<td></p>Postconditions</p></td>
+<td><strong>Postconditions</strong></td>
 <td></td>
 <td></td>
 <td></td>
@@ -471,7 +492,7 @@ WIKIDOC TOCXSL -->
 <td>Oui</td>
 </tr>
 <tr class="even">
-<td></p>Nombre de tests</p></td>
+<td><strong>Nombre de tests</strong></td>
 <td>1</td>
 <td>2</td>
 <td>2</td>
@@ -480,10 +501,8 @@ WIKIDOC TOCXSL -->
 </tbody>
 </table>
 <p>Tests <code>6</code>:</p>
-<p class="h3">Cr&eacute;er une t&acirc;che</p>
-
-<p class="h4">Table de decision: </p>
-
+<h3 id="cr&eacute;er-une-t&acirc;che">Cr&eacute;er une t&acirc;che</h3>
+<h4 id="table-de-decision-2">Table de decision:</h4>
 <table>
 <thead>
 <tr class="header">
@@ -559,7 +578,7 @@ WIKIDOC TOCXSL -->
 <td>Oui</td>
 </tr>
 <tr class="odd">
-<td></p>Postconditions</p></td>
+<td><strong>Postconditions</strong></td>
 <td></td>
 <td></td>
 <td></td>
@@ -579,7 +598,7 @@ WIKIDOC TOCXSL -->
 <td>Oui</td>
 </tr>
 <tr class="odd">
-<td></p>Nombre de tests</p></td>
+<td><strong>Nombre de tests</strong></td>
 <td>1</td>
 <td>2</td>
 <td>2</td>
@@ -591,10 +610,8 @@ WIKIDOC TOCXSL -->
 </tbody>
 </table>
 <p>Tests <code>6</code>:</p>
-<p class="h3">Cr&eacute;er une p&eacute;riode de travail</p>
-
-<p class="h4">Table de decision: </p>
-
+<h3 id="cr&eacute;er-une-p&eacute;riode-de-travail">Cr&eacute;er une p&eacute;riode de travail</h3>
+<h4 id="table-de-decision-3">Table de decision:</h4>
 <table>
 <thead>
 <tr class="header">
@@ -754,7 +771,7 @@ WIKIDOC TOCXSL -->
 <td>Oui</td>
 </tr>
 <tr class="odd">
-<td></p>Postconditions</p></td>
+<td><strong>Postconditions</strong></td>
 <td></td>
 <td></td>
 <td></td>
@@ -782,7 +799,7 @@ WIKIDOC TOCXSL -->
 <td>Oui</td>
 </tr>
 <tr class="odd">
-<td></p>Nombre de tests</p></td>
+<td><strong>Nombre de tests</strong></td>
 <td>1</td>
 <td>2</td>
 <td>2</td>
@@ -798,4 +815,152 @@ WIKIDOC TOCXSL -->
 </tbody>
 </table>
 <p>Tests <code>15</code>:</p>
+<h3 id="mettre-un-d&eacute;veloppeur-&agrave;-la-corbeille">Mettre un d&eacute;veloppeur &agrave; la corbeille</h3>
+<h4 id="table-de-decision-4">Table de decision:</h4>
+<table>
+<thead>
+<tr class="header">
+<th>Pr&eacute;conditions</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><em>alias fourni</em></td>
+<td>Non</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+</tr>
+<tr class="even">
+<td><em>D&eacute;veloppeur existant</em></td>
+<td></td>
+<td>Non</td>
+<td>Oui</td>
+<td>Oui</td>
+</tr>
+<tr class="odd">
+<td><em>D&eacute;veloppeur actif</em></td>
+<td></td>
+<td></td>
+<td>Non</td>
+<td>Oui</td>
+</tr>
+<tr class="even">
+<td><strong>Postconditions</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><em>D&eacute;veloppeur mis &agrave; la corbeille</em></td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Oui</td>
+</tr>
+<tr class="even">
+<td><em>P&eacute;riodes de travail du d&eacute;veloppeur mises &agrave; la corbeille</em></td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Oui</td>
+</tr>
+<tr class="odd">
+<td><strong>Nombre de tests</strong></td>
+<td>1</td>
+<td>2</td>
+<td>1</td>
+<td>2</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Pour le cas <code>4</code>, il faut aussi tester un d&eacute;veloppeur sans p&eacute;riode de travail.</p>
+</blockquote>
+<p>Tests <code>6</code>:</p>
+<h3 id="mettre-une-t&acirc;che-&agrave;-la-corbeille">Mettre une t&acirc;che &agrave; la corbeille</h3>
+<h4 id="table-de-decision-5">Table de decision:</h4>
+<table>
+<thead>
+<tr class="header">
+<th>Pr&eacute;conditions</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><em>id fourni</em></td>
+<td>Non</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+</tr>
+<tr class="even">
+<td><em>T&acirc;che existante</em></td>
+<td></td>
+<td>Non</td>
+<td>Oui</td>
+<td>Oui</td>
+</tr>
+<tr class="odd">
+<td><em>T&acirc;che active</em></td>
+<td></td>
+<td></td>
+<td>Non</td>
+<td>Oui</td>
+</tr>
+<tr class="even">
+<td><strong>Postconditions</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><em>T&acirc;che mise &agrave; la corbeille</em></td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Oui</td>
+</tr>
+<tr class="even">
+<td><em>P&eacute;riodes de travail de la t&acirc;che mises &agrave; la corbeille</em></td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Oui</td>
+</tr>
+<tr class="odd">
+<td><strong>Nombre de tests</strong></td>
+<td>1</td>
+<td>2</td>
+<td>1</td>
+<td>2</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Pour le cas <code>4</code> on fait 2 tests pour le cas ou il n'existe pas de p&eacute;riode de travail actives pour la t&acirc;che</p>
+</blockquote>
+<p>Tests <code>6</code>:</p>
+<h1 id="3-conception">3 Conception</h1>
+<div class="wiki_only">
+    <p>
+        Vous trouverez ci-dessous la liste des documents de sp&eacute;cifications du projet.
+    </p>
+    <ul>
+        <li><a href="./3.1-Diagramme-de-classes">3.1&#8198; &#8198; Diagramme de classes</a></li>
+        <li><a href="./3.2-Diagrammes -de-s&eacute;quences">3.2&#8198; &#8198; Diagrammes de s&eacute;quences</a></li>
+    </ul>
+</div>
+<h2 id="31-diagramme-de-classes">3.1 Diagramme de classes</h2>
+
 </body></html>

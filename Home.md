@@ -104,7 +104,7 @@ WIKIDOC COVER -->
           span {float: right;}
           li {list-style: none;}
           ul {
-            font-size: 16px;
+            font-size: 24px;
             font-family: verdana;
           }
           ul ul {font-size: 85%; }
@@ -113,7 +113,6 @@ WIKIDOC COVER -->
           a {text-decoration:none; color: black;}
           ul.toplevel li { margin-bottom: 1em;  }
           ul.sublevels li { margin-bottom: 0.25em;  }
-          ul li:last-child { margin-bottom: 1em; }
         </style>
       </head>
       <body>
@@ -124,7 +123,7 @@ WIKIDOC COVER -->
   </xsl:template>
   <xsl:template match="outline:item">
      <li>
-      <xsl:if test="(@title!='') and (@title!='Table des matières')">
+      <xsl:if test="(@title!='') and (@title!='Table des matières') and (@title!='Table de decision:') and (@title!='Préconditions:') and (@title!='Postconditions:')">
         <div>
           <a>
             <xsl:if test="@link">
