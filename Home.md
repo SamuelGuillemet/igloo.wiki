@@ -104,14 +104,14 @@ WIKIDOC COVER -->
           span {float: right;}
           li {list-style: none;}
           ul {
-            font-size: 24px;
+            font-size: 20px;
             font-family: verdana;
           }
           ul ul {font-size: 85%; }
           ul {padding-left: 0em; }
           ul ul {padding-left: 1em;}
           a {text-decoration:none; color: black;}
-          ul.toplevel li { margin-bottom: 1em;  }
+          ul.toplevel li { margin-bottom: 0.5em;  }
           ul.sublevels li { margin-bottom: 0.25em;  }
         </style>
       </head>

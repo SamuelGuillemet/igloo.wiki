@@ -152,14 +152,14 @@ WIKIDOC COVER -->
           span {float: right;}
           li {list-style: none;}
           ul {
-            font-size: 24px;
+            font-size: 20px;
             font-family: verdana;
           }
           ul ul {font-size: 85%; }
           ul {padding-left: 0em; }
           ul ul {padding-left: 1em;}
           a {text-decoration:none; color: black;}
-          ul.toplevel li { margin-bottom: 1em;  }
+          ul.toplevel li { margin-bottom: 0.5em;  }
           ul.sublevels li { margin-bottom: 0.25em;  }
         </style>
       </head>
@@ -277,6 +277,7 @@ WIKIDOC TOCXSL -->
 <h4 id="postconditions">Postconditions:</h4>
 <ul>
 <li>Cr&eacute;ation d'un d&eacute;veloppeur</li>
+<li>Ajout du d&eacute;veloppeur &agrave; la liste des d&eacute;veloppeurs</li>
 </ul>
 <h3 id="cr&eacute;er-une-activit&eacute;"><strong>Cr&eacute;er une activit&eacute;</strong></h3>
 <blockquote>
@@ -291,6 +292,7 @@ WIKIDOC TOCXSL -->
 <h4 id="postconditions-1">Postconditions:</h4>
 <ul>
 <li>Cr&eacute;ation d'une activit&eacute;</li>
+<li>Ajout de l'activit&eacute; &agrave; la liste des activit&eacute;s</li>
 </ul>
 <h3 id="cr&eacute;er-une-t&acirc;che"><strong>Cr&eacute;er une t&acirc;che</strong></h3>
 <blockquote>
@@ -308,6 +310,7 @@ WIKIDOC TOCXSL -->
 <h4 id="postconditions-2">Postconditions:</h4>
 <ul>
 <li>Cr&eacute;ation d'une t&acirc;che</li>
+<li>T&acirc;che li&eacute;e &agrave; l'activit&eacute;</li>
 </ul>
 <h3 id="cr&eacute;er-une-p&eacute;riode-de-travail"><strong>Cr&eacute;er une p&eacute;riode de travail</strong></h3>
 <blockquote>
@@ -329,6 +332,8 @@ WIKIDOC TOCXSL -->
 <h4 id="postconditions-3">Postconditions:</h4>
 <ul>
 <li>Cr&eacute;ation d'une p&eacute;riode de travail</li>
+<li>P&eacute;riode de travail li&eacute;e &agrave; la t&acirc;che</li>
+<li>P&eacute;riode de travail li&eacute;e au d&eacute;veloppeur</li>
 </ul>
 <h3 id="mettre-un-d&eacute;veloppeur-&agrave;-la-corbeille"><strong>Mettre un d&eacute;veloppeur &agrave; la corbeille</strong></h3>
 <blockquote>
@@ -433,6 +438,14 @@ WIKIDOC TOCXSL -->
 <td>Oui</td>
 </tr>
 <tr class="odd">
+<td><em>Ajout du d&eacute;veloppeur</em></td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Oui</td>
+</tr>
+<tr class="even">
 <td><strong>Nombre de tests</strong></td>
 <td>1</td>
 <td>2</td>
@@ -492,6 +505,13 @@ WIKIDOC TOCXSL -->
 <td>Oui</td>
 </tr>
 <tr class="even">
+<td><em>Ajout de l'activit&eacute;</em></td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Oui</td>
+</tr>
+<tr class="odd">
 <td><strong>Nombre de tests</strong></td>
 <td>1</td>
 <td>2</td>
@@ -598,6 +618,16 @@ WIKIDOC TOCXSL -->
 <td>Oui</td>
 </tr>
 <tr class="odd">
+<td><em>T&acirc;che li&eacute;e &agrave; l'activit&eacute;</em></td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Oui</td>
+</tr>
+<tr class="even">
 <td><strong>Nombre de tests</strong></td>
 <td>1</td>
 <td>2</td>
@@ -799,6 +829,34 @@ WIKIDOC TOCXSL -->
 <td>Oui</td>
 </tr>
 <tr class="odd">
+<td><em>P&eacute;riode de travail li&eacute;e &agrave; la t&acirc;che</em></td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Oui</td>
+</tr>
+<tr class="even">
+<td><em>P&eacute;riode de travail li&eacute;e au(x) d&eacute;veloppeur(s)</em></td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Oui</td>
+</tr>
+<tr class="odd">
 <td><strong>Nombre de tests</strong></td>
 <td>1</td>
 <td>2</td>
@@ -875,14 +933,11 @@ WIKIDOC TOCXSL -->
 <td>1</td>
 <td>2</td>
 <td>1</td>
-<td>2</td>
+<td>1</td>
 </tr>
 </tbody>
 </table>
-<blockquote>
-<p>Pour le cas <code>4</code>, il faut aussi tester un d&eacute;veloppeur sans p&eacute;riode de travail.</p>
-</blockquote>
-<p>Tests <code>6</code>:</p>
+<p>Tests <code>5</code>:</p>
 <h3 id="mettre-une-t&acirc;che-&agrave;-la-corbeille">Mettre une t&acirc;che &agrave; la corbeille</h3>
 <h4 id="table-de-decision-5">Table de decision:</h4>
 <table>
@@ -943,14 +998,11 @@ WIKIDOC TOCXSL -->
 <td>1</td>
 <td>2</td>
 <td>1</td>
-<td>2</td>
+<td>1</td>
 </tr>
 </tbody>
 </table>
-<blockquote>
-<p>Pour le cas <code>4</code> on fait 2 tests pour le cas ou il n'existe pas de p&eacute;riode de travail actives pour la t&acirc;che</p>
-</blockquote>
-<p>Tests <code>6</code>:</p>
+<p>Tests <code>5</code>:</p>
 <h1 id="3-conception">3 Conception</h1>
 <div class="wiki_only">
     <p>
@@ -971,23 +1023,19 @@ WIKIDOC TOCXSL -->
 <h2 id="32-diagrammes-de-s&eacute;quences">3.2 Diagrammes de s&eacute;quences</h2>
 <h3 id="cr&eacute;er-un-d&eacute;veloppeur">Cr&eacute;er un d&eacute;veloppeur</h3>
 <figure align="center">
-    <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/SequenceDiagrams/UC1.png" alt="Cr&eacute;er un d&eacute;veloppeur" width="75%">
+    <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/SequenceDiagrams/UC1.png" alt="Cr&eacute;er un d&eacute;veloppeur" width="100%">
     <figcaption align="center">Fig.9 - Diagramme de s&eacute;quence de cr&eacute;ation d&apos;un d&eacute;veloppeur</figcaption>
 </figure>
 
 <h3 id="cr&eacute;er-une-activit&eacute;">Cr&eacute;er une activit&eacute;</h3>
 <figure align="center">
-    <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/SequenceDiagrams/UC2.png" alt="Cr&eacute;er uneactivit&eacute;" width="75%">
+    <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/SequenceDiagrams/UC2.png" alt="Cr&eacute;er uneactivit&eacute;" width="100%">
     <figcaption align="center">Fig.10 - Diagramme de s&eacute;quence de cr&eacute;ation d&apos;une activit&eacute;e</figcaption>
 </figure>
 
 <h3 id="cr&eacute;er-une-t&acirc;che">Cr&eacute;er une t&acirc;che</h3>
 <figure align="center">
-    <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/SequenceDiagrams/UC3.png" alt="Cr&eacute;er une t&acirc;che" width="75%">
+    <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/SequenceDiagrams/UC3.png" alt="Cr&eacute;er une t&acirc;che" width="100%">
     <figcaption align="center">Fig.11 - Diagramme de s&eacute;quence de cr&eacute;ation d&apos;une t&acirc;che</figcaption>
 </figure>
-
-<h3 id="cr&eacute;er-une-p&eacute;riode-de-travail">Cr&eacute;er une p&eacute;riode de travail</h3>
-<h3 id="mettre-un-d&eacute;veloppeur-&agrave;-la-corbeille">Mettre un d&eacute;veloppeur &agrave; la corbeille</h3>
-<h3 id="mettre-une-t&acirc;che-&agrave;-la-corbeille">Mettre une t&acirc;che &agrave; la corbeille</h3>
 </body></html>
