@@ -1,5 +1,5 @@
 <!-- WIKIDOC CONFIG
---filename ../igloo/modelisation.pdf
+--filename ../modelisation.pdf
 --page-size A4
 --margin-top 2cm
 --margin-left 2cm
