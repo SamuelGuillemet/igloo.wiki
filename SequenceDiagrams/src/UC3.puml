@@ -31,10 +31,8 @@ opt nom, id et activiteId non vide et non null
             SuiPro -> Entity **: create(nom, id, activiteId)
             activate Entity
             Entity --> SuiPro -- 
-        end
-            
+        end   
     end
-    
 end
 
 SuiPro --> Utilisateur ++
