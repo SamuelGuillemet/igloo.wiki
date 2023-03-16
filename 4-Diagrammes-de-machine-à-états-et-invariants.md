@@ -41,6 +41,7 @@ Invariant de la classe `Tâche` :
 
 - `nom` ne peut pas être `null` ou vide
 - `id` ne peut pas être `null` ou vide
+- 'activite' ne peut pas être `null` ou inactif
 
 <div class="wiki_only">
 

@@ -11,7 +11,7 @@ title Création d'une tâche
 actor Développeur as Utilisateur #Orange
 control SuiPro as SuiPro
 participant "tache: Tâche" as Entity
-participant Activité as ACT
+participant "activite:Activité" as ACT
 
 
 Utilisateur -> SuiPro : creeTache(nom, id, activiteId)
@@ -33,7 +33,7 @@ opt nom, id et activiteId non vide et non null
             ACT --> SuiPro -- : t: Tâche
 
             opt t est null
-                SuiPro -> Entity **: create(nom, id, activiteId)
+                SuiPro -> Entity **: create(nom, id, activite)
                 activate Entity
                 Entity -> ACT ++ : activite.ajouterTache(tache)
                 ACT --> Entity --

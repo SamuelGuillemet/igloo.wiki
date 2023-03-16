@@ -1,0 +1,12 @@
+@startuml ElementJetable
+
+abstract class ElementJetable {
+    -actif: boolean
+    __
+    {abstract} +mettreALaCorbeille(): void
+    {abstract} +restaurer(): void
+    ..Getter..
+    {abstract} +estActif(): boolean
+}
+
+@enduml

@@ -1,0 +1,73 @@
+@startuml classDiagram_bis
+
+scale 1.5
+
+class SuiPro {
+    - nomDeProjet : String
+}
+
+class Activite {
+    - nom: String
+    - id : String
+}
+
+class Tache {
+    - nom: String
+    - id : String
+}
+
+class PeriodeDeTravail {
+    - dateDebut : Date
+    - dateFin : Date
+}
+
+class Developpeur {
+    - nom : String
+    - prenom : String
+    - alias : String
+}
+
+class Corbeille {
+    
+}
+
+abstract class ElementJetable {
+    -actif: boolean
+}
+
+
+
+SuiPro "1" o--> "*" Activite
+SuiPro "1" o--> "*" Developpeur
+SuiPro "1" o-up-> "1" Corbeille
+
+
+ElementJetable <|-up- Activite
+ElementJetable <|-up- Tache
+ElementJetable <|-up- Developpeur
+
+Activite "1" <-right-> "*" Tache : \t\n
+Tache "1" <-right-> "*" PeriodeDeTravail : \t\n
+
+PeriodeDeTravail "*" <-right-> "1.*" Developpeur : \t\n
+
+Corbeille  -down-> "*" ElementJetable : \t\n
+
+
+' SuiPro "1" o-> "*" Activite
+' SuiPro "1" o-> "*" Developpeur
+' SuiPro "1" o-> "1" Corbeille
+
+
+' ElementJetable <|- Activite
+' ElementJetable <|- Tache
+' ElementJetable <|- Developpeur
+
+' Activite "1" <--> "*" Tache : \t\n
+' Tache "1" <--> "*" PeriodeDeTravail : \t\n
+
+' PeriodeDeTravail "*" <--> "1.*" Developpeur : \t\n
+
+' Corbeille  -> "*" ElementJetable : \t\n
+
+@enduml

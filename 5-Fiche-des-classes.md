@@ -118,16 +118,16 @@ public class Développeur {
 | **Attributs modifiables**                             |
 | - `nom`: String                                       |
 | - `id`: String                                        |
+| - `activite`: Activité                                |
 | - `active` = _true_ : boolean                         |
 |                                                       |
 | **Méthodes**                                          |
-| + `Tâche(String nom, String id)`                      |
+| + `Tâche(String nom, String id, Activite activite)`   |
 | + `invariant()` : boolean                             |
 | + `getNom()` : String                                 |
 | + `getId()` : String                                  |
 | + `getPeriodesDeTravail()` : Liste\<PeriodeDeTravail> |
 | + `getActivite()` : Activité                          |
-| + `setActivite(Activité activite)`                    |
 | + `toString()` : String                               |
 | + `estActive()` : boolean                             |
 | + `mettreALaCorbeille()` : void                       |
@@ -145,7 +145,7 @@ public class Tache {
 
     private boolean active = true;
 
-    public Tache(String nom, String id) {
+    public Tache(String nom, String id, Activite activite) {
         if (nom == null || nom.isBlank()) {
             throw new IllegalArgumentException("Le nom ne peut pas être null ou vide.");
         }
@@ -154,15 +154,24 @@ public class Tache {
             throw new IllegalArgumentException("L'id ne peut pas être null ou vide.");
         }
 
+        if (activite == null) {
+            throw new IllegalArgumentException("L'activité ne peut pas être null.");
+        }
+
+        if (!activite.estActive()) {
+            throw new IllegalArgumentException("L'activité doit être active.");
+        }
+
         this.nom = nom;
         this.id = id;
+        this.activite = activite;
         this.periodesDeTravail = new Liste<PeriodeDeTravail>();
 
         assert invariant();
     }
 
     public boolean invariant() {
-        return nom != null && !nom.isBlank() && id != null && !id.isBlank();
+        return nom != null && !nom.isBlank() && id != null && !id.isBlank() && activite != null && activite.estActive();
     }
 
     public String getNom() {
@@ -179,10 +188,6 @@ public class Tache {
 
     public Activite getActivite() {
         return activite;
-    }
-
-    public void setActivite(Activite activite) {
-        this.activite = activite;
     }
 
     public boolean estActive() {
@@ -203,7 +208,7 @@ public class Tache {
 
     @Override
     public String toString() {
-        return "Tache [nom=" + nom + ", id=" + id + "]";
+        return "Tache [nom=" + nom + ", id=" + id + ", activite=" + activite + "]";
     }
 
 }

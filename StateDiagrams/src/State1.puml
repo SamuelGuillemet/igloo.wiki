@@ -14,8 +14,8 @@ skinparam state {
 }
 
 state "EnConstruction" as State1: Entry/constructeur()
-state "EnFonctionnement" as State2
-state "DansLaCorbeille" as State3
+state "Actif" as State2
+state "Inactif" as State3
 state "EnDestruction" as State4: Entry/destructeur()
 
 
