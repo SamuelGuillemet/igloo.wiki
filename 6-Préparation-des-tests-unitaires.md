@@ -19,14 +19,34 @@
 | Objet créé                  | NON | NON | NON | OUI |
 | Nombre de jeu de tests      |  2  |  2  |  2  |  1  |
 
-> Métode `mettreALaCorbeille()` de la classe `Developpeur`
+> Méthode `mettreALaCorbeille()` de la classe `Developpeur`
 
-| Numéro de test           |  1  |
-| ------------------------ | :-: |
-|                          |     |
-| Lève une exception       | NON |
-| Objet mis à la corbeille | OUI |
-| Nombre de jeu de tests   |  1  |
+| Numéro de test                         |  1  |
+| -------------------------------------- | :-: |
+|                                        |     |
+| Lève une exception                     | NON |
+| Objet mis à la corbeille               | OUI |
+| Période de travail mise à la corbeille | OUI |
+| Nombre de jeu de tests                 |  1  |
+
+> Méthode `ajouterPeriodeDeTravail(PeriodeDeTravail periodeDeTravail)` de la classe `Developpeur`
+
+| Numéro de test                                |  1  |  2  |  3  |  4  |  5  |  6  |
+| --------------------------------------------- | :-: | :-: | :-: | :-: | :-: | :-: |
+|                                               |     |     |     |     |     |     |
+| periodeDeTravail non null                     |  F  |  T  |  T  |  T  |  T  |  T  |
+| periodeDeTravail déjà présente                |     |  F  |  T  |  T  |  T  |  T  |
+| periodeDeTravail non active                   |     |     |  F  |  T  |  T  |  T  |
+| periodeDeTravail associée au même développeur |     |     |     |  F  |  T  |  T  |
+| chevauchement avec une autre période          |     |     |     |     |  F  |  T  |
+|                                               |     |     |     |     |     |     |
+| invariant()                                   |     |     |     |     |     |  T  |
+|                                               |     |     |     |     |     |     |
+| Lève une exception                            | OUI | OUI | OUI | OUI | OUI | NON |
+| periodeDeTravail ajoutée                      | NON | NON | NON | NON | NON | OUI |
+| Nombre de jeu de tests                        |  1  |  1  |  1  |  1  |  1  |  1  |
+
+<div class="breakafter"></div>
 
 ## 6.2 Classe `Tâche`
 
@@ -52,9 +72,105 @@
 
 > Méthode `mettreALaCorbeille()` de la classe `Tache`
 
+| Numéro de test                         |  1  |
+| -------------------------------------- | :-: |
+|                                        |     |
+| Lève une exception                     | NON |
+| Objet mis à la corbeille               | OUI |
+| Periode de travail mise à la corbeille | OUI |
+| Nombre de jeu de tests                 |  1  |
+
+> Méthode `ajouterPeriodeDeTravail(PeriodeDeTravail periodeDeTravail)` de la classe `Tache`
+
+| Numéro de test                            |  1  |  2  |  3  |  4  |  5  |
+| ----------------------------------------- | :-: | :-: | :-: | :-: | :-: |
+|                                           |     |     |     |     |     |
+| periodeDeTravail non null                 |  F  |  T  |  T  |  T  |  T  |
+| periodeDeTravail déjà présente            |     |  F  |  T  |  T  |  T  |
+| periodeDeTravail non active               |     |     |  F  |  T  |  T  |
+| periodeDeTravail associée à la même tâche |     |     |     |  F  |  T  |
+|                                           |     |     |     |     |     |
+| invariant()                               |     |     |     |     |  T  |
+|                                           |     |     |     |     |     |
+| Lève une exception                        | OUI | OUI | OUI | OUI | NON |
+| periodeDeTravail ajoutée                  | NON | NON | NON | NON | OUI |
+| Nombre de jeu de tests                    |  1  |  1  |  1  |  1  |  1  |
+
+<div class="breakafter"></div>
+
+## 6.3 Classe `PeriodeDeTravail`
+
+> Méthode `PeriodeDeTravail(Instant debut, Instant fin, Tache tache, Developpeur developpeur)` de la classe `PeriodeDeTravail`
+
+| Numéro de test               |  1  |  2  |  3  |  4  |  5  |  6  |  7  |  8  |
+| ---------------------------- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| debut non null               |  F  |  T  |  T  |  T  |  T  |  T  |  T  |  T  |
+| fin non null                 |     |  F  |  T  |  T  |  T  |  T  |  T  |  T  |
+| tache non null               |     |     |  F  |  T  |  T  |  T  |  T  |  T  |
+| developpeur non null         |     |     |     |  F  |  T  |  T  |  T  |  T  |
+| intervalle correct           |     |     |     |     |  F  |  T  |  T  |  T  |
+| developpeur correct          |     |     |     |     |     |  F  |  T  |  T  |
+| tache correcte               |     |     |     |     |     |     |  F  |  T  |
+|                              |     |     |     |     |     |     |     |     |
+| `intervalle'` = intervalle   |     |     |     |     |     |     |     |  T  |
+| `tache'` = tache             |     |     |     |     |     |     |     |  T  |
+| `developpeur'` = developpeur |     |     |     |     |     |     |     |  T  |
+| invariant()                  |     |     |     |     |     |     |     |  T  |
+|                              |     |     |     |     |     |     |     |     |
+| Lève une exception           | OUI | OUI | OUI | OUI | OUI | OUI | OUI | NON |
+| Objet créé                   | NON | NON | NON | NON | NON | NON | NON | OUI |
+| Nombre de jeu de tests       |  1  |  1  |  1  |  1  |  1  |  1  |  1  |  1  |
+
+> Méthode `mettreALaCorbeille()` de la classe `PeriodeDeTravail`
+
 | Numéro de test           |  1  |
 | ------------------------ | :-: |
 |                          |     |
 | Lève une exception       | NON |
 | Objet mis à la corbeille | OUI |
 | Nombre de jeu de tests   |  1  |
+
+<div class="breakafter"></div>
+
+## 6.4 Classe `Activite`
+
+> Méthode `Activite(String nom, String id)` de la classe `Activite`
+
+| Numéro de test           |  1  |  2  |  3  |
+| ------------------------ | :-: | :-: | :-: |
+| nom non null et non vide |  F  |  T  |  T  |
+| id non null et non vide  |     |  F  |  T  |
+|                          |     |     |     |
+| `nom'` = nom             |     |     |  T  |
+| `id'` = id               |     |     |  T  |
+| invariant()              |     |     |  T  |
+|                          |     |     |     |
+| Lève une exception       | OUI | OUI | NON |
+| Objet créé               | NON | NON | OUI |
+| Nombre de jeu de tests   |  2  |  2  |  1  |
+
+> Méthode `mettreALaCorbeille()` de la classe `Activite`
+
+| Numéro de test              |  1  |
+| --------------------------- | :-: |
+|                             |     |
+| Lève une exception          | NON |
+| Objet mis à la corbeille    | OUI |
+| Tâches mises à la corbeille | OUI |
+| Nombre de jeu de tests      |  1  |
+
+> Méthode `ajouterTache(Tache tache)` de la classe `Activite`
+
+| Numéro de test                      |  1  |  2  |  3  |  4  |  5  |
+| ----------------------------------- | :-: | :-: | :-: | :-: | :-: |
+|                                     |     |     |     |     |     |
+| tache non null                      |  F  |  T  |  T  |  T  |  T  |
+| tache déjà présente                 |     |  F  |  T  |  T  |  T  |
+| tache associée non active           |     |     |  F  |  T  |  T  |
+| tache associée à une autre activité |     |     |     |  F  |  T  |
+|                                     |     |     |     |     |     |
+| invariant()                         |     |     |     |     |  T  |
+|                                     |     |     |     |     |     |
+| Lève une exception                  | OUI | OUI | OUI | OUI | NON |
+| tache ajoutée                       | NON | NON | NON | NON | OUI |
+| Nombre de jeu de tests              |  1  |  1  |  1  |  1  |  1  |

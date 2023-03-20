@@ -1104,17 +1104,23 @@ WIKIDOC TOCXSL -->
     <figcaption align="center">Fig.9 - Diagramme de s&eacute;quence de cr&eacute;ation d&apos;un d&eacute;veloppeur</figcaption>
 </figure>
 
+<div class="breakafter"></div>
+
 <h3 id="cr&eacute;er-une-activit&eacute;">Cr&eacute;er une activit&eacute;</h3>
 <figure align="center">
     <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/SequenceDiagrams/UC2.png" alt="Cr&eacute;er uneactivit&eacute;" width="100%">
     <figcaption align="center">Fig.10 - Diagramme de s&eacute;quence de cr&eacute;ation d&apos;une activit&eacute;e</figcaption>
 </figure>
 
+<div class="breakafter"></div>
+
 <h3 id="cr&eacute;er-une-t&acirc;che">Cr&eacute;er une t&acirc;che</h3>
 <figure align="center">
     <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/SequenceDiagrams/UC3.png" alt="Cr&eacute;er une t&acirc;che" width="100%">
     <figcaption align="center">Fig.11 - Diagramme de s&eacute;quence de cr&eacute;ation d&apos;une t&acirc;che</figcaption>
 </figure>
+
+<div class="breakafter"></div>
 <h1 id="4-diagrammes-de-machine-&agrave;-&eacute;tats-et-invariants">4 Diagrammes de machine &agrave; &eacute;tats et invariants</h1>
 <h2 id="41-diagramme-des-machines-&agrave;-&eacute;tats-des-d&eacute;veloppeurs">4.1 Diagramme des machines &agrave; &eacute;tats des d&eacute;veloppeurs</h2>
 <figure align="center">
@@ -1483,7 +1489,7 @@ WIKIDOC TOCXSL -->
 </tbody>
 </table>
 <blockquote>
-<p>M&eacute;tode <code>mettreALaCorbeille()</code> de la classe <code>Developpeur</code></p>
+<p>M&eacute;thode <code>mettreALaCorbeille()</code> de la classe <code>Developpeur</code></p>
 </blockquote>
 <table>
 <thead>
@@ -1506,11 +1512,143 @@ WIKIDOC TOCXSL -->
 <td style="text-align: center;">OUI</td>
 </tr>
 <tr class="even">
+<td>P&eacute;riode de travail mise &agrave; la corbeille</td>
+<td style="text-align: center;">OUI</td>
+</tr>
+<tr class="odd">
 <td>Nombre de jeu de tests</td>
 <td style="text-align: center;">1</td>
 </tr>
 </tbody>
 </table>
+<blockquote>
+<p>M&eacute;thode <code>ajouterPeriodeDeTravail(PeriodeDeTravail periodeDeTravail)</code> de la classe <code>Developpeur</code></p>
+</blockquote>
+<table>
+<thead>
+<tr class="header">
+<th>Num&eacute;ro de test</th>
+<th style="text-align: center;">1</th>
+<th style="text-align: center;">2</th>
+<th style="text-align: center;">3</th>
+<th style="text-align: center;">4</th>
+<th style="text-align: center;">5</th>
+<th style="text-align: center;">6</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="even">
+<td>periodeDeTravail non null</td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="odd">
+<td>periodeDeTravail d&eacute;j&agrave; pr&eacute;sente</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="even">
+<td>periodeDeTravail non active</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="odd">
+<td>periodeDeTravail associ&eacute;e au m&ecirc;me d&eacute;veloppeur</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="even">
+<td>chevauchement avec une autre p&eacute;riode</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="even">
+<td>invariant()</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="even">
+<td>L&egrave;ve une exception</td>
+<td style="text-align: center;">OUI</td>
+<td style="text-align: center;">OUI</td>
+<td style="text-align: center;">OUI</td>
+<td style="text-align: center;">OUI</td>
+<td style="text-align: center;">OUI</td>
+<td style="text-align: center;">NON</td>
+</tr>
+<tr class="odd">
+<td>periodeDeTravail ajout&eacute;e</td>
+<td style="text-align: center;">NON</td>
+<td style="text-align: center;">NON</td>
+<td style="text-align: center;">NON</td>
+<td style="text-align: center;">NON</td>
+<td style="text-align: center;">NON</td>
+<td style="text-align: center;">OUI</td>
+</tr>
+<tr class="even">
+<td>Nombre de jeu de tests</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+</tr>
+</tbody>
+</table>
+<div class="breakafter"></div>
+
 <h2 id="62-classe-t&acirc;che">6.2 Classe <code>T&acirc;che</code></h2>
 <blockquote>
 <p>M&eacute;thode <code>Tache(String nom, String id, Activite activite)</code> de la classe <code>Tache</code></p>
@@ -1689,7 +1827,560 @@ WIKIDOC TOCXSL -->
 <td style="text-align: center;">OUI</td>
 </tr>
 <tr class="even">
+<td>Periode de travail mise &agrave; la corbeille</td>
+<td style="text-align: center;">OUI</td>
+</tr>
+<tr class="odd">
 <td>Nombre de jeu de tests</td>
+<td style="text-align: center;">1</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>M&eacute;thode <code>ajouterPeriodeDeTravail(PeriodeDeTravail periodeDeTravail)</code> de la classe <code>Tache</code></p>
+</blockquote>
+<table>
+<thead>
+<tr class="header">
+<th>Num&eacute;ro de test</th>
+<th style="text-align: center;">1</th>
+<th style="text-align: center;">2</th>
+<th style="text-align: center;">3</th>
+<th style="text-align: center;">4</th>
+<th style="text-align: center;">5</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="even">
+<td>periodeDeTravail non null</td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="odd">
+<td>periodeDeTravail d&eacute;j&agrave; pr&eacute;sente</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="even">
+<td>periodeDeTravail non active</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="odd">
+<td>periodeDeTravail associ&eacute;e &agrave; la m&ecirc;me t&acirc;che</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="even">
+<td></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="odd">
+<td>invariant()</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="even">
+<td></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="odd">
+<td>L&egrave;ve une exception</td>
+<td style="text-align: center;">OUI</td>
+<td style="text-align: center;">OUI</td>
+<td style="text-align: center;">OUI</td>
+<td style="text-align: center;">OUI</td>
+<td style="text-align: center;">NON</td>
+</tr>
+<tr class="even">
+<td>periodeDeTravail ajout&eacute;e</td>
+<td style="text-align: center;">NON</td>
+<td style="text-align: center;">NON</td>
+<td style="text-align: center;">NON</td>
+<td style="text-align: center;">NON</td>
+<td style="text-align: center;">OUI</td>
+</tr>
+<tr class="odd">
+<td>Nombre de jeu de tests</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+</tr>
+</tbody>
+</table>
+<div class="breakafter"></div>
+
+<h2 id="63-classe-periodedetravail">6.3 Classe <code>PeriodeDeTravail</code></h2>
+<blockquote>
+<p>M&eacute;thode <code>PeriodeDeTravail(Instant debut, Instant fin, Tache tache, Developpeur developpeur)</code> de la classe <code>PeriodeDeTravail</code></p>
+</blockquote>
+<table>
+<thead>
+<tr class="header">
+<th>Num&eacute;ro de test</th>
+<th style="text-align: center;">1</th>
+<th style="text-align: center;">2</th>
+<th style="text-align: center;">3</th>
+<th style="text-align: center;">4</th>
+<th style="text-align: center;">5</th>
+<th style="text-align: center;">6</th>
+<th style="text-align: center;">7</th>
+<th style="text-align: center;">8</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>debut non null</td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="even">
+<td>fin non null</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="odd">
+<td>tache non null</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="even">
+<td>developpeur non null</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="odd">
+<td>intervalle correct</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="even">
+<td>developpeur correct</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="odd">
+<td>tache correcte</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="even">
+<td></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="odd">
+<td><code>intervalle'</code> = intervalle</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="even">
+<td><code>tache'</code> = tache</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="odd">
+<td><code>developpeur'</code> = developpeur</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="even">
+<td>invariant()</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="even">
+<td>L&egrave;ve une exception</td>
+<td style="text-align: center;">OUI</td>
+<td style="text-align: center;">OUI</td>
+<td style="text-align: center;">OUI</td>
+<td style="text-align: center;">OUI</td>
+<td style="text-align: center;">OUI</td>
+<td style="text-align: center;">OUI</td>
+<td style="text-align: center;">OUI</td>
+<td style="text-align: center;">NON</td>
+</tr>
+<tr class="odd">
+<td>Objet cr&eacute;&eacute;</td>
+<td style="text-align: center;">NON</td>
+<td style="text-align: center;">NON</td>
+<td style="text-align: center;">NON</td>
+<td style="text-align: center;">NON</td>
+<td style="text-align: center;">NON</td>
+<td style="text-align: center;">NON</td>
+<td style="text-align: center;">NON</td>
+<td style="text-align: center;">OUI</td>
+</tr>
+<tr class="even">
+<td>Nombre de jeu de tests</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>M&eacute;thode <code>mettreALaCorbeille()</code> de la classe <code>PeriodeDeTravail</code></p>
+</blockquote>
+<table>
+<thead>
+<tr class="header">
+<th>Num&eacute;ro de test</th>
+<th style="text-align: center;">1</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="even">
+<td>L&egrave;ve une exception</td>
+<td style="text-align: center;">NON</td>
+</tr>
+<tr class="odd">
+<td>Objet mis &agrave; la corbeille</td>
+<td style="text-align: center;">OUI</td>
+</tr>
+<tr class="even">
+<td>Nombre de jeu de tests</td>
+<td style="text-align: center;">1</td>
+</tr>
+</tbody>
+</table>
+<div class="breakafter"></div>
+
+<h2 id="64-classe-activite">6.4 Classe <code>Activite</code></h2>
+<blockquote>
+<p>M&eacute;thode <code>Activite(String nom, String id)</code> de la classe <code>Activite</code></p>
+</blockquote>
+<table>
+<thead>
+<tr class="header">
+<th>Num&eacute;ro de test</th>
+<th style="text-align: center;">1</th>
+<th style="text-align: center;">2</th>
+<th style="text-align: center;">3</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>nom non null et non vide</td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="even">
+<td>id non null et non vide</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="even">
+<td><code>nom'</code> = nom</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="odd">
+<td><code>id'</code> = id</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="even">
+<td>invariant()</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="even">
+<td>L&egrave;ve une exception</td>
+<td style="text-align: center;">OUI</td>
+<td style="text-align: center;">OUI</td>
+<td style="text-align: center;">NON</td>
+</tr>
+<tr class="odd">
+<td>Objet cr&eacute;&eacute;</td>
+<td style="text-align: center;">NON</td>
+<td style="text-align: center;">NON</td>
+<td style="text-align: center;">OUI</td>
+</tr>
+<tr class="even">
+<td>Nombre de jeu de tests</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">1</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>M&eacute;thode <code>mettreALaCorbeille()</code> de la classe <code>Activite</code></p>
+</blockquote>
+<table>
+<thead>
+<tr class="header">
+<th>Num&eacute;ro de test</th>
+<th style="text-align: center;">1</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="even">
+<td>L&egrave;ve une exception</td>
+<td style="text-align: center;">NON</td>
+</tr>
+<tr class="odd">
+<td>Objet mis &agrave; la corbeille</td>
+<td style="text-align: center;">OUI</td>
+</tr>
+<tr class="even">
+<td>T&acirc;ches mises &agrave; la corbeille</td>
+<td style="text-align: center;">OUI</td>
+</tr>
+<tr class="odd">
+<td>Nombre de jeu de tests</td>
+<td style="text-align: center;">1</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>M&eacute;thode <code>ajouterTache(Tache tache)</code> de la classe <code>Activite</code></p>
+</blockquote>
+<table>
+<thead>
+<tr class="header">
+<th>Num&eacute;ro de test</th>
+<th style="text-align: center;">1</th>
+<th style="text-align: center;">2</th>
+<th style="text-align: center;">3</th>
+<th style="text-align: center;">4</th>
+<th style="text-align: center;">5</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="even">
+<td>tache non null</td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="odd">
+<td>tache d&eacute;j&agrave; pr&eacute;sente</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="even">
+<td>tache associ&eacute;e non active</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="odd">
+<td>tache associ&eacute;e &agrave; une autre activit&eacute;</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="even">
+<td></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="odd">
+<td>invariant()</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="even">
+<td></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="odd">
+<td>L&egrave;ve une exception</td>
+<td style="text-align: center;">OUI</td>
+<td style="text-align: center;">OUI</td>
+<td style="text-align: center;">OUI</td>
+<td style="text-align: center;">OUI</td>
+<td style="text-align: center;">NON</td>
+</tr>
+<tr class="even">
+<td>tache ajout&eacute;e</td>
+<td style="text-align: center;">NON</td>
+<td style="text-align: center;">NON</td>
+<td style="text-align: center;">NON</td>
+<td style="text-align: center;">NON</td>
+<td style="text-align: center;">OUI</td>
+</tr>
+<tr class="odd">
+<td>Nombre de jeu de tests</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
 <td style="text-align: center;">1</td>
 </tr>
 </tbody>
