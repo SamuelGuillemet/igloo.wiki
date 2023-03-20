@@ -1,5 +1,7 @@
 @startuml Tache
 
+scale 0.75
+
 class Tache {
     ..Attributs par association..
     - periodesDeTravail: **ArrayList<PeriodeDeTravail>**
@@ -31,6 +33,6 @@ class Tache {
 
 !include ElementJetable.puml
 
-Tache --|> ElementJetable
+Tache -|> ElementJetable
 
 @enduml

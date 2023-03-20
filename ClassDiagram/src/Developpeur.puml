@@ -1,5 +1,6 @@
 @startuml Developpeur
 
+scale 0.75
 
 class Developpeur {
     ..Attributs par association..
@@ -32,6 +33,6 @@ class Developpeur {
 
 !include ElementJetable.puml
 
-Developpeur --|> ElementJetable
+Developpeur -|> ElementJetable
 
 @enduml
