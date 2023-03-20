@@ -12,22 +12,8 @@ Invariant de la classe `Développeur` :
 - `alias` ne peut pas être `null` ou vide
 - `nom` ne peut pas être `null` ou vide
 - `prenom` ne peut pas être `null` ou vide
+- `periodesDeTravail` ne peut pas être `null`
 
-<div class="wiki_only">
-
-```java
-public class Développeur {
-    // ...
-    public boolean invariant() {
-        return alias != null && !alias.isBlank() && nom != null && !nom.isBlank() && prenom != null
-				&& !prenom.isBlank();
-    }
-
-    // ...
-}
-```
-
-</div>
 <div class="breakafter"></div>
 
 ## 4.2 Diagramme des machines à états des tâches
@@ -41,7 +27,8 @@ Invariant de la classe `Tâche` :
 
 - `nom` ne peut pas être `null` ou vide
 - `id` ne peut pas être `null` ou vide
-- 'activite' ne peut pas être `null` ou inactif
+- `activite` ne peut pas être `null`
+- `periodeDeTravail` ne peut pas être `null`
 
 <div class="wiki_only">
 

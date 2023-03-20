@@ -1,29 +1,44 @@
 @startuml classDiagram_bis
 
-scale 1.5
+scale 2
+skinparam linetype polyline
 
 class SuiPro {
     - nomDeProjet : String
+    ..Membre par aggregation..
+    - activites : LinkedHashMap<String, Activite>
+    - developpeurs : LinkedHashMap<String, Developpeur>
+    - corbeille : Corbeille
 }
 
 class Activite {
     - nom : String
     - id : String
+    ..Membre par association..
+    - taches : LinkedHashMap<String, Tache>
 }
 
 class Tache {
     - nom : String
     - id : String
+    ..Membre par association..
+    - periodesDeTravail : ArrayList<PeriodeDeTravail>
+    - activite : Activite
 }
 
 class PeriodeDeTravail {
     - intervalle : IntervalleInstants
+    ..Membre par association..
+    - developpeur : Developpeur
+    - tache : Tache
 }
 
 class Developpeur {
     - nom : String
     - prenom : String
     - alias : String
+    ..Membre par association..
+    - periodesDeTravail : ArrayList<PeriodeDeTravail>
 }
 
 class Corbeille {
@@ -45,7 +60,7 @@ SuiPro "1" o-up-> "1" Corbeille
 ElementJetable <|-up- Activite
 ElementJetable <|-up- Tache
 ElementJetable <|-up- Developpeur
-ElementJetable <|-up- PeriodeDeTravail
+ElementJetable <|-up- PeriodeDeTravail : \t\n
 
 Activite "1" <-right-> "*" Tache : \t\n
 Tache "1" <-right-> "*" PeriodeDeTravail : \t\n
