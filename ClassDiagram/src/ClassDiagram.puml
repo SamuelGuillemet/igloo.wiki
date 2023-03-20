@@ -7,18 +7,17 @@ class SuiPro {
 }
 
 class Activite {
-    - nom: String
+    - nom : String
     - id : String
 }
 
 class Tache {
-    - nom: String
+    - nom : String
     - id : String
 }
 
 class PeriodeDeTravail {
-    - dateDebut : Date
-    - dateFin : Date
+    - intervalle : IntervalleInstants
 }
 
 class Developpeur {
@@ -32,8 +31,9 @@ class Corbeille {
 }
 
 abstract class ElementJetable {
-    -actif: boolean
+    - actif : boolean
 }
+
 
 
 
@@ -45,29 +45,15 @@ SuiPro "1" o-up-> "1" Corbeille
 ElementJetable <|-up- Activite
 ElementJetable <|-up- Tache
 ElementJetable <|-up- Developpeur
+ElementJetable <|-up- PeriodeDeTravail
 
 Activite "1" <-right-> "*" Tache : \t\n
 Tache "1" <-right-> "*" PeriodeDeTravail : \t\n
 
-PeriodeDeTravail "*" <-right-> "1.*" Developpeur : \t\n
+PeriodeDeTravail "*" <-right-> "1" Developpeur : \t\n
 
 Corbeille  -down-> "*" ElementJetable : \t\n
 
 
-' SuiPro "1" o-> "*" Activite
-' SuiPro "1" o-> "*" Developpeur
-' SuiPro "1" o-> "1" Corbeille
-
-
-' ElementJetable <|- Activite
-' ElementJetable <|- Tache
-' ElementJetable <|- Developpeur
-
-' Activite "1" <--> "*" Tache : \t\n
-' Tache "1" <--> "*" PeriodeDeTravail : \t\n
-
-' PeriodeDeTravail "*" <--> "1.*" Developpeur : \t\n
-
-' Corbeille  -> "*" ElementJetable : \t\n
 
 @enduml

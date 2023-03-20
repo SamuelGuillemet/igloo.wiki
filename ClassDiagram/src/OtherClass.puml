@@ -1,0 +1,16 @@
+@startuml otherClassDiagram
+
+left to right direction
+
+class Utils {
+  +filterPrintType<T extends ElementJetable>(collection: Collection<T>, printType: PrintType): List<T>
+}
+
+
+enum PrintType {
+  ALL
+  ACTIF
+  INACTIF
+}
+
+@enduml
