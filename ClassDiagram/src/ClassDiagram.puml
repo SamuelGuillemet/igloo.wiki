@@ -1,7 +1,7 @@
 @startuml classDiagram_bis
 
 scale 2
-skinparam linetype polyline
+skinparam Linetype ortho
 
 class SuiPro {
     - nomDeProjet : String
@@ -52,22 +52,39 @@ abstract class ElementJetable {
 
 
 
+' SuiPro "1" o--> "*" Activite
+' SuiPro "1" o--> "*" Developpeur
+' SuiPro "1" o-up-> "1" Corbeille
+
+
+' ElementJetable <|-up- Activite
+' ElementJetable <|-up- Tache
+' ElementJetable <|-up- Developpeur
+' ElementJetable <|-up- PeriodeDeTravail : \t\n
+
+' Activite "1" <-right-> "*" Tache : \t\n
+' Tache "1" <-right-> "*" PeriodeDeTravail : \t\n
+
+' PeriodeDeTravail "*" <-right-> "1" Developpeur : \t\n
+
+' Corbeille  -down-> "*" ElementJetable : \t\n
+
 SuiPro "1" o--> "*" Activite
 SuiPro "1" o--> "*" Developpeur
-SuiPro "1" o-up-> "1" Corbeille
+SuiPro "1" o--> "1" Corbeille
 
 
-ElementJetable <|-up- Activite
-ElementJetable <|-up- Tache
-ElementJetable <|-up- Developpeur
-ElementJetable <|-up- PeriodeDeTravail : \t\n
+ElementJetable <|-- Activite
+ElementJetable <|-- Tache
+ElementJetable <|-- Developpeur
+ElementJetable <|-- PeriodeDeTravail
 
-Activite "1" <-right-> "*" Tache : \t\n
-Tache "1" <-right-> "*" PeriodeDeTravail : \t\n
+Activite "1" <--> "*" Tache
+Tache "1" <--> "*" PeriodeDeTravail
 
-PeriodeDeTravail "*" <-right-> "1" Developpeur : \t\n
+PeriodeDeTravail "*" <--> "1" Developpeur
 
-Corbeille  -down-> "*" ElementJetable : \t\n
+Corbeille  --> "*" ElementJetable
 
 
 

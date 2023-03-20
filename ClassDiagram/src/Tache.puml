@@ -1,0 +1,36 @@
+@startuml Tache
+
+class Tache {
+    ..Attributs par association..
+    - periodesDeTravail: **ArrayList<PeriodeDeTravail>**
+    - activite: **Activite**
+
+    ..Attributs modifiables..
+    - nom: **String**
+    - id: **String**
+
+    __
+    ..Constructeur..
+    + Tache(nom: **String**, id: **String**, activite: **Activite**)
+
+    ..Méthodes..
+    + ajouterPeriodeDeTravail(periodeDeTravail: **PeriodeDeTravail**): **void**
+    + invariant(): **boolean**
+
+    ..Getters..
+    + getNom(): **String**
+    + getId(): **String**
+    + getPeriodesDeTravail(): **ArrayList<PeriodeDeTravail>**
+    + getActivite(): **Activite**
+
+    ..Redéfinitions..
+    + equals(obj: **Object**): **boolean**
+    + hashCode(): **int**
+    + toString(): **String**
+}
+
+!include ElementJetable.puml
+
+Tache --|> ElementJetable
+
+@enduml

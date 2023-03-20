@@ -21,14 +21,12 @@
 
 > Métode `mettreALaCorbeille()` de la classe `Développeur`
 
-| Numéro de test           |  1  |  2  |
-| ------------------------ | :-: | :-: |
-| actif = true             |  T  |  F  |
-| actif = false            |  F  |  T  |
-|                          |     |     |
-| Lève une exception       | NON | NON |
-| Objet mis à la corbeille | OUI | OUI |
-| Nombre de jeu de tests   |  1  |  1  |
+| Numéro de test           |  1  |
+| ------------------------ | :-: |
+|                          |     |
+| Lève une exception       | NON |
+| Objet mis à la corbeille | OUI |
+| Nombre de jeu de tests   |  1  |
 
 ## 6.2 Classe `Tâche`
 

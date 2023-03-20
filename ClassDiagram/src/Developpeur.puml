@@ -1,0 +1,37 @@
+@startuml Developpeur
+
+
+class Developpeur {
+    ..Attributs par association..
+    - periodesDeTravail: **ArrayList<PeriodeDeTravail>**
+
+    ..Attributs modifiables..
+    - alias: **String**
+    - nom: **String**
+    - prenom: **String**
+
+    __
+    ..Constructeur..
+    + Developpeur(alias: **String**, nom: **String**, prenom: **String**)
+
+    ..Méthodes..
+    + ajouterPeriodeDeTravail(periodeDeTravail: **PeriodeDeTravail**): **void**
+    + invariant(): **boolean**
+
+    ..Getters..
+    + getAlias(): **String**
+    + getNom(): **String**
+    + getPrenom(): **String**
+    + getPeriodesDeTravail(): **ArrayList<PeriodeDeTravail>**
+
+    ..Redéfinitions..
+    + hashCode(): **int**
+    + equals(obj: **Object**): **boolean**
+    + toString(): **String**
+}
+
+!include ElementJetable.puml
+
+Developpeur --|> ElementJetable
+
+@enduml
