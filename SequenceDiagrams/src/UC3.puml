@@ -1,9 +1,4 @@
 @startuml UC3
-skinparam style strictuml
-skinparam sequenceArrowThickness 2
-skinparam backgroundColor #EEEBDC
-skinparam classFontName Aapex
-
 
 title Création d'une tâche
 
@@ -22,7 +17,7 @@ opt nom, id et activiteId non vide et non null
 
     SuiPro -> SuiPro: activite = chercherActivite(activiteId): Activité
 
-    opt act est non null
+    opt activite est non null
     
         SuiPro -> ACT ++: active = activite.estActive(): bool
         ACT --> SuiPro -- : active: bool
@@ -37,12 +32,12 @@ opt nom, id et activiteId non vide et non null
                 activate Entity
                 Entity -> ACT ++ : activite.ajouterTache(tache)
                 ACT --> Entity --
-                Entity --> SuiPro -- : tache: Tâche
+                Entity --> SuiPro --
             end
         end   
     end
 end
 
-SuiPro --> Utilisateur ++ : tache: Tâche
+SuiPro --> Utilisateur ++ 
 
 @enduml

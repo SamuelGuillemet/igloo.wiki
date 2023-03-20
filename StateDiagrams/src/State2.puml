@@ -3,13 +3,10 @@
 title Diagramme d'état d'une tâche
 
 hide empty description
-skinparam style strictuml
-skinparam backgroundColor #EEEBDC
-skinparam classFontName Aapex
-skinparam linetype ortho
+
+skinparam linetype polyline
 
 skinparam state {
-    BackgroundColor #ebe3e3
     AttributeFontStyle bold
 }
 
@@ -20,13 +17,13 @@ state "EnDestruction" as State4: Entry: destructeur()
 
 
 
-[*] --> State1
+[*] -> State1
 
 State1 --> State2
-State2 ---> State3: mise à la corbeille/\nmettreALaCorbeille()
-State3 ---> State2: restauration/\nrestaurer()
-State3 ---> State4: vider la corbeille/\nviderLaCorbeille()
-State4 --> [*]
+State2 --> State3: mise à la corbeille/\nmettreALaCorbeille()
+State3 --> State2: restauration/\nrestaurer()
+State3 --> State4: vider la corbeille/\nviderLaCorbeille()
+State4 -> [*]
 
 
 @enduml

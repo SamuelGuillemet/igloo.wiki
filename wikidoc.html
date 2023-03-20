@@ -321,9 +321,12 @@ WIKIDOC TOCXSL -->
 <li>date_de_debut fournie non null et non vide</li>
 <li>date_de_date_de_fin fournie non null et non vide</li>
 <li>date_de_debut &lt; date_de_fin</li>
-<li>t&acirc;che fournie non null et non vide</li>
-<li>t&acirc;che existante</li>
-<li>t&acirc;che active</li>
+<li>activiteId fournie non null et non vide</li>
+<li>activite existante</li>
+<li>activite active</li>
+<li>tacheId fournie non null et non vide</li>
+<li>tache existante</li>
+<li>tache active</li>
 <li>d&eacute;veloppeur(s) fourni(s) non null et non vide</li>
 <li>d&eacute;veloppeur(s) existant(s)</li>
 <li>d&eacute;veloppeur(s) actif(s)</li>
@@ -343,7 +346,6 @@ WIKIDOC TOCXSL -->
 <ul>
 <li>alias fourni non null et non vide</li>
 <li>D&eacute;veloppeur existant</li>
-<li>D&eacute;veloppeur actif</li>
 </ul>
 <h4 id="postconditions-4">Postconditions:</h4>
 <ul>
@@ -358,7 +360,6 @@ WIKIDOC TOCXSL -->
 <ul>
 <li>id fourni non null et non vide</li>
 <li>T&acirc;che existante</li>
-<li>T&acirc;che active</li>
 </ul>
 <h4 id="postconditions-5">Postconditions:</h4>
 <ul>
@@ -447,7 +448,7 @@ WIKIDOC TOCXSL -->
 </tr>
 <tr class="even">
 <td><strong>Nombre de tests</strong></td>
-<td>1</td>
+<td>2</td>
 <td>2</td>
 <td>2</td>
 <td>1</td>
@@ -455,7 +456,7 @@ WIKIDOC TOCXSL -->
 </tr>
 </tbody>
 </table>
-<p>Tests <code>7</code></p>
+<p>Tests <code>8</code></p>
 <h3 id="cr&eacute;er-une-activit&eacute;">Cr&eacute;er une activit&eacute;</h3>
 <h4 id="table-de-decision-1">Table de decision:</h4>
 <table>
@@ -513,14 +514,14 @@ WIKIDOC TOCXSL -->
 </tr>
 <tr class="odd">
 <td><strong>Nombre de tests</strong></td>
-<td>1</td>
+<td>2</td>
 <td>2</td>
 <td>2</td>
 <td>1</td>
 </tr>
 </tbody>
 </table>
-<p>Tests <code>6</code>:</p>
+<p>Tests <code>7</code>:</p>
 <h3 id="cr&eacute;er-une-t&acirc;che">Cr&eacute;er une t&acirc;che</h3>
 <h4 id="table-de-decision-2">Table de decision:</h4>
 <table>
@@ -629,7 +630,7 @@ WIKIDOC TOCXSL -->
 </tr>
 <tr class="even">
 <td><strong>Nombre de tests</strong></td>
-<td>1</td>
+<td>2</td>
 <td>2</td>
 <td>2</td>
 <td>1</td>
@@ -657,12 +658,18 @@ WIKIDOC TOCXSL -->
 <th>9</th>
 <th>10</th>
 <th>11</th>
+<th>12</th>
+<th>13</th>
+<th>14</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td><em>date_de_debut fourni</em></td>
 <td>Non</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
 <td>Oui</td>
 <td>Oui</td>
 <td>Oui</td>
@@ -687,6 +694,9 @@ WIKIDOC TOCXSL -->
 <td>Oui</td>
 <td>Oui</td>
 <td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
 </tr>
 <tr class="odd">
 <td><em>date_de_debut &lt; date_de_fin</em></td>
@@ -701,13 +711,19 @@ WIKIDOC TOCXSL -->
 <td>Oui</td>
 <td>Oui</td>
 <td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
 </tr>
 <tr class="even">
-<td><em>t&acirc;che fournie</em></td>
+<td><em>activiteId fournie</em></td>
 <td></td>
 <td></td>
 <td></td>
 <td>Non</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
 <td>Oui</td>
 <td>Oui</td>
 <td>Oui</td>
@@ -717,12 +733,15 @@ WIKIDOC TOCXSL -->
 <td>Oui</td>
 </tr>
 <tr class="odd">
-<td><em>t&acirc;che existante</em></td>
+<td><em>activite existante</em></td>
 <td></td>
 <td></td>
 <td></td>
 <td></td>
 <td>Non</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
 <td>Oui</td>
 <td>Oui</td>
 <td>Oui</td>
@@ -731,7 +750,61 @@ WIKIDOC TOCXSL -->
 <td>Oui</td>
 </tr>
 <tr class="even">
-<td><em>t&acirc;che active</em></td>
+<td><em>activite active</em></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>Non</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+</tr>
+<tr class="odd">
+<td><em>tacheId fournie</em></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>Non</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+</tr>
+<tr class="even">
+<td><em>tache existante</em></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>Non</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+</tr>
+<tr class="odd">
+<td><em>tache active</em></td>
+<td></td>
+<td></td>
+<td></td>
 <td></td>
 <td></td>
 <td></td>
@@ -744,7 +817,7 @@ WIKIDOC TOCXSL -->
 <td>Oui</td>
 <td>Oui</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><em>d&eacute;veloppeur fourni</em></td>
 <td></td>
 <td></td>
@@ -752,13 +825,16 @@ WIKIDOC TOCXSL -->
 <td></td>
 <td></td>
 <td></td>
+<td></td>
+<td></td>
+<td></td>
 <td>Non</td>
 <td>Oui</td>
 <td>Oui</td>
 <td>Oui</td>
 <td>Oui</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><em>d&eacute;veloppeur existant</em></td>
 <td></td>
 <td></td>
@@ -767,12 +843,15 @@ WIKIDOC TOCXSL -->
 <td></td>
 <td></td>
 <td></td>
+<td></td>
+<td></td>
+<td></td>
 <td>Non</td>
 <td>Oui</td>
 <td>Oui</td>
 <td>Oui</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><em>d&eacute;veloppeur actif</em></td>
 <td></td>
 <td></td>
@@ -782,11 +861,14 @@ WIKIDOC TOCXSL -->
 <td></td>
 <td></td>
 <td></td>
+<td></td>
+<td></td>
+<td></td>
 <td>Non</td>
 <td>Oui</td>
 <td>Oui</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><em>Pas de chevauchement avec une autre p&eacute;riode de travail</em></td>
 <td></td>
 <td></td>
@@ -797,10 +879,13 @@ WIKIDOC TOCXSL -->
 <td></td>
 <td></td>
 <td></td>
+<td></td>
+<td></td>
+<td></td>
 <td>Non</td>
 <td>Oui</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><strong>Postconditions</strong></td>
 <td></td>
 <td></td>
@@ -813,8 +898,11 @@ WIKIDOC TOCXSL -->
 <td></td>
 <td></td>
 <td></td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><em>Cr&eacute;ation d'une p&eacute;riode de travail</em></td>
 <td>Non</td>
 <td>Non</td>
@@ -826,9 +914,12 @@ WIKIDOC TOCXSL -->
 <td>Non</td>
 <td>Non</td>
 <td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
 <td>Oui</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><em>P&eacute;riode de travail li&eacute;e &agrave; la t&acirc;che</em></td>
 <td>Non</td>
 <td>Non</td>
@@ -840,39 +931,48 @@ WIKIDOC TOCXSL -->
 <td>Non</td>
 <td>Non</td>
 <td>Non</td>
-<td>Oui</td>
-</tr>
-<tr class="even">
-<td><em>P&eacute;riode de travail li&eacute;e au(x) d&eacute;veloppeur(s)</em></td>
-<td>Non</td>
-<td>Non</td>
-<td>Non</td>
-<td>Non</td>
-<td>Non</td>
-<td>Non</td>
-<td>Non</td>
 <td>Non</td>
 <td>Non</td>
 <td>Non</td>
 <td>Oui</td>
 </tr>
 <tr class="odd">
+<td><em>P&eacute;riode de travail li&eacute;e au d&eacute;veloppeur</em></td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Oui</td>
+</tr>
+<tr class="even">
 <td><strong>Nombre de tests</strong></td>
 <td>1</td>
+<td>1</td>
+<td>1</td>
 <td>2</td>
-<td>2</td>
+<td>1</td>
 <td>1</td>
 <td>2</td>
 <td>1</td>
 <td>1</td>
 <td>2</td>
+<td>1</td>
 <td>1</td>
 <td>1</td>
 <td>1</td>
 </tr>
 </tbody>
 </table>
-<p>Tests <code>15</code>:</p>
+<p>Tests <code>17</code>:</p>
 <h3 id="mettre-un-d&eacute;veloppeur-&agrave;-la-corbeille">Mettre un d&eacute;veloppeur &agrave; la corbeille</h3>
 <h4 id="table-de-decision-4">Table de decision:</h4>
 <table>
@@ -882,7 +982,6 @@ WIKIDOC TOCXSL -->
 <th>1</th>
 <th>2</th>
 <th>3</th>
-<th>4</th>
 </tr>
 </thead>
 <tbody>
@@ -891,53 +990,40 @@ WIKIDOC TOCXSL -->
 <td>Non</td>
 <td>Oui</td>
 <td>Oui</td>
-<td>Oui</td>
 </tr>
 <tr class="even">
 <td><em>D&eacute;veloppeur existant</em></td>
 <td></td>
 <td>Non</td>
 <td>Oui</td>
-<td>Oui</td>
 </tr>
 <tr class="odd">
-<td><em>D&eacute;veloppeur actif</em></td>
-<td></td>
-<td></td>
-<td>Non</td>
-<td>Oui</td>
-</tr>
-<tr class="even">
 <td><strong>Postconditions</strong></td>
 <td></td>
 <td></td>
 <td></td>
-<td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><em>D&eacute;veloppeur mis &agrave; la corbeille</em></td>
 <td>Non</td>
+<td>Non</td>
+<td>Oui</td>
+</tr>
+<tr class="odd">
+<td><em>P&eacute;riodes de travail du d&eacute;veloppeur mises &agrave; la corbeille</em></td>
 <td>Non</td>
 <td>Non</td>
 <td>Oui</td>
 </tr>
 <tr class="even">
-<td><em>P&eacute;riodes de travail du d&eacute;veloppeur mises &agrave; la corbeille</em></td>
-<td>Non</td>
-<td>Non</td>
-<td>Non</td>
-<td>Oui</td>
-</tr>
-<tr class="odd">
 <td><strong>Nombre de tests</strong></td>
-<td>1</td>
 <td>2</td>
 <td>1</td>
 <td>1</td>
 </tr>
 </tbody>
 </table>
-<p>Tests <code>5</code>:</p>
+<p>Tests <code>4</code>:</p>
 <h3 id="mettre-une-t&acirc;che-&agrave;-la-corbeille">Mettre une t&acirc;che &agrave; la corbeille</h3>
 <h4 id="table-de-decision-5">Table de decision:</h4>
 <table>
@@ -947,7 +1033,6 @@ WIKIDOC TOCXSL -->
 <th>1</th>
 <th>2</th>
 <th>3</th>
-<th>4</th>
 </tr>
 </thead>
 <tbody>
@@ -956,53 +1041,40 @@ WIKIDOC TOCXSL -->
 <td>Non</td>
 <td>Oui</td>
 <td>Oui</td>
-<td>Oui</td>
 </tr>
 <tr class="even">
 <td><em>T&acirc;che existante</em></td>
 <td></td>
 <td>Non</td>
 <td>Oui</td>
-<td>Oui</td>
 </tr>
 <tr class="odd">
-<td><em>T&acirc;che active</em></td>
-<td></td>
-<td></td>
-<td>Non</td>
-<td>Oui</td>
-</tr>
-<tr class="even">
 <td><strong>Postconditions</strong></td>
 <td></td>
 <td></td>
 <td></td>
-<td></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><em>T&acirc;che mise &agrave; la corbeille</em></td>
 <td>Non</td>
+<td>Non</td>
+<td>Oui</td>
+</tr>
+<tr class="odd">
+<td><em>P&eacute;riodes de travail de la t&acirc;che mises &agrave; la corbeille</em></td>
 <td>Non</td>
 <td>Non</td>
 <td>Oui</td>
 </tr>
 <tr class="even">
-<td><em>P&eacute;riodes de travail de la t&acirc;che mises &agrave; la corbeille</em></td>
-<td>Non</td>
-<td>Non</td>
-<td>Non</td>
-<td>Oui</td>
-</tr>
-<tr class="odd">
 <td><strong>Nombre de tests</strong></td>
-<td>1</td>
 <td>2</td>
 <td>1</td>
 <td>1</td>
 </tr>
 </tbody>
 </table>
-<p>Tests <code>5</code>:</p>
+<p>Tests <code>4</code>:</p>
 <h1 id="3-conception">3 Conception</h1>
 <div class="wiki_only">
     <p>
@@ -1015,7 +1087,7 @@ WIKIDOC TOCXSL -->
 </div>
 <h2 id="31-diagrammes-de-classes">3.1 Diagrammes de classes</h2>
 <figure align="center">
-    <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/ClassDiagram/classDiagram_bis.png" alt="Diagramme de classes" width="100%">
+    <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/ClassDiagram/classDiagram_bis.png" alt="Diagramme de classes" width="55%">
     <figcaption align="center">Fig.8 - Diagramme de classes</figcaption>
 </figure>
 
@@ -1311,7 +1383,7 @@ WIKIDOC TOCXSL -->
 <h1 id="6-pr&eacute;paration-des-tests-unitaires">6 Pr&eacute;paration des tests unitaires</h1>
 <h2 id="61-classe-d&eacute;veloppeur">6.1 Classe <code>D&eacute;veloppeur</code></h2>
 <blockquote>
-<p>M&eacute;thode <code>D&eacute;veloppeur(String alias, String nom, String prenom)</code> de la classe <code>D&eacute;veloppeur</code></p>
+<p>M&eacute;thode <code>Daveloppeur(String alias, String nom, String prenom)</code> de la classe <code>Developpeur</code></p>
 </blockquote>
 <table>
 <thead>
@@ -1411,7 +1483,7 @@ WIKIDOC TOCXSL -->
 </tbody>
 </table>
 <blockquote>
-<p>M&eacute;tode <code>mettreALaCorbeille()</code> de la classe <code>D&eacute;veloppeur</code></p>
+<p>M&eacute;tode <code>mettreALaCorbeille()</code> de la classe <code>Developpeur</code></p>
 </blockquote>
 <table>
 <thead>
@@ -1441,7 +1513,7 @@ WIKIDOC TOCXSL -->
 </table>
 <h2 id="62-classe-t&acirc;che">6.2 Classe <code>T&acirc;che</code></h2>
 <blockquote>
-<p>M&eacute;thode <code>T&acirc;che(String nom, String id)</code> de la classe <code>T&acirc;che</code></p>
+<p>M&eacute;thode <code>Tache(String nom, String id, Activite activite)</code> de la classe <code>Tache</code></p>
 </blockquote>
 <table>
 <thead>
@@ -1450,6 +1522,9 @@ WIKIDOC TOCXSL -->
 <th style="text-align: center;">1</th>
 <th style="text-align: center;">2</th>
 <th style="text-align: center;">3</th>
+<th style="text-align: center;">4</th>
+<th style="text-align: center;">5</th>
+<th style="text-align: center;">6</th>
 </tr>
 </thead>
 <tbody>
@@ -1458,27 +1533,78 @@ WIKIDOC TOCXSL -->
 <td style="text-align: center;">F</td>
 <td style="text-align: center;">T</td>
 <td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
 </tr>
 <tr class="even">
 <td>id non null et non vide</td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;">F</td>
 <td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
 </tr>
 <tr class="odd">
+<td>activite non null</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="even">
+<td>activite active</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">T</td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="odd">
+<td>id unique</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="even">
 <td></td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="odd">
+<td><code>nom'</code> = nom</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">T</td>
 </tr>
 <tr class="even">
-<td><code>nom'</code> = nom</td>
+<td><code>id'</code> = id</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;">T</td>
 </tr>
 <tr class="odd">
-<td><code>id'</code> = id</td>
+<td><code>activite'</code> = activite</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;">T</td>
@@ -1487,6 +1613,9 @@ WIKIDOC TOCXSL -->
 <td>invariant()</td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
 <td style="text-align: center;">T</td>
 </tr>
 <tr class="odd">
@@ -1494,9 +1623,15 @@ WIKIDOC TOCXSL -->
 <td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
 </tr>
 <tr class="even">
 <td>L&egrave;ve une exception</td>
+<td style="text-align: center;">OUI</td>
+<td style="text-align: center;">OUI</td>
+<td style="text-align: center;">OUI</td>
 <td style="text-align: center;">OUI</td>
 <td style="text-align: center;">OUI</td>
 <td style="text-align: center;">NON</td>
@@ -1505,56 +1640,56 @@ WIKIDOC TOCXSL -->
 <td>Objet cr&eacute;&eacute;</td>
 <td style="text-align: center;">NON</td>
 <td style="text-align: center;">NON</td>
+<td style="text-align: center;">NON</td>
+<td style="text-align: center;">NON</td>
+<td style="text-align: center;">NON</td>
 <td style="text-align: center;">OUI</td>
 </tr>
 <tr class="even">
+<td>Activit&eacute; modifi&eacute;e</td>
+<td style="text-align: center;">NON</td>
+<td style="text-align: center;">NON</td>
+<td style="text-align: center;">NON</td>
+<td style="text-align: center;">NON</td>
+<td style="text-align: center;">NON</td>
+<td style="text-align: center;">OUI</td>
+</tr>
+<tr class="odd">
 <td>Nombre de jeu de tests</td>
 <td style="text-align: center;">2</td>
 <td style="text-align: center;">2</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
 <td style="text-align: center;">1</td>
 </tr>
 </tbody>
 </table>
 <blockquote>
-<p>M&eacute;thode <code>mettreALaCorbeille()</code> de la classe <code>T&acirc;che</code></p>
+<p>M&eacute;thode <code>mettreALaCorbeille()</code> de la classe <code>Tache</code></p>
 </blockquote>
 <table>
 <thead>
 <tr class="header">
 <th>Num&eacute;ro de test</th>
 <th style="text-align: center;">1</th>
-<th style="text-align: center;">2</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>actif = true</td>
-<td style="text-align: center;">T</td>
-<td style="text-align: center;">F</td>
-</tr>
-<tr class="even">
-<td>actif = false</td>
-<td style="text-align: center;">F</td>
-<td style="text-align: center;">T</td>
-</tr>
-<tr class="odd">
 <td></td>
-<td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
 </tr>
 <tr class="even">
 <td>L&egrave;ve une exception</td>
 <td style="text-align: center;">NON</td>
-<td style="text-align: center;">NON</td>
 </tr>
 <tr class="odd">
 <td>Objet mis &agrave; la corbeille</td>
 <td style="text-align: center;">OUI</td>
-<td style="text-align: center;">OUI</td>
 </tr>
 <tr class="even">
 <td>Nombre de jeu de tests</td>
-<td style="text-align: center;">1</td>
 <td style="text-align: center;">1</td>
 </tr>
 </tbody>
