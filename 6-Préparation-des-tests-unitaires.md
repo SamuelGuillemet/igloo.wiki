@@ -52,23 +52,22 @@
 
 > Méthode `Tache(String nom, String id, Activite activite)` de la classe `Tache`
 
-| Numéro de test           |  1  |  2  |  3  |  4  |  5  |  6  |
-| ------------------------ | :-: | :-: | :-: | :-: | :-: | :-: |
-| nom non null et non vide |  F  |  T  |  T  |  T  |  T  |  T  |
-| id non null et non vide  |     |  F  |  T  |  T  |  T  |  T  |
-| activite non null        |     |     |  F  |  T  |  T  |  T  |
-| activite active          |     |     |     |  F  |  T  |  T  |
-| id unique                |     |     |     |     |  F  |  T  |
-|                          |     |     |     |     |     |     |
-| `nom'` = nom             |     |     |     |     |     |  T  |
-| `id'` = id               |     |     |     |     |     |  T  |
-| `activite'` = activite   |     |     |     |     |     |  T  |
-| invariant()              |     |     |     |     |     |  T  |
-|                          |     |     |     |     |     |     |
-| Lève une exception       | OUI | OUI | OUI | OUI | OUI | NON |
-| Objet créé               | NON | NON | NON | NON | NON | OUI |
-| Activité modifiée        | NON | NON | NON | NON | NON | OUI |
-| Nombre de jeu de tests   |  2  |  2  |  1  |  1  |  1  |  1  |
+| Numéro de test           |  1  |  2  |  3  |  4  |  6  |
+| ------------------------ | :-: | :-: | :-: | :-: | :-: |
+| nom non null et non vide |  F  |  T  |  T  |  T  |  T  |
+| id non null et non vide  |     |  F  |  T  |  T  |  T  |
+| activite non null        |     |     |  F  |  T  |  T  |
+| activite active          |     |     |     |  F  |  T  |
+|                          |     |     |     |     |     |
+| `nom'` = nom             |     |     |     |     |  T  |
+| `id'` = id               |     |     |     |     |  T  |
+| `activite'` = activite   |     |     |     |     |  T  |
+| invariant()              |     |     |     |     |  T  |
+|                          |     |     |     |     |     |
+| Lève une exception       | OUI | OUI | OUI | OUI | NON |
+| Objet créé               | NON | NON | NON | NON | OUI |
+| Activité modifiée        | NON | NON | NON | NON | OUI |
+| Nombre de jeu de tests   |  2  |  2  |  1  |  1  |  1  |
 
 > Méthode `mettreALaCorbeille()` de la classe `Tache`
 
