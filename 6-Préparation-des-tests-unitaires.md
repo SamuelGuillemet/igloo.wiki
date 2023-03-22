@@ -35,16 +35,18 @@
 | --------------------------------------------- | :-: | :-: | :-: | :-: | :-: | :-: |
 |                                               |     |     |     |     |     |     |
 | periodeDeTravail non null                     |  F  |  T  |  T  |  T  |  T  |  T  |
-| periodeDeTravail déjà présente                |     |  F  |  T  |  T  |  T  |  T  |
-| periodeDeTravail non active                   |     |     |  F  |  T  |  T  |  T  |
-| periodeDeTravail associée au même développeur |     |     |     |  F  |  T  |  T  |
-| chevauchement avec une autre période          |     |     |     |     |  F  |  T  |
+| periodeDeTravail active                       |     |  F  |  T  |  T  |  T  |  T  |
+| periodeDeTravail associée au même développeur |     |     |  F  |  T  |  T  |  T  |
+| chevauchement avec une autre période          |     |     |     |  F  |  T  |  T  |
+| developeur actif                              |     |     |     |     |  F  |  T  |
 |                                               |     |     |     |     |     |     |
 | invariant()                                   |     |     |     |     |     |  T  |
 |                                               |     |     |     |     |     |     |
 | Lève une exception                            | OUI | OUI | OUI | OUI | OUI | NON |
 | periodeDeTravail ajoutée                      | NON | NON | NON | NON | NON | OUI |
 | Nombre de jeu de tests                        |  1  |  1  |  1  |  1  |  1  |  1  |
+
+Pour information, on en vérifie pas la présence dans la liste des périodes de travail du développeur car ce sera vérifier avec le chevauchement.
 
 <div class="breakafter"></div>
 
@@ -81,19 +83,20 @@
 
 > Méthode `ajouterPeriodeDeTravail(PeriodeDeTravail periodeDeTravail)` de la classe `Tache`
 
-| Numéro de test                            |  1  |  2  |  3  |  4  |  5  |
-| ----------------------------------------- | :-: | :-: | :-: | :-: | :-: |
-|                                           |     |     |     |     |     |
-| periodeDeTravail non null                 |  F  |  T  |  T  |  T  |  T  |
-| periodeDeTravail déjà présente            |     |  F  |  T  |  T  |  T  |
-| periodeDeTravail non active               |     |     |  F  |  T  |  T  |
-| periodeDeTravail associée à la même tâche |     |     |     |  F  |  T  |
-|                                           |     |     |     |     |     |
-| invariant()                               |     |     |     |     |  T  |
-|                                           |     |     |     |     |     |
-| Lève une exception                        | OUI | OUI | OUI | OUI | NON |
-| periodeDeTravail ajoutée                  | NON | NON | NON | NON | OUI |
-| Nombre de jeu de tests                    |  1  |  1  |  1  |  1  |  1  |
+| Numéro de test                            |  1  |  2  |  3  |  4  |  5  |  6  |
+| ----------------------------------------- | :-: | :-: | :-: | :-: | :-: | :-: |
+|                                           |     |     |     |     |     |     |
+| periodeDeTravail non null                 |  F  |  T  |  T  |  T  |  T  |  T  |
+| periodeDeTravail déjà présente            |     |  F  |  T  |  T  |  T  |  T  |
+| periodeDeTravail active                   |     |     |  F  |  T  |  T  |  T  |
+| periodeDeTravail associée à la même tâche |     |     |     |  F  |  T  |  T  |
+| tache active                              |     |     |     |     |  F  |  T  |
+|                                           |     |     |     |     |     |     |
+| invariant()                               |     |     |     |     |     |  T  |
+|                                           |     |     |     |     |     |     |
+| Lève une exception                        | OUI | OUI | OUI | OUI | OUI | NON |
+| periodeDeTravail ajoutée                  | NON | NON | NON | NON | NON | OUI |
+| Nombre de jeu de tests                    |  1  |  1  |  1  |  1  |  1  |  1  |
 
 <div class="breakafter"></div>
 
@@ -101,24 +104,26 @@
 
 > Méthode `PeriodeDeTravail(Instant debut, Instant fin, Tache tache, Developpeur developpeur)` de la classe `PeriodeDeTravail`
 
-| Numéro de test               |  1  |  2  |  3  |  4  |  5  |  6  |  7  |  8  |
-| ---------------------------- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| debut non null               |  F  |  T  |  T  |  T  |  T  |  T  |  T  |  T  |
-| fin non null                 |     |  F  |  T  |  T  |  T  |  T  |  T  |  T  |
-| tache non null               |     |     |  F  |  T  |  T  |  T  |  T  |  T  |
-| developpeur non null         |     |     |     |  F  |  T  |  T  |  T  |  T  |
-| intervalle correct           |     |     |     |     |  F  |  T  |  T  |  T  |
-| developpeur correct          |     |     |     |     |     |  F  |  T  |  T  |
-| tache correcte               |     |     |     |     |     |     |  F  |  T  |
-|                              |     |     |     |     |     |     |     |     |
-| `intervalle'` = intervalle   |     |     |     |     |     |     |     |  T  |
-| `tache'` = tache             |     |     |     |     |     |     |     |  T  |
-| `developpeur'` = developpeur |     |     |     |     |     |     |     |  T  |
-| invariant()                  |     |     |     |     |     |     |     |  T  |
-|                              |     |     |     |     |     |     |     |     |
-| Lève une exception           | OUI | OUI | OUI | OUI | OUI | OUI | OUI | NON |
-| Objet créé                   | NON | NON | NON | NON | NON | NON | NON | OUI |
-| Nombre de jeu de tests       |  1  |  1  |  1  |  1  |  1  |  1  |  1  |  1  |
+| Numéro de test               |  1  |  2  |  3  |  4  |  5  |  6  |  7  |  8  | 9   | 10  |
+| ---------------------------- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | --- | --- |
+| debut non null               |  F  |  T  |  T  |  T  |  T  |  T  |  T  |  T  | T   | T   |
+| fin non null                 |     |  F  |  T  |  T  |  T  |  T  |  T  |  T  | T   | T   |
+| tache non null               |     |     |  F  |  T  |  T  |  T  |  T  |  T  | T   | T   |
+| tache active                 |     |     |     |  F  |  T  |  T  |  T  |  T  | T   | T   |
+| developpeur non null         |     |     |     |     |  F  |  T  |  T  |  T  | T   | T   |
+| developpeur actif            |     |     |     |     |     |  F  |  T  |  T  | T   | T   |
+| intervalle correct           |     |     |     |     |     |     |  F  |  T  | T   | T   |
+| developpeur correct          |     |     |     |     |     |     |     |  F  | T   | T   |
+| tache correcte               |     |     |     |     |     |     |     |     | F   | T   |
+|                              |     |     |     |     |     |     |     |     |     |     |
+| `intervalle'` = intervalle   |     |     |     |     |     |     |     |     |     | T   |
+| `tache'` = tache             |     |     |     |     |     |     |     |     |     | T   |
+| `developpeur'` = developpeur |     |     |     |     |     |     |     |     |     | T   |
+| invariant()                  |     |     |     |     |     |     |     |     |     | T   |
+|                              |     |     |     |     |     |     |     |     |     |     |
+| Lève une exception           | OUI | OUI | OUI | OUI | OUI | OUI | OUI | OUI | OUI | NON |
+| Objet créé                   | NON | NON | NON | NON | NON | NON | NON | NON | NON | OUI |
+| Nombre de jeu de tests       |  1  |  1  |  1  |  1  |  1  |  1  |  1  |  1  | 1   | 1   |
 
 > Méthode `mettreALaCorbeille()` de la classe `PeriodeDeTravail`
 
@@ -160,16 +165,17 @@
 
 > Méthode `ajouterTache(Tache tache)` de la classe `Activite`
 
-| Numéro de test                      |  1  |  2  |  3  |  4  |  5  |
-| ----------------------------------- | :-: | :-: | :-: | :-: | :-: |
-|                                     |     |     |     |     |     |
-| tache non null                      |  F  |  T  |  T  |  T  |  T  |
-| tache déjà présente                 |     |  F  |  T  |  T  |  T  |
-| tache associée non active           |     |     |  F  |  T  |  T  |
-| tache associée à une autre activité |     |     |     |  F  |  T  |
-|                                     |     |     |     |     |     |
-| invariant()                         |     |     |     |     |  T  |
-|                                     |     |     |     |     |     |
-| Lève une exception                  | OUI | OUI | OUI | OUI | NON |
-| tache ajoutée                       | NON | NON | NON | NON | OUI |
-| Nombre de jeu de tests              |  1  |  1  |  1  |  1  |  1  |
+| Numéro de test                      |  1  |  2  |  3  |  4  |  5  |  6  |
+| ----------------------------------- | :-: | :-: | :-: | :-: | :-: | :-: |
+|                                     |     |     |     |     |     |     |
+| tache non null                      |  F  |  T  |  T  |  T  |  T  |  T  |
+| tache déjà présente                 |     |  F  |  T  |  T  |  T  |  T  |
+| tache associée non active           |     |     |  F  |  T  |  T  |  T  |
+| tache associée à une autre activité |     |     |     |  F  |  T  |  T  |
+| activité active                     |     |     |     |     |  F  |  T  |
+|                                     |     |     |     |     |     |     |
+| invariant()                         |     |     |     |     |     |  T  |
+|                                     |     |     |     |     |     |     |
+| Lève une exception                  | OUI | OUI | OUI | OUI | OUI | NON |
+| tache ajoutée                       | NON | NON | NON | NON | NON | OUI |
+| Nombre de jeu de tests              |  1  |  1  |  1  |  1  |  1  |  1  |

@@ -1,0 +1,50 @@
+@startuml InterfaceDiagram
+
+skinparam Linetype ortho
+
+interface IElementJetable {
+    +estActif(): boolean
+    +mettreALaCorbeille(): void
+}
+
+interface IPeriodeDeTravail {
+    +getIntervalle(): IntervalleInstants
+    +getDeveloppeur(): IDeveloppeur
+    +getTache(): ITache
+}
+
+interface ITache {
+    +getNom(): String
+    +getId(): String
+    +getPeriodesDeTravail(): ArrayList<IPeriodeDeTravail>
+    +getActivite(): IActivite
+    +ajouterPeriodeDeTravail(periodeDeTravail: IPeriodeDeTravail): void
+}
+
+interface IDeveloppeur {
+    +ajouterPeriodeDeTravail(periodeDeTravail: IPeriodeDeTravail): void
+    +getAlias(): String
+    +getNom(): String
+    +getPrenom(): String
+    +getPeriodesDeTravail(): ArrayList<IPeriodeDeTravail>
+}
+
+interface IActivite {
+    +ajouterTache(tache: ITache): void
+    +getNom(): String
+    +getId(): String
+    +getTaches(): Collection<ITache>
+    +getTache(id: String): ITache
+}
+
+
+IElementJetable <|-- IPeriodeDeTravail
+IElementJetable <|-- IDeveloppeur
+IElementJetable <|-- IActivite
+IElementJetable <|-- ITache
+
+IPeriodeDeTravail <--> IDeveloppeur
+IPeriodeDeTravail <--> ITache
+ITache <--> IActivite
+
+@enduml
