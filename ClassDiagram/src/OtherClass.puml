@@ -2,8 +2,9 @@
 
 left to right direction
 
-class Utils {
+abstract Utils {
   +filterPrintType<T extends ElementJetable>(collection: Collection<T>, printType: PrintType): List<T>
+  +printCollection(collection: Collection<? extends ElementJetable>, printType: PrintType): String
 }
 
 

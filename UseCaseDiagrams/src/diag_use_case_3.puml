@@ -9,13 +9,15 @@ actor Utilisateur #Orange;line:Orange;line.bold
 package "Gestion des tâches" {
     usecase "== Créer une tâche" as UC3 #PaleGreen;line:Green;line.bold
     usecase "== Mettre une tâche à la corbeille" as UC7 #PaleGreen;line:Green;line.bold
-    usecase "== Afficher les tâches" as UC10 #PaleGreen;line:Green;line.bold
+    usecase "== Afficher les tâches d'une activité" as UC10 #PaleGreen;line:Green;line.bold
+    usecase "== Afficher les tâches à la corbeille" as UC11 #PaleGreen;line:Green;line.bold
     usecase "== Restaurer une tâche" as UC23 #PaleGreen;line:Green;line.bold
 }
 
 Utilisateur -- UC3
 Utilisateur -- UC7
 Utilisateur -- UC10
+Utilisateur -- UC11
 Utilisateur -- UC23
 
 @enduml
