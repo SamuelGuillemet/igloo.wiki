@@ -1570,9 +1570,16 @@ WIKIDOC TOCXSL -->
     <figcaption align="center">Fig.8 - Diagramme de classes</figcaption>
 </figure>
 
+<div class="breakafter"></div>
+
 <figure align="center">
     <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/ClassDiagram/otherClassDiagram.png" alt="Diagramme de classes" width="100%">
     <figcaption align="center">Fig.9 - Diagramme de classes suppl&#xE9;mentaire</figcaption>
+</figure>
+
+<figure align="center">
+    <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/ClassDiagram/InterfaceDiagram.png" alt="Diagramme de classes" width="100%">
+    <figcaption align="center">Fig.10 - Diagramme de classes des interfaces</figcaption>
 </figure>
 
 <div class="breakafter"></div>
@@ -1580,7 +1587,7 @@ WIKIDOC TOCXSL -->
 <h3 id="cr&#xE9;er-un-d&#xE9;veloppeur">Cr&#xE9;er un d&#xE9;veloppeur</h3>
 <figure align="center">
     <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/SequenceDiagrams/UC1.png" alt="Cr&#xE9;er un d&#xE9;veloppeur" width="100%">
-    <figcaption align="center">Fig.9 - Diagramme de s&#xE9;quence de cr&#xE9;ation d&apos;un d&#xE9;veloppeur</figcaption>
+    <figcaption align="center">Fig.11 - Diagramme de s&#xE9;quence de cr&#xE9;ation d&apos;un d&#xE9;veloppeur</figcaption>
 </figure>
 
 <div class="breakafter"></div>
@@ -1588,7 +1595,7 @@ WIKIDOC TOCXSL -->
 <h3 id="cr&#xE9;er-une-activit&#xE9;">Cr&#xE9;er une activit&#xE9;</h3>
 <figure align="center">
     <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/SequenceDiagrams/UC2.png" alt="Cr&#xE9;er uneactivit&#xE9;" width="100%">
-    <figcaption align="center">Fig.10 - Diagramme de s&#xE9;quence de cr&#xE9;ation d&apos;une activit&#xE9;e</figcaption>
+    <figcaption align="center">Fig.12 - Diagramme de s&#xE9;quence de cr&#xE9;ation d&apos;une activit&#xE9;e</figcaption>
 </figure>
 
 <div class="breakafter"></div>
@@ -1596,7 +1603,7 @@ WIKIDOC TOCXSL -->
 <h3 id="cr&#xE9;er-une-t&#xE2;che">Cr&#xE9;er une t&#xE2;che</h3>
 <figure align="center">
     <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/SequenceDiagrams/UC3.png" alt="Cr&#xE9;er une t&#xE2;che" width="100%">
-    <figcaption align="center">Fig.11 - Diagramme de s&#xE9;quence de cr&#xE9;ation d&apos;une t&#xE2;che</figcaption>
+    <figcaption align="center">Fig.13 - Diagramme de s&#xE9;quence de cr&#xE9;ation d&apos;une t&#xE2;che</figcaption>
 </figure>
 
 <div class="breakafter"></div>
@@ -1604,7 +1611,7 @@ WIKIDOC TOCXSL -->
 <h2 id="41-diagramme-des-machines-&#xE0;-&#xE9;tats-des-d&#xE9;veloppeurs">4.1 Diagramme des machines &#xE0; &#xE9;tats des d&#xE9;veloppeurs</h2>
 <figure align="center">
     <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/StateDiagrams/State1.png" alt="Diagramme des machines &#xE0; &#xE9;tats des d&#xE9;veloppeurs" width="50%" >
-    <figcaption align="center">Fig.12 - Diagramme des machines &#xE0; &#xE9;tats des d&#xE9;veloppeurs</figcaption>
+    <figcaption align="center">Fig.14 - Diagramme des machines &#xE0; &#xE9;tats des d&#xE9;veloppeurs</figcaption>
 </figure>
 
 <p>Invariant de la classe <code>D&#xE9;veloppeur</code> :</p>
@@ -1619,7 +1626,7 @@ WIKIDOC TOCXSL -->
 <h2 id="42-diagramme-des-machines-&#xE0;-&#xE9;tats-des-t&#xE2;ches">4.2 Diagramme des machines &#xE0; &#xE9;tats des t&#xE2;ches</h2>
 <figure align="center">
     <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/StateDiagrams/State2.png" alt="Diagramme des machines &#xE0; &#xE9;tats des t&#xE2;ches" width="50%">
-    <figcaption align="center">Fig.13 - Diagramme des machines &#xE0; &#xE9;tats des t&#xE2;ches</figcaption>
+    <figcaption align="center">Fig.15 - Diagramme des machines &#xE0; &#xE9;tats des t&#xE2;ches</figcaption>
 </figure>
 
 <p>Invariant de la classe <code>T&#xE2;che</code> :</p>
@@ -1629,17 +1636,6 @@ WIKIDOC TOCXSL -->
 <li><code>activite</code> ne peut pas &#xEA;tre <code>null</code></li>
 <li><code>periodeDeTravail</code> ne peut pas &#xEA;tre <code>null</code></li>
 </ul>
-<div class="wiki_only">
-
-<div class="sourceCode" id="cb1"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true"></a><span class="kw">public</span> <span class="kw">class</span> T&#xE2;che {</span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true"></a>    <span class="co">// ...</span></span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true"></a>    <span class="kw">public</span> <span class="dt">boolean</span> <span class="fu">invariant</span>() {</span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true"></a>        <span class="kw">return</span> nom != <span class="kw">null</span> &amp;&amp; !nom.<span class="fu">isBlank</span>() &amp;&amp; id != <span class="kw">null</span> &amp;&amp; !id.<span class="fu">isBlank</span>();</span>
-<span id="cb1-5"><a href="#cb1-5" aria-hidden="true"></a>    }</span>
-<span id="cb1-6"><a href="#cb1-6" aria-hidden="true"></a></span>
-<span id="cb1-7"><a href="#cb1-7" aria-hidden="true"></a>    <span class="co">// ...</span></span>
-<span id="cb1-8"><a href="#cb1-8" aria-hidden="true"></a>}</span></code></pre></div>
-</div>
 <div class="breakafter"></div>
 <h1 id="5-fiche-des-classes">5 Fiche des classes</h1>
 <h2 id="51-classe-d&#xE9;veloppeur">5.1 Classe <code>D&#xE9;veloppeur</code></h2>

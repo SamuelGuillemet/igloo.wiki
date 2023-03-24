@@ -31,8 +31,17 @@ class Tache {
     + toString(): **String**
 }
 
+interface ITache {
+    +getNom(): **String**
+    +getId(): **String**
+    +getPeriodesDeTravail(): **ArrayList<IPeriodeDeTravail>**
+    +getActivite(): **IActivite**
+    +ajouterPeriodeDeTravail(periodeDeTravail: **IPeriodeDeTravail**): **void**
+}
+
 !include ElementJetable.puml
 
-Tache -|> ElementJetable
+Tache --|> ElementJetable
+ITache <|.. Tache
 
 @enduml

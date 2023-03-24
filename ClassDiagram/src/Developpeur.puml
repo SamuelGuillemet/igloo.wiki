@@ -31,8 +31,17 @@ class Developpeur {
     + toString(): **String**
 }
 
+interface IDeveloppeur {
+    +ajouterPeriodeDeTravail(periodeDeTravail: **IPeriodeDeTravail**): **void**
+    +getAlias(): **String**
+    +getNom(): **String**
+    +getPrenom(): **String**
+    +getPeriodesDeTravail(): **ArrayList<IPeriodeDeTravail>**
+}
+
 !include ElementJetable.puml
 
-Developpeur -|> ElementJetable
+Developpeur --|> ElementJetable
+IDeveloppeur <|.. Developpeur
 
 @enduml
