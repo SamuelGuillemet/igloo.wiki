@@ -1,44 +1,45 @@
 @startuml classDiagram_bis
 
 scale 2
-skinparam Linetype ortho
+skinparam Linetype polyline
+skinparam classAttributeIconSize 0
 
 class SuiPro {
     - nomDeProjet : String
-    ..Membre par aggregation..
-    - activites : LinkedHashMap<String, Activite>
-    - developpeurs : LinkedHashMap<String, Developpeur>
-    - corbeille : Corbeille
+    ' ..Membre par aggregation..
+    ' - activites : LinkedHashMap<String, Activite>
+    ' - developpeurs : LinkedHashMap<String, Developpeur>
+    ' - corbeille : Corbeille
 }
 
 class Activite {
     - nom : String
     - id : String
-    ..Membre par association..
-    - taches : LinkedHashMap<String, Tache>
+    ' ..Membre par association..
+    ' - taches : LinkedHashMap<String, Tache>
 }
 
 class Tache {
     - nom : String
     - id : String
-    ..Membre par association..
-    - periodesDeTravail : ArrayList<PeriodeDeTravail>
-    - activite : Activite
+    ' ..Membre par association..
+    ' - periodesDeTravail : ArrayList<PeriodeDeTravail>
+    ' - activite : Activite
 }
 
 class PeriodeDeTravail {
     - intervalle : IntervalleInstants
-    ..Membre par association..
-    - developpeur : Developpeur
-    - tache : Tache
+    ' ..Membre par association..
+    ' - developpeur : Developpeur
+    ' - tache : Tache
 }
 
 class Developpeur {
     - nom : String
     - prenom : String
     - alias : String
-    ..Membre par association..
-    - periodesDeTravail : ArrayList<PeriodeDeTravail>
+    ' ..Membre par association..
+    ' - periodesDeTravail : ArrayList<PeriodeDeTravail>
 }
 
 class Corbeille {
@@ -46,7 +47,7 @@ class Corbeille {
 }
 
 abstract class ElementJetable {
-    - actif : boolean
+    - enFonctionnement : boolean
 }
 
 
@@ -69,8 +70,8 @@ abstract class ElementJetable {
 
 ' Corbeille  -down-> "*" ElementJetable : \t\n
 
-SuiPro "1" o--> "*" Activite
 SuiPro "1" o--> "*" Developpeur
+SuiPro "1" o--> "*" Activite
 SuiPro "1" o--> "1" Corbeille
 
 
@@ -79,12 +80,12 @@ ElementJetable <|-- Tache
 ElementJetable <|-- Developpeur
 ElementJetable <|-- PeriodeDeTravail
 
-Activite "1" <--> "*" Tache
-Tache "1" <--> "*" PeriodeDeTravail
+Activite "1" -- "*" Tache
+Tache "1" -- "*" PeriodeDeTravail
 
-PeriodeDeTravail "*" <--> "1" Developpeur
+PeriodeDeTravail "*" -- "1" Developpeur
 
-Corbeille  --> "*" ElementJetable
+Corbeille -- "*" ElementJetable
 
 
 
