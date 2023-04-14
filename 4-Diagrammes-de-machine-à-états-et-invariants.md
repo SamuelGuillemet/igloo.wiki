@@ -4,7 +4,7 @@
 
 <figure align="center">
     <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/StateDiagrams/State1.png" alt="Diagramme des machines à états des développeurs" width="50%" >
-    <figcaption align="center">Fig.14 - Diagramme des machines à états des développeurs</figcaption>
+    <figcaption align="center">Fig.16 - Diagramme des machines à états des développeurs</figcaption>
 </figure>
 
 Invariant de la classe `Développeur` :
@@ -20,7 +20,7 @@ Invariant de la classe `Développeur` :
 
 <figure align="center">
     <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/StateDiagrams/State2.png" alt="Diagramme des machines à états des tâches" width="50%">
-    <figcaption align="center">Fig.15 - Diagramme des machines à états des tâches</figcaption>
+    <figcaption align="center">Fig.17 - Diagramme des machines à états des tâches</figcaption>
 </figure>
 
 Invariant de la classe `Tâche` :
@@ -29,5 +29,6 @@ Invariant de la classe `Tâche` :
 - `id` ne peut pas être `null` ou vide
 - `activite` ne peut pas être `null`
 - `periodeDeTravail` ne peut pas être `null`
+- `labels` ne peut pas être `null`
 
 <div class="breakafter"></div>

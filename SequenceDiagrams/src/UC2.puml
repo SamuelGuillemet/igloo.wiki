@@ -6,6 +6,7 @@ title Création d'une activité
 actor Développeur as Utilisateur #Orange
 control SuiPro as SuiPro
 participant "activite : Activité" as Entity
+participant Corbeille as Corbeille
 
 
 Utilisateur -> SuiPro : creeActivite(nom, id)
@@ -22,9 +23,8 @@ opt nom et id non vide et non null
         Entity --> SuiPro -- : activite: Activité
 
         SuiPro -> SuiPro: ajouterActivite(activite)
+        SuiPro -> Corbeille : subscribe(activite)
     end 
 end
-
-SuiPro --> Utilisateur ++: activite: Activité
 
 @enduml

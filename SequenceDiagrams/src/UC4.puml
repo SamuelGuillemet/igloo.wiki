@@ -1,0 +1,34 @@
+@startuml UC4
+
+title Mattre un développeur à la corbeille
+
+
+actor Développeur as Utilisateur #Orange
+control SuiPro as SuiPro
+participant "developpeur : Développeur" as Entity
+participant "p : PeriodeDeTravail" as PeriodeDeTravail
+participant "corbeille : Corbeille" as Corbeille
+
+
+Utilisateur -> SuiPro : mettreUnDeveloppeurALaCorbeille(alias)
+activate SuiPro 
+deactivate Utilisateur
+
+opt alias non vide et non null
+
+    SuiPro -> SuiPro: dev = chercherDeveloppeur(alias): Développeur
+
+    opt dev est non null
+        SuiPro -> Entity: mettreALaCorbeille(corbeille)
+        activate Entity
+        Entity -> Entity: setEnFonctionnement(false)
+        Entity -> Corbeille : ajouterALaCorbeille(dev)
+        Entity -> PeriodeDeTravail -- : mettreALaCorbeille(corbeille)
+        activate PeriodeDeTravail
+        PeriodeDeTravail -> PeriodeDeTravail: setEnFonctionnement(false)
+        PeriodeDeTravail -> Corbeille : ajouterALaCorbeille(p)
+        deactivate PeriodeDeTravail
+    end 
+end
+
+@enduml

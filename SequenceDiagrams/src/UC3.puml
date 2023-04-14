@@ -5,8 +5,9 @@ title Création d'une tâche
 
 actor Développeur as Utilisateur #Orange
 control SuiPro as SuiPro
-participant "tache: Tâche" as Entity
+participant "tache: Tache" as Entity
 participant "activite:Activité" as ACT
+participant Corbeille as Corbeille
 
 
 Utilisateur -> SuiPro : creeTache(nom, id, activiteId)
@@ -19,25 +20,23 @@ opt nom, id et activiteId non vide et non null
 
     opt activite est non null
     
-        SuiPro -> ACT ++: active = estEnFonctionnement(): bool
-        ACT --> SuiPro -- : active: bool
+        SuiPro -> ACT ++: enFonctionnement = estEnFonctionnement(): bool
+        ACT --> SuiPro -- : enFonctionnement: bool
 
-        opt active est true
+        opt enFonctionnement est true
 
             SuiPro -> ACT ++: t = getTache(id): Tâche
-            ACT --> SuiPro -- : t: Tâche
+            ACT --> SuiPro -- : t: Tache
 
             opt t est null
                 SuiPro -> Entity **: create(nom, id, activite)
                 activate Entity
-                Entity -> ACT ++ : ajouterTache(tache)
-                ACT --> Entity --
-                Entity --> SuiPro --
+                Entity -> ACT : ajouterTache(tache)
+                Entity --> SuiPro -- : tache: Tache
+                SuiPro -> Corbeille : subscribe(tache)
             end
         end   
     end
 end
-
-SuiPro --> Utilisateur ++ 
 
 @enduml

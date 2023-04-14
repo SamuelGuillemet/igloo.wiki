@@ -1,50 +1,80 @@
 @startuml InterfaceDiagram
 
 skinparam Linetype ortho
+skinparam classAttributeIconSize 0
 
-interface IElementJetable {
-    +estActif(): boolean
-    +mettreALaCorbeille(): void
+
+together {
+    interface ICorbeille
+    interface ILabel
+    
+}
+
+interface ILabel {
+    +getId(): String
+}
+
+interface ICorbeille {
+    +ajouterALaCorbeille(element: IElementJetable): void
+    +supprimerDeLaCorbeille(element: IElementJetable): void
+    +getElementsJetable(type: Class<T>): List<T>
+    +viderLaCorbeille(): void
+}
+hide empty methods
+interface Subscriber<<IElementJetable>>
+
+interface IElementJetable extends Subscriber {
+    + estEnFonctionnement(): boolean
+    + mettreALaCorbeille(corbeille: ICorbeille): void
+    + restaurer(corbeille: ICorbeille): void
 }
 
 interface IPeriodeDeTravail {
     +getIntervalle(): IntervalleInstants
     +getDeveloppeur(): IDeveloppeur
     +getTache(): ITache
+    +calculerTempsDeTravail(): double
 }
 
-interface ITache {
-    +getNom(): String
+interface ITache extends Labelisable {
     +getId(): String
-    +getPeriodesDeTravail(): ArrayList<IPeriodeDeTravail>
+    +getPeriodesDeTravail(): Collection<IPeriodeDeTravail>
     +getActivite(): IActivite
     +ajouterPeriodeDeTravail(periodeDeTravail: IPeriodeDeTravail): void
+    +calculerTempsDeTravail(): double
 }
 
 interface IDeveloppeur {
     +ajouterPeriodeDeTravail(periodeDeTravail: IPeriodeDeTravail): void
     +getAlias(): String
-    +getNom(): String
-    +getPrenom(): String
-    +getPeriodesDeTravail(): ArrayList<IPeriodeDeTravail>
+    +getPeriodesDeTravail(): Collection<IPeriodeDeTravail>
+    +calculerTempsDeTravail(): double
 }
 
-interface IActivite {
+interface IActivite extends Labelisable {
     +ajouterTache(tache: ITache): void
-    +getNom(): String
     +getId(): String
     +getTaches(): Collection<ITache>
     +getTache(id: String): ITache
+    +calculerTempsDeTravail(): double
 }
 
+
+interface Labelisable {
+    +ajouterLabel(ILabel label) : void
+    +getLabels(): List<ILabel>
+}
+
+
+hide attributes
 
 IElementJetable <|-- IPeriodeDeTravail
 IElementJetable <|-- IDeveloppeur
 IElementJetable <|-- IActivite
 IElementJetable <|-- ITache
 
-IPeriodeDeTravail <--> IDeveloppeur
-IPeriodeDeTravail <--> ITache
-ITache <--> IActivite
+IPeriodeDeTravail -- IDeveloppeur
+IPeriodeDeTravail -- ITache
+ITache -right- IActivite
 
 @enduml

@@ -6,6 +6,7 @@ title Création d'un développeur
 actor Développeur as Utilisateur #Orange
 control SuiPro as SuiPro
 participant "developpeur : Développeur" as Entity
+participant Corbeille as Corbeille
 
 
 Utilisateur -> SuiPro : creeDeveloppeur(nom, prenom, alias)
@@ -22,9 +23,8 @@ opt non, prenom et alias non vide et non null
         Entity --> SuiPro -- : developpeur: Développeur
 
         SuiPro -> SuiPro: ajouterDeveloppeur(developpeur)
+        SuiPro -> Corbeille : subscribe(developpeur)
     end 
 end
-
-SuiPro --> Utilisateur ++: developpeur: Développeur
 
 @enduml

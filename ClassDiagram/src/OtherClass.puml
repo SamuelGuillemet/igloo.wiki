@@ -3,8 +3,8 @@
 left to right direction
 
 abstract Utils {
-  +filterPrintType<T extends ElementJetable>(collection: Collection<T>, printType: PrintType): List<T>
-  +printCollection(collection: Collection<? extends ElementJetable>, printType: PrintType): String
+  +filterPrintType<T extends IElementJetable>(collection: Collection<T>, printType: PrintType): List<T>
+  +printCollection(collection: Collection<? extends IElementJetable>): String
 }
 
 

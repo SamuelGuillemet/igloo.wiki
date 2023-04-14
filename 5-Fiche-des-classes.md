@@ -5,7 +5,7 @@
 | `Developpeur`                                                         |
 | :-------------------------------------------------------------------- |
 | **Attributs par association**                                         |
-| - `periodesDeTravail`: ArrayList\<PeriodeDeTravail>                   |
+| - `periodesDeTravail`: List\<PeriodeDeTravail>                        |
 |                                                                       |
 | **Attributs modifiables**                                             |
 | - `alias`: String                                                     |
@@ -13,7 +13,7 @@
 | - `prenom`: String                                                    |
 |                                                                       |
 | **Attributs par héritage de ElementJetable**                          |
-| - `actif`: boolean                                                    |
+| - `enFonctionnement`: boolean                                         |
 |                                                                       |
 | **Constructeur**                                                      |
 | + `Developpeur(alias: String, nom: String, prenom: String)`           |
@@ -21,23 +21,25 @@
 | **Méthodes**                                                          |
 | + `ajouterPeriodeDeTravail(periodeDeTravail: PeriodeDeTravail)`: void |
 | + `invariant()`: boolean                                              |
+| + `calculerTempsTravail()`: double                                    |
 |                                                                       |
 | **Getters**                                                           |
 | + `getAlias()`: String                                                |
 | + `getNom()`: String                                                  |
 | + `getPrenom()`: String                                               |
-| + `getPeriodesDeTravail()`: ArrayList\<PeriodeDeTravail>              |
+| + `getPeriodesDeTravail()`: Collection\<PeriodeDeTravail>             |
 |                                                                       |
-| **Redéfinitions**                                                     |
+| **Redéfinitions de Object**                                           |
 | + `hashCode()`: int                                                   |
 | + `equals(obj: Object)`: boolean                                      |
 | + `toString()`: String                                                |
-| + `mettreALaCorbeille()`: void                                        |
-| + `restaurer()`: void                                                 |
-
-<figure align="center">
-    <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/ClassDiagram/Developpeur.png" alt="Diagramme de classe developpeur" width="75%">
-</figure>
+|                                                                       |
+| **Spécification de ElementJetable**                                   |
+| + `specificMettreALaCorbeille(corbeille: Corbeille)`: void            |
+| + `specificRestaurer(corbeille: Corbeille)`: void                     |
+|                                                                       |
+| **Redéfinitions de Subsciber**                                        |
+| + `onNext(elementJetable: ElementJetable)`: void                      |
 
 <div class="breakafter"></div>
 
@@ -46,15 +48,16 @@
 | `Tache`                                                               |
 | :-------------------------------------------------------------------- |
 | **Attributs par association**                                         |
-| - `periodesDeTravail`: ArrayList\<PeriodeDeTravail>                   |
+| - `periodesDeTravail`: List\<PeriodeDeTravail>                        |
 | - `activite`: Activite                                                |
+| - `labels`: List\<Label>                                              |
 |                                                                       |
 | **Attributs modifiables**                                             |
 | - `nom`: String                                                       |
 | - `id`: String                                                        |
 |                                                                       |
 | **Attributs par héritage de ElementJetable**                          |
-| - `actif`: boolean                                                    |
+| - `enFonctionnement`: boolean                                         |
 |                                                                       |
 | **Constructeur**                                                      |
 | + `Tache(nom: String, id: String, activite: Activite)`                |
@@ -62,26 +65,26 @@
 | **Méthodes**                                                          |
 | + `ajouterPeriodeDeTravail(periodeDeTravail: PeriodeDeTravail)`: void |
 | + `invariant()`: boolean                                              |
+| + `calculerTempsTravail()`: double                                    |
+| + `ajouterLabel(label: Label)`: void                                  |
 |                                                                       |
 | **Getters**                                                           |
 | + `getNom()`: String                                                  |
 | + `getId()`: String                                                   |
-| + `getPeriodesDeTravail()`: ArrayList\<PeriodeDeTravail>              |
+| + `getPeriodesDeTravail()`: List\<PeriodeDeTravail>                   |
 | + `getActivite()`: Activite                                           |
-|                                                                       |
-| **Redéfinitions**                                                     |
-| + `toString()`: String                                                |
-| + `mettreALaCorbeille()`: void                                        |
+| + `getLabels()`: List\<Label>                                         |
 |                                                                       |
 | **Redéfinitions de Object**                                           |
-| + `equals(obj: Object)`: boolean                                      |
 | + `hashCode()`: int                                                   |
+| + `equals(obj: Object)`: boolean                                      |
 | + `toString()`: String                                                |
-| + `mettreALaCorbeille()`: void                                        |
-| + `restaurer()`: void                                                 |
-
-<figure align="center">
-    <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/ClassDiagram/Tache.png" alt="Diagramme de classe tache" width="75%">
-</figure>
+|                                                                       |
+| **Spécification de ElementJetable**                                   |
+| + `specificMettreALaCorbeille(corbeille: Corbeille)`: void            |
+| + `specificRestaurer(corbeille: Corbeille)`: void                     |
+|                                                                       |
+| **Redéfinitions de Subsciber**                                        |
+| + `onNext(elementJetable: ElementJetable)`: void                      |
 
 <div class="breakafter"></div>

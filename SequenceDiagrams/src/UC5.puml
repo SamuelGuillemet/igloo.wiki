@@ -1,0 +1,39 @@
+@startuml UC5
+
+title Mattre une tache à la corbeille
+
+actor Développeur as Utilisateur #Orange
+control SuiPro as SuiPro
+participant "act : Activite" as Activite
+participant "tache : Tache" as Entity
+participant "p : PeriodeDeTravail" as PeriodeDeTravail
+participant "corbeille : Corbeille" as Corbeille
+
+
+Utilisateur -> SuiPro : mettreUneTacheALaCorbeille(actId, tacheId)
+activate SuiPro 
+deactivate Utilisateur
+
+opt actId, tacheId non vide et non null
+
+    SuiPro -> SuiPro: act = chercherActivite(actId): Activite
+
+    opt act est non null
+        SuiPro -> Activite ++: tache = chercherTache(tacheId): Tache
+        Activite --> SuiPro --: tache: Tache
+
+        opt tache est non null
+            SuiPro -> Entity: mettreALaCorbeille(corbeille)
+            activate Entity
+            Entity -> Entity: setEnFonctionnement(false)
+            Entity -> Corbeille : ajouterALaCorbeille(tache)
+            Entity -> PeriodeDeTravail -- : mettreALaCorbeille(corbeille)
+            activate PeriodeDeTravail
+            PeriodeDeTravail -> PeriodeDeTravail: setEnFonctionnement(false)
+            PeriodeDeTravail -> Corbeille : ajouterALaCorbeille(p)
+            deactivate PeriodeDeTravail
+        end
+    end 
+end
+
+@enduml

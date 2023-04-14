@@ -21,6 +21,8 @@
   .h3 { font-size: 16px; font-weight: bold; }
   .h4 { font-size: 12px; font-weight: semi-bold; margin-left: 1ex; text-decoration: underline; }
 
+  .separator { margin-top: 2ex; margin-bottom: 2ex; border-top: 1px solid #ccc; }
+
 	table.datafifo td, table.combinedtime td { border:1px solid grey; text-align: center;}
 	table.datafifo td:first-child { text-align: left; }
 	table.datafifo tr:first-child td { font-weight: bold; }
@@ -83,6 +85,8 @@ WIKIDOC CONFIG -->
 
   .h3 { font-size: 16px; font-weight: bold; }
   .h4 { font-size: 12px; font-weight: semi-bold; margin-left: 1ex; text-decoration: underline; }
+
+  .separator { margin-top: 2ex; margin-bottom: 2ex; border-top: 1px solid #ccc; }
 
     table.datafifo td, table.combinedtime td { border:1px solid grey; text-align: center;}
     table.datafifo td:first-child { text-align: left; }
@@ -164,14 +168,14 @@ WIKIDOC COVER -->
         </style>
       </head>
       <body>
-        <h1>Table des mati&#xE8;res</h1>
+        <h1>Table des mati&egrave;res</h1>
         <ul class="toplevel"><xsl:apply-templates select="outline:item/outline:item"/></ul>
       </body>
     </html>
   </xsl:template>
   <xsl:template match="outline:item">
      <li>
-      <xsl:if test="(@title!='') and (@title!='Table des mati&#xE8;res') and (@title!='Table de decision:') and (@title!='Pr&#xE9;conditions:') and (@title!='Postconditions:')">
+      <xsl:if test="(@title!='') and (@title!='Table des mati&egrave;res') and (@title!='Table de decision:') and (@title!='Pr&eacute;conditions:') and (@title!='Postconditions:')">
         <div>
           <a>
             <xsl:if test="@link">
@@ -199,48 +203,48 @@ WIKIDOC TOCXSL -->
 
 <div class="wiki_only" align="center">
     <h1 align="center">
-        Projet CSC4102 : &#xAB; Suivi d&#x2019;activit&#xE9; de projet &#xBB;
+        Projet CSC4102 : &laquo; Suivi d&rsquo;activit&eacute; de projet &raquo;
     </h1>
     <p align="center">
-        Guillemet Samuel, Safon Cl&#xE9;ment
+        Guillemet Samuel, Safon Cl&eacute;ment
         <br>
         <br>
-        Ann&#xE9;e 2022-2023 - 1er f&#xE9;vrier 2023
+        Ann&eacute;e 2022-2023 - 1er f&eacute;vrier 2023
     </p>
 </div>
 <h1 id="1-specification">1 Specification</h1>
 <div class="wiki_only">
     <p>
-        Vous trouverez ci-dessous la liste des documents de sp&#xE9;cifications du projet.
+        Vous trouverez ci-dessous la liste des documents de sp&eacute;cifications du projet.
     </p>
     <ul>
-        <li><a href="./1.1-Diagrammes-de-cas-utilisation">1.1&#x2006; &#x2006; Diagrammes de cas d&#x2019;utilisation</a></li>
-        <li><a href="./1.2-Priorites-preconditions-postconditions">1.2&#x2006; &#x2006; Priorit&#xE9;s, et pr&#xE9;conditions et postconditions des cas d&#x2019;utilisation</a></li>
+        <li><a href="./1.1-Diagrammes-de-cas-utilisation">1.1&#8198; &#8198; Diagrammes de cas d&rsquo;utilisation</a></li>
+        <li><a href="./1.2-Priorites-preconditions-postconditions">1.2&#8198; &#8198; Priorit&eacute;s, et pr&eacute;conditions et postconditions des cas d&rsquo;utilisation</a></li>
     </ul>
 </div>
-<h2 id="11-diagrammes-de-cas-dutilisation">1.1 Diagrammes de cas d&#x2019;utilisation</h2>
-<h3 id="diagramme-des-cas-dutilisations-des-d&#xE9;veloppeurs">Diagramme des cas d'utilisations des d&#xE9;veloppeurs</h3>
+<h2 id="11-diagrammes-de-cas-dutilisation">1.1 Diagrammes de cas d&rsquo;utilisation</h2>
+<h3 id="diagramme-des-cas-dutilisations-des-d&eacute;veloppeurs">Diagramme des cas d'utilisations des d&eacute;veloppeurs</h3>
 <figure align="center">
-    <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/UseCaseDiagrams/UseCase1.png" alt="Diagramme des cas d'utilisations des d&#xE9;veloppeurs" width="50%" >
-    <figcaption align="center">Fig.1 - Diagramme des cas d'utilisations des d&#xE9;veloppeurs</figcaption>
+    <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/UseCaseDiagrams/UseCase1.png" alt="Diagramme des cas d'utilisations des d&eacute;veloppeurs" width="50%" >
+    <figcaption align="center">Fig.1 - Diagramme des cas d'utilisations des d&eacute;veloppeurs</figcaption>
 </figure>
 
-<h3 id="diagramme-des-cas-dutilisations-des-activit&#xE9;s">Diagramme des cas d'utilisations des activit&#xE9;s</h3>
+<h3 id="diagramme-des-cas-dutilisations-des-activit&eacute;s">Diagramme des cas d'utilisations des activit&eacute;s</h3>
 <figure align="center">
-    <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/UseCaseDiagrams/UseCase2.png" alt="Diagramme des cas d'utilisations des activit&#xE9;s" width="50%">
-    <figcaption align="center">Fig.2 - Diagramme des cas d'utilisations des activit&#xE9;s</figcaption>
+    <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/UseCaseDiagrams/UseCase2.png" alt="Diagramme des cas d'utilisations des activit&eacute;s" width="50%">
+    <figcaption align="center">Fig.2 - Diagramme des cas d'utilisations des activit&eacute;s</figcaption>
 </figure>
 
-<h3 id="diagramme-des-cas-dutilisations-des-t&#xE2;ches">Diagramme des cas d'utilisations des t&#xE2;ches</h3>
+<h3 id="diagramme-des-cas-dutilisations-des-t&acirc;ches">Diagramme des cas d'utilisations des t&acirc;ches</h3>
 <figure align="center">
-    <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/UseCaseDiagrams/UseCase3.png" alt="Diagramme des cas d'utilisations des t&#xE2;ches" width="50%">
-    <figcaption align="center">Fig.3 - Diagramme des cas d'utilisations des t&#xE2;ches</figcaption>
+    <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/UseCaseDiagrams/UseCase3.png" alt="Diagramme des cas d'utilisations des t&acirc;ches" width="50%">
+    <figcaption align="center">Fig.3 - Diagramme des cas d'utilisations des t&acirc;ches</figcaption>
 </figure>
 
-<h3 id="diagramme-des-cas-dutilisations-des-p&#xE9;riodes-de-travail">Diagramme des cas d'utilisations des p&#xE9;riodes de travail</h3>
+<h3 id="diagramme-des-cas-dutilisations-des-p&eacute;riodes-de-travail">Diagramme des cas d'utilisations des p&eacute;riodes de travail</h3>
 <figure align="center">
-    <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/UseCaseDiagrams/UseCase4.png" alt="Diagramme des cas d'utilisations des p&#xE9;riodes de travail" width="50%">
-    <figcaption align="center">Fig.4 - Diagramme des cas d'utilisations des p&#xE9;riodes de travail</figcaption>
+    <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/UseCaseDiagrams/UseCase4.png" alt="Diagramme des cas d'utilisations des p&eacute;riodes de travail" width="50%">
+    <figcaption align="center">Fig.4 - Diagramme des cas d'utilisations des p&eacute;riodes de travail</figcaption>
 </figure>
 
 <h3 id="diagramme-des-cas-dutilisations-des-labels">Diagramme des cas d'utilisations des labels</h3>
@@ -262,12 +266,13 @@ WIKIDOC TOCXSL -->
 </figure>
 
 <div class="breakafter"></div>
-<h2 id="12-priorit&#xE9;s-et-pr&#xE9;conditions-et-postconditions-des-cas-dutilisation">1.2 Priorit&#xE9;s, et pr&#xE9;conditions et postconditions des cas d&#x2019;utilisation</h2>
-<h3 id="cr&#xE9;er-un-d&#xE9;veloppeur"><strong>Cr&#xE9;er un d&#xE9;veloppeur</strong></h3>
+<h2 id="12-priorit&eacute;s-et-pr&eacute;conditions-et-postconditions-des-cas-dutilisation">1.2 Priorit&eacute;s, et pr&eacute;conditions et postconditions des cas d&rsquo;utilisation</h2>
+<p>Le champ enFonctionnement est un bool&eacute;en qui indique si l'objet est dans la corbeille ou non.</p>
+<h3 id="cr&eacute;er-un-d&eacute;veloppeur"><strong>Cr&eacute;er un d&eacute;veloppeur</strong></h3>
 <blockquote>
-<p>Priorit&#xE9; : 1</p>
+<p>Priorit&eacute; : 1</p>
 </blockquote>
-<h4 id="pr&#xE9;conditions">Pr&#xE9;conditions:</h4>
+<h4 id="pr&eacute;conditions">Pr&eacute;conditions:</h4>
 <ul>
 <li>nom fourni non null et non vide</li>
 <li>prenom fourni non null et non vide</li>
@@ -276,14 +281,16 @@ WIKIDOC TOCXSL -->
 </ul>
 <h4 id="postconditions">Postconditions:</h4>
 <ul>
-<li>Cr&#xE9;ation d'un d&#xE9;veloppeur</li>
-<li>Ajout du d&#xE9;veloppeur &#xE0; la liste des d&#xE9;veloppeurs</li>
+<li>Cr&eacute;ation d'un d&eacute;veloppeur</li>
+<li>Ajout du d&eacute;veloppeur &agrave; la liste des d&eacute;veloppeurs</li>
 </ul>
-<h3 id="cr&#xE9;er-une-activit&#xE9;"><strong>Cr&#xE9;er une activit&#xE9;</strong></h3>
+<div class="separator"></div>
+
+<h3 id="cr&eacute;er-une-activit&eacute;"><strong>Cr&eacute;er une activit&eacute;</strong></h3>
 <blockquote>
-<p>Priorit&#xE9; : 1</p>
+<p>Priorit&eacute; : 1</p>
 </blockquote>
-<h4 id="pr&#xE9;conditions-1">Pr&#xE9;conditions:</h4>
+<h4 id="pr&eacute;conditions-1">Pr&eacute;conditions:</h4>
 <ul>
 <li>nom fourni non null et non vide</li>
 <li>id fourni non null et non vide</li>
@@ -291,99 +298,125 @@ WIKIDOC TOCXSL -->
 </ul>
 <h4 id="postconditions-1">Postconditions:</h4>
 <ul>
-<li>Cr&#xE9;ation d'une activit&#xE9;</li>
-<li>Ajout de l'activit&#xE9; &#xE0; la liste des activit&#xE9;s</li>
+<li>Cr&eacute;ation d'une activit&eacute;</li>
+<li>Ajout de l'activit&eacute; &agrave; la liste des activit&eacute;s</li>
 </ul>
-<h3 id="cr&#xE9;er-une-t&#xE2;che"><strong>Cr&#xE9;er une t&#xE2;che</strong></h3>
+<div class="separator"></div>
+
+<h3 id="cr&eacute;er-une-t&acirc;che"><strong>Cr&eacute;er une t&acirc;che</strong></h3>
 <blockquote>
-<p>Priorit&#xE9; : 1</p>
+<p>Priorit&eacute; : 1</p>
 </blockquote>
-<h4 id="pr&#xE9;conditions-2">Pr&#xE9;conditions:</h4>
+<h4 id="pr&eacute;conditions-2">Pr&eacute;conditions:</h4>
 <ul>
 <li>nom fourni non null et non vide</li>
 <li>id fourni non null et non vide</li>
 <li>activiteId fournie non null et non vide</li>
 <li>activite existante</li>
-<li>activite active</li>
+<li>activite enFonctionnement</li>
 <li>id unique</li>
 </ul>
 <h4 id="postconditions-2">Postconditions:</h4>
 <ul>
-<li>Cr&#xE9;ation d'une t&#xE2;che</li>
-<li>T&#xE2;che li&#xE9;e &#xE0; l'activit&#xE9;</li>
+<li>Cr&eacute;ation d'une t&acirc;che</li>
+<li>T&acirc;che li&eacute;e &agrave; l'activit&eacute;</li>
 </ul>
-<h3 id="cr&#xE9;er-une-p&#xE9;riode-de-travail"><strong>Cr&#xE9;er une p&#xE9;riode de travail</strong></h3>
+<div class="separator"></div>
+
+<h3 id="cr&eacute;er-une-p&eacute;riode-de-travail"><strong>Cr&eacute;er une p&eacute;riode de travail</strong></h3>
 <blockquote>
-<p>Priorit&#xE9; : 1</p>
+<p>Priorit&eacute; : 1</p>
 </blockquote>
-<h4 id="pr&#xE9;conditions-3">Pr&#xE9;conditions:</h4>
+<h4 id="pr&eacute;conditions-3">Pr&eacute;conditions:</h4>
 <ul>
 <li>date_de_debut fournie non null et non vide</li>
 <li>date_de_date_de_fin fournie non null et non vide</li>
 <li>date_de_debut &lt; date_de_fin</li>
 <li>activiteId fournie non null et non vide</li>
 <li>activite existante</li>
-<li>activite active</li>
+<li>activite enFonctionnement</li>
 <li>tacheId fournie non null et non vide</li>
 <li>tache existante</li>
-<li>tache active</li>
-<li>d&#xE9;veloppeur(s) fourni(s) non null et non vide</li>
-<li>d&#xE9;veloppeur(s) existant(s)</li>
-<li>d&#xE9;veloppeur(s) actif(s)</li>
-<li>Pas de chevauchement avec une autre p&#xE9;riode de travail</li>
+<li>tache enFonctionnement</li>
+<li>d&eacute;veloppeur(s) fourni(s) non null et non vide</li>
+<li>d&eacute;veloppeur(s) existant(s)</li>
+<li>d&eacute;veloppeur(s) enFonctionnement(s)</li>
+<li>Pas de chevauchement avec une autre p&eacute;riode de travail</li>
 </ul>
 <h4 id="postconditions-3">Postconditions:</h4>
 <ul>
-<li>Cr&#xE9;ation d'une p&#xE9;riode de travail</li>
-<li>P&#xE9;riode de travail li&#xE9;e &#xE0; la t&#xE2;che</li>
-<li>P&#xE9;riode de travail li&#xE9;e au d&#xE9;veloppeur</li>
+<li>Cr&eacute;ation d'une p&eacute;riode de travail</li>
+<li>P&eacute;riode de travail li&eacute;e &agrave; la t&acirc;che</li>
+<li>P&eacute;riode de travail li&eacute;e au d&eacute;veloppeur</li>
 </ul>
-<h3 id="mettre-un-d&#xE9;veloppeur-&#xE0;-la-corbeille"><strong>Mettre un d&#xE9;veloppeur &#xE0; la corbeille</strong></h3>
+<div class="separator"></div>
+
+<h3 id="mettre-un-d&eacute;veloppeur-&agrave;-la-corbeille"><strong>Mettre un d&eacute;veloppeur &agrave; la corbeille</strong></h3>
 <blockquote>
-<p>Priorit&#xE9; : 2</p>
+<p>Priorit&eacute; : 2</p>
 </blockquote>
-<h4 id="pr&#xE9;conditions-4">Pr&#xE9;conditions:</h4>
+<h4 id="pr&eacute;conditions-4">Pr&eacute;conditions:</h4>
 <ul>
 <li>alias fourni non null et non vide</li>
-<li>D&#xE9;veloppeur existant</li>
+<li>D&eacute;veloppeur existant</li>
 </ul>
 <h4 id="postconditions-4">Postconditions:</h4>
 <ul>
-<li>D&#xE9;veloppeur mis &#xE0; la corbeille</li>
-<li>P&#xE9;riodes de travail du d&#xE9;veloppeur mises &#xE0; la corbeille</li>
+<li>D&eacute;veloppeur mis &agrave; la corbeille</li>
+<li>P&eacute;riodes de travail du d&eacute;veloppeur mises &agrave; la corbeille</li>
 </ul>
-<h3 id="mettre-une-t&#xE2;che-&#xE0;-la-corbeille"><strong>Mettre une t&#xE2;che &#xE0; la corbeille</strong></h3>
+<div class="separator"></div>
+
+<h3 id="mettre-une-t&acirc;che-&agrave;-la-corbeille"><strong>Mettre une t&acirc;che &agrave; la corbeille</strong></h3>
 <blockquote>
-<p>Priorit&#xE9; : 2</p>
+<p>Priorit&eacute; : 2</p>
 </blockquote>
-<h4 id="pr&#xE9;conditions-5">Pr&#xE9;conditions:</h4>
+<h4 id="pr&eacute;conditions-5">Pr&eacute;conditions:</h4>
 <ul>
 <li>activiteId fourni non null et non vide</li>
 <li>activite existante</li>
 <li>tacheId fourni non null et non vide</li>
-<li>T&#xE2;che existante</li>
+<li>tache existante</li>
 </ul>
 <h4 id="postconditions-5">Postconditions:</h4>
 <ul>
-<li>T&#xE2;che mise &#xE0; la corbeille</li>
-<li>P&#xE9;riodes de travail de la t&#xE2;che mises &#xE0; la corbeille</li>
+<li>T&acirc;che mise &agrave; la corbeille</li>
+<li>P&eacute;riodes de travail de la t&acirc;che mises &agrave; la corbeille</li>
 </ul>
-<h1 id="2-pr&#xE9;paration-des-tests-de-validation">2 Pr&#xE9;paration des tests de validation</h1>
+<div class="separator"></div>
+
+<h3 id="restaurer-une-t&acirc;che"><strong>Restaurer une t&acirc;che</strong></h3>
+<blockquote>
+<p>Priorit&eacute; : 1</p>
+</blockquote>
+<h4 id="pr&eacute;conditions-6">Pr&eacute;conditions:</h4>
+<ul>
+<li>activiteId fourni non null et non vide</li>
+<li>activite existante</li>
+<li>tacheId fourni non null et non vide</li>
+<li>tache existante</li>
+</ul>
+<h4 id="postconditions-6">Postconditions:</h4>
+<ul>
+<li>T&acirc;che active</li>
+<li>P&eacute;riodes de travail de la t&acirc;che en fonctionnement</li>
+</ul>
+<h1 id="2-pr&eacute;paration-des-tests-de-validation">2 Pr&eacute;paration des tests de validation</h1>
 <div class="wiki_only">
     <p>
-        Vous trouverez ci-dessous la liste des documents de sp&#xE9;cifications du projet.
+        Vous trouverez ci-dessous la liste des documents de sp&eacute;cifications du projet.
     </p>
     <ul>
-        <li><a href="./2.1-Tables-de-d&#xE9;cision-des-tests-de-validation">2.1&#x2006; &#x2006; Tables de d&#xE9;cision des tests de validation</a></li>
+        <li><a href="./2.1-Tables-de-d&eacute;cision-des-tests-de-validation">2.1&#8198; &#8198; Tables de d&eacute;cision des tests de validation</a></li>
     </ul>
 </div>
-<h2 id="21-tables-de-d&#xE9;cision-des-tests-de-validation">2.1 Tables de d&#xE9;cision des tests de validation</h2>
-<h3 id="cr&#xE9;er-un-d&#xE9;veloppeur">Cr&#xE9;er un d&#xE9;veloppeur</h3>
+<h2 id="21-tables-de-d&eacute;cision-des-tests-de-validation">2.1 Tables de d&eacute;cision des tests de validation</h2>
+<h3 id="cr&eacute;er-un-d&eacute;veloppeur">Cr&eacute;er un d&eacute;veloppeur</h3>
 <h4 id="table-de-decision">Table de decision:</h4>
 <table>
 <thead>
 <tr class="header">
-<th>Pr&#xE9;conditions</th>
+<th>Pr&eacute;conditions</th>
 <th>1</th>
 <th>2</th>
 <th>3</th>
@@ -433,7 +466,7 @@ WIKIDOC TOCXSL -->
 <td></td>
 </tr>
 <tr class="even">
-<td><em>Cr&#xE9;ation d'un d&#xE9;veloppeur</em></td>
+<td><em>Cr&eacute;ation d'un d&eacute;veloppeur</em></td>
 <td>Non</td>
 <td>Non</td>
 <td>Non</td>
@@ -441,7 +474,7 @@ WIKIDOC TOCXSL -->
 <td>Oui</td>
 </tr>
 <tr class="odd">
-<td><em>Ajout du d&#xE9;veloppeur</em></td>
+<td><em>Ajout du d&eacute;veloppeur</em></td>
 <td>Non</td>
 <td>Non</td>
 <td>Non</td>
@@ -459,12 +492,12 @@ WIKIDOC TOCXSL -->
 </tbody>
 </table>
 <p>Tests <code>8</code></p>
-<h3 id="cr&#xE9;er-une-activit&#xE9;">Cr&#xE9;er une activit&#xE9;</h3>
+<h3 id="cr&eacute;er-une-activit&eacute;">Cr&eacute;er une activit&eacute;</h3>
 <h4 id="table-de-decision-1">Table de decision:</h4>
 <table>
 <thead>
 <tr class="header">
-<th>Pr&#xE9;conditions</th>
+<th>Pr&eacute;conditions</th>
 <th>1</th>
 <th>2</th>
 <th>3</th>
@@ -501,14 +534,14 @@ WIKIDOC TOCXSL -->
 <td></td>
 </tr>
 <tr class="odd">
-<td><em>Cr&#xE9;ation d'une activit&#xE9;</em></td>
+<td><em>Cr&eacute;ation d'une activit&eacute;</em></td>
 <td>Non</td>
 <td>Non</td>
 <td>Non</td>
 <td>Oui</td>
 </tr>
 <tr class="even">
-<td><em>Ajout de l'activit&#xE9;</em></td>
+<td><em>Ajout de l'activit&eacute;</em></td>
 <td>Non</td>
 <td>Non</td>
 <td>Non</td>
@@ -524,12 +557,12 @@ WIKIDOC TOCXSL -->
 </tbody>
 </table>
 <p>Tests <code>7</code>:</p>
-<h3 id="cr&#xE9;er-une-t&#xE2;che">Cr&#xE9;er une t&#xE2;che</h3>
+<h3 id="cr&eacute;er-une-t&acirc;che">Cr&eacute;er une t&acirc;che</h3>
 <h4 id="table-de-decision-2">Table de decision:</h4>
 <table>
 <thead>
 <tr class="header">
-<th>Pr&#xE9;conditions</th>
+<th>Pr&eacute;conditions</th>
 <th>1</th>
 <th>2</th>
 <th>3</th>
@@ -581,7 +614,7 @@ WIKIDOC TOCXSL -->
 <td>Oui</td>
 </tr>
 <tr class="odd">
-<td><em>activite active</em></td>
+<td><em>activite enFonctionnement</em></td>
 <td></td>
 <td></td>
 <td></td>
@@ -611,7 +644,7 @@ WIKIDOC TOCXSL -->
 <td></td>
 </tr>
 <tr class="even">
-<td><em>Cr&#xE9;ation d'une t&#xE2;che</em></td>
+<td><em>Cr&eacute;ation d'une t&acirc;che</em></td>
 <td>Non</td>
 <td>Non</td>
 <td>Non</td>
@@ -621,7 +654,7 @@ WIKIDOC TOCXSL -->
 <td>Oui</td>
 </tr>
 <tr class="odd">
-<td><em>T&#xE2;che li&#xE9;e &#xE0; l'activit&#xE9;</em></td>
+<td><em>T&acirc;che li&eacute;e &agrave; l'activit&eacute;</em></td>
 <td>Non</td>
 <td>Non</td>
 <td>Non</td>
@@ -643,12 +676,12 @@ WIKIDOC TOCXSL -->
 </tbody>
 </table>
 <p>Tests <code>6</code>:</p>
-<h3 id="cr&#xE9;er-une-p&#xE9;riode-de-travail">Cr&#xE9;er une p&#xE9;riode de travail</h3>
+<h3 id="cr&eacute;er-une-p&eacute;riode-de-travail">Cr&eacute;er une p&eacute;riode de travail</h3>
 <h4 id="table-de-decision-3">Table de decision:</h4>
 <table>
 <thead>
 <tr class="header">
-<th>Pr&#xE9;conditions</th>
+<th>Pr&eacute;conditions</th>
 <th>1</th>
 <th>2</th>
 <th>3</th>
@@ -752,7 +785,7 @@ WIKIDOC TOCXSL -->
 <td>Oui</td>
 </tr>
 <tr class="even">
-<td><em>activite active</em></td>
+<td><em>activite enFonctionnement</em></td>
 <td></td>
 <td></td>
 <td></td>
@@ -803,7 +836,7 @@ WIKIDOC TOCXSL -->
 <td>Oui</td>
 </tr>
 <tr class="odd">
-<td><em>tache active</em></td>
+<td><em>tache enFonctionnement</em></td>
 <td></td>
 <td></td>
 <td></td>
@@ -820,7 +853,7 @@ WIKIDOC TOCXSL -->
 <td>Oui</td>
 </tr>
 <tr class="even">
-<td><em>d&#xE9;veloppeur fourni</em></td>
+<td><em>d&eacute;veloppeur fourni</em></td>
 <td></td>
 <td></td>
 <td></td>
@@ -837,7 +870,7 @@ WIKIDOC TOCXSL -->
 <td>Oui</td>
 </tr>
 <tr class="odd">
-<td><em>d&#xE9;veloppeur existant</em></td>
+<td><em>d&eacute;veloppeur existant</em></td>
 <td></td>
 <td></td>
 <td></td>
@@ -854,7 +887,7 @@ WIKIDOC TOCXSL -->
 <td>Oui</td>
 </tr>
 <tr class="even">
-<td><em>d&#xE9;veloppeur actif</em></td>
+<td><em>d&eacute;veloppeur enFonctionnement</em></td>
 <td></td>
 <td></td>
 <td></td>
@@ -871,7 +904,7 @@ WIKIDOC TOCXSL -->
 <td>Oui</td>
 </tr>
 <tr class="odd">
-<td><em>Pas de chevauchement avec une autre p&#xE9;riode de travail</em></td>
+<td><em>Pas de chevauchement avec une autre p&eacute;riode de travail</em></td>
 <td></td>
 <td></td>
 <td></td>
@@ -905,7 +938,7 @@ WIKIDOC TOCXSL -->
 <td></td>
 </tr>
 <tr class="odd">
-<td><em>Cr&#xE9;ation d'une p&#xE9;riode de travail</em></td>
+<td><em>Cr&eacute;ation d'une p&eacute;riode de travail</em></td>
 <td>Non</td>
 <td>Non</td>
 <td>Non</td>
@@ -922,7 +955,7 @@ WIKIDOC TOCXSL -->
 <td>Oui</td>
 </tr>
 <tr class="even">
-<td><em>P&#xE9;riode de travail li&#xE9;e &#xE0; la t&#xE2;che</em></td>
+<td><em>P&eacute;riode de travail li&eacute;e &agrave; la t&acirc;che</em></td>
 <td>Non</td>
 <td>Non</td>
 <td>Non</td>
@@ -939,7 +972,7 @@ WIKIDOC TOCXSL -->
 <td>Oui</td>
 </tr>
 <tr class="odd">
-<td><em>P&#xE9;riode de travail li&#xE9;e au d&#xE9;veloppeur</em></td>
+<td><em>P&eacute;riode de travail li&eacute;e au d&eacute;veloppeur</em></td>
 <td>Non</td>
 <td>Non</td>
 <td>Non</td>
@@ -977,12 +1010,12 @@ WIKIDOC TOCXSL -->
 <p>Tests <code>17</code>:</p>
 <div class="breakafter"></div>
 
-<h3 id="mettre-un-d&#xE9;veloppeur-&#xE0;-la-corbeille">Mettre un d&#xE9;veloppeur &#xE0; la corbeille</h3>
+<h3 id="mettre-un-d&eacute;veloppeur-&agrave;-la-corbeille">Mettre un d&eacute;veloppeur &agrave; la corbeille</h3>
 <h4 id="table-de-decision-4">Table de decision:</h4>
 <table>
 <thead>
 <tr class="header">
-<th>Pr&#xE9;conditions</th>
+<th>Pr&eacute;conditions</th>
 <th>1</th>
 <th>2</th>
 <th>3</th>
@@ -996,7 +1029,7 @@ WIKIDOC TOCXSL -->
 <td>Oui</td>
 </tr>
 <tr class="even">
-<td><em>D&#xE9;veloppeur existant</em></td>
+<td><em>D&eacute;veloppeur existant</em></td>
 <td></td>
 <td>Non</td>
 <td>Oui</td>
@@ -1008,13 +1041,13 @@ WIKIDOC TOCXSL -->
 <td></td>
 </tr>
 <tr class="even">
-<td><em>D&#xE9;veloppeur mis &#xE0; la corbeille</em></td>
+<td><em>D&eacute;veloppeur mis &agrave; la corbeille</em></td>
 <td>Non</td>
 <td>Non</td>
 <td>Oui</td>
 </tr>
 <tr class="odd">
-<td><em>P&#xE9;riodes de travail du d&#xE9;veloppeur mises &#xE0; la corbeille</em></td>
+<td><em>P&eacute;riodes de travail du d&eacute;veloppeur mises &agrave; la corbeille</em></td>
 <td>Non</td>
 <td>Non</td>
 <td>Oui</td>
@@ -1023,17 +1056,17 @@ WIKIDOC TOCXSL -->
 <td><strong>Nombre de tests</strong></td>
 <td>2</td>
 <td>1</td>
-<td>1</td>
+<td>2</td>
 </tr>
 </tbody>
 </table>
 <p>Tests <code>4</code>:</p>
-<h3 id="mettre-une-activit&#xE9;-&#xE0;-la-corbeille">Mettre une activit&#xE9; &#xE0; la corbeille</h3>
+<h3 id="mettre-une-activit&eacute;-&agrave;-la-corbeille">Mettre une activit&eacute; &agrave; la corbeille</h3>
 <h4 id="table-de-decision-5">Table de decision:</h4>
 <table>
 <thead>
 <tr class="header">
-<th>Pr&#xE9;conditions</th>
+<th>Pr&eacute;conditions</th>
 <th>1</th>
 <th>2</th>
 <th>3</th>
@@ -1047,7 +1080,7 @@ WIKIDOC TOCXSL -->
 <td>Oui</td>
 </tr>
 <tr class="even">
-<td><em>Activit&#xE9; existante</em></td>
+<td><em>Activit&eacute; existante</em></td>
 <td></td>
 <td>Non</td>
 <td>Oui</td>
@@ -1059,13 +1092,13 @@ WIKIDOC TOCXSL -->
 <td></td>
 </tr>
 <tr class="even">
-<td><em>Activit&#xE9; mise &#xE0; la corbeille</em></td>
+<td><em>Activit&eacute; mise &agrave; la corbeille</em></td>
 <td>Non</td>
 <td>Non</td>
 <td>Oui</td>
 </tr>
 <tr class="odd">
-<td><em>T&#xE2;ches de l'activit&#xE9; mises &#xE0; la corbeille</em></td>
+<td><em>T&acirc;ches de l'activit&eacute; mises &agrave; la corbeille</em></td>
 <td>Non</td>
 <td>Non</td>
 <td>Oui</td>
@@ -1079,12 +1112,12 @@ WIKIDOC TOCXSL -->
 </tbody>
 </table>
 <p>Tests <code>4</code>:</p>
-<h3 id="mettre-une-t&#xE2;che-&#xE0;-la-corbeille">Mettre une t&#xE2;che &#xE0; la corbeille</h3>
+<h3 id="mettre-une-t&acirc;che-&agrave;-la-corbeille">Mettre une t&acirc;che &agrave; la corbeille</h3>
 <h4 id="table-de-decision-6">Table de decision:</h4>
 <table>
 <thead>
 <tr class="header">
-<th>Pr&#xE9;conditions</th>
+<th>Pr&eacute;conditions</th>
 <th>1</th>
 <th>2</th>
 <th>3</th>
@@ -1134,7 +1167,7 @@ WIKIDOC TOCXSL -->
 <td></td>
 </tr>
 <tr class="even">
-<td><em>T&#xE2;che mise &#xE0; la corbeille</em></td>
+<td><em>T&acirc;che mise &agrave; la corbeille</em></td>
 <td>Non</td>
 <td>Non</td>
 <td>Non</td>
@@ -1142,7 +1175,7 @@ WIKIDOC TOCXSL -->
 <td>Oui</td>
 </tr>
 <tr class="odd">
-<td><em>P&#xE9;riodes de travail de la t&#xE2;che mises &#xE0; la corbeille</em></td>
+<td><em>P&eacute;riodes de travail de la t&acirc;che mises &agrave; la corbeille</em></td>
 <td>Non</td>
 <td>Non</td>
 <td>Non</td>
@@ -1155,19 +1188,19 @@ WIKIDOC TOCXSL -->
 <td>2</td>
 <td>1</td>
 <td>1</td>
-<td>1</td>
+<td>2</td>
 </tr>
 </tbody>
 </table>
 <p>Tests <code>7</code>:</p>
 <div class="breakafter"></div>
 
-<h3 id="afficher-les-d&#xE9;veloppeurs">Afficher les d&#xE9;veloppeurs</h3>
+<h3 id="afficher-les-d&eacute;veloppeurs">Afficher les d&eacute;veloppeurs</h3>
 <h4 id="table-de-decision-7">Table de decision:</h4>
 <table>
 <thead>
 <tr class="header">
-<th>Pr&#xE9;conditions</th>
+<th>Pr&eacute;conditions</th>
 <th>1</th>
 <th>2</th>
 </tr>
@@ -1184,7 +1217,7 @@ WIKIDOC TOCXSL -->
 <td></td>
 </tr>
 <tr class="odd">
-<td><em>Affichage des d&#xE9;veloppeurs</em></td>
+<td><em>Affichage des d&eacute;veloppeurs</em></td>
 <td>Non</td>
 <td>Oui</td>
 </tr>
@@ -1196,12 +1229,12 @@ WIKIDOC TOCXSL -->
 </tbody>
 </table>
 <p>Tests <code>4</code>:</p>
-<h3 id="afficher-les-activit&#xE9;s">Afficher les activit&#xE9;s</h3>
+<h3 id="afficher-les-activit&eacute;s">Afficher les activit&eacute;s</h3>
 <h4 id="table-de-decision-8">Table de decision:</h4>
 <table>
 <thead>
 <tr class="header">
-<th>Pr&#xE9;conditions</th>
+<th>Pr&eacute;conditions</th>
 <th>1</th>
 <th>2</th>
 </tr>
@@ -1218,7 +1251,7 @@ WIKIDOC TOCXSL -->
 <td></td>
 </tr>
 <tr class="odd">
-<td><em>Affichage des activit&#xE9;s</em></td>
+<td><em>Affichage des activit&eacute;s</em></td>
 <td>Non</td>
 <td>Oui</td>
 </tr>
@@ -1230,12 +1263,12 @@ WIKIDOC TOCXSL -->
 </tbody>
 </table>
 <p>Tests <code>4</code>:</p>
-<h3 id="afficher-les-t&#xE2;ches-dune-activit&#xE9;">Afficher les t&#xE2;ches d'une activit&#xE9;</h3>
+<h3 id="afficher-les-t&acirc;ches-dune-activit&eacute;">Afficher les t&acirc;ches d'une activit&eacute;</h3>
 <h4 id="table-de-decision-9">Table de decision:</h4>
 <table>
 <thead>
 <tr class="header">
-<th>Pr&#xE9;conditions</th>
+<th>Pr&eacute;conditions</th>
 <th>1</th>
 <th>2</th>
 <th>3</th>
@@ -1272,7 +1305,7 @@ WIKIDOC TOCXSL -->
 <td></td>
 </tr>
 <tr class="odd">
-<td><em>Affichage des t&#xE2;ches</em></td>
+<td><em>Affichage des t&acirc;ches</em></td>
 <td>Non</td>
 <td>Non</td>
 <td>Non</td>
@@ -1288,12 +1321,12 @@ WIKIDOC TOCXSL -->
 </tbody>
 </table>
 <p>Tests <code>7</code>:</p>
-<h3 id="afficher-les-p&#xE9;riodes-de-travail">Afficher les p&#xE9;riodes de travail</h3>
+<h3 id="afficher-les-p&eacute;riodes-de-travail">Afficher les p&eacute;riodes de travail</h3>
 <h4 id="table-de-decision-10">Table de decision:</h4>
 <table>
 <thead>
 <tr class="header">
-<th>Pr&#xE9;conditions</th>
+<th>Pr&eacute;conditions</th>
 <th>1</th>
 <th>2</th>
 <th>3</th>
@@ -1358,7 +1391,7 @@ WIKIDOC TOCXSL -->
 <td></td>
 </tr>
 <tr class="odd">
-<td><em>Affichage des p&#xE9;riodes de travail</em></td>
+<td><em>Affichage des p&eacute;riodes de travail</em></td>
 <td>Non</td>
 <td>Non</td>
 <td>Non</td>
@@ -1378,12 +1411,12 @@ WIKIDOC TOCXSL -->
 </tbody>
 </table>
 <p>Tests <code>10</code>:</p>
-<h3 id="afficher-les-p&#xE9;riodes-de-travail-dun-d&#xE9;veloppeur">Afficher les p&#xE9;riodes de travail d'un d&#xE9;veloppeur</h3>
+<h3 id="afficher-les-p&eacute;riodes-de-travail-dun-d&eacute;veloppeur">Afficher les p&eacute;riodes de travail d'un d&eacute;veloppeur</h3>
 <h4 id="table-de-decision-11">Table de decision:</h4>
 <table>
 <thead>
 <tr class="header">
-<th>Pr&#xE9;conditions</th>
+<th>Pr&eacute;conditions</th>
 <th>1</th>
 <th>2</th>
 <th>3</th>
@@ -1438,12 +1471,12 @@ WIKIDOC TOCXSL -->
 <p>Tests <code>7</code>:</p>
 <div class="breakafter"></div>
 
-<h3 id="afficher-les-d&#xE9;veloppeurs-&#xE0;-la-corbeille">Afficher les d&#xE9;veloppeurs &#xE0; la corbeille</h3>
+<h3 id="afficher-les-d&eacute;veloppeurs-&agrave;-la-corbeille">Afficher les d&eacute;veloppeurs &agrave; la corbeille</h3>
 <h4 id="table-de-decision-12">Table de decision:</h4>
 <table>
 <thead>
 <tr class="header">
-<th>Pr&#xE9;conditions</th>
+<th>Pr&eacute;conditions</th>
 <th>1</th>
 </tr>
 </thead>
@@ -1457,7 +1490,7 @@ WIKIDOC TOCXSL -->
 <td></td>
 </tr>
 <tr class="odd">
-<td><em>Affichage des d&#xE9;veloppeurs</em></td>
+<td><em>Affichage des d&eacute;veloppeurs</em></td>
 <td>Oui</td>
 </tr>
 <tr class="even">
@@ -1467,12 +1500,12 @@ WIKIDOC TOCXSL -->
 </tbody>
 </table>
 <p>Tests <code>1</code>:</p>
-<h3 id="afficher-les-activit&#xE9;s-&#xE0;-la-corbeille">Afficher les activit&#xE9;s &#xE0; la corbeille</h3>
+<h3 id="afficher-les-activit&eacute;s-&agrave;-la-corbeille">Afficher les activit&eacute;s &agrave; la corbeille</h3>
 <h4 id="table-de-decision-13">Table de decision:</h4>
 <table>
 <thead>
 <tr class="header">
-<th>Pr&#xE9;conditions</th>
+<th>Pr&eacute;conditions</th>
 <th>1</th>
 </tr>
 </thead>
@@ -1486,7 +1519,7 @@ WIKIDOC TOCXSL -->
 <td></td>
 </tr>
 <tr class="odd">
-<td><em>Affichage des activit&#xE9;s</em></td>
+<td><em>Affichage des activit&eacute;s</em></td>
 <td>Oui</td>
 </tr>
 <tr class="even">
@@ -1496,12 +1529,12 @@ WIKIDOC TOCXSL -->
 </tbody>
 </table>
 <p>Tests <code>1</code>:</p>
-<h3 id="afficher-les-t&#xE2;ches-&#xE0;-la-corbeille">Afficher les t&#xE2;ches &#xE0; la corbeille</h3>
+<h3 id="afficher-les-t&acirc;ches-&agrave;-la-corbeille">Afficher les t&acirc;ches &agrave; la corbeille</h3>
 <h4 id="table-de-decision-14">Table de decision:</h4>
 <table>
 <thead>
 <tr class="header">
-<th>Pr&#xE9;conditions</th>
+<th>Pr&eacute;conditions</th>
 <th>1</th>
 </tr>
 </thead>
@@ -1515,7 +1548,7 @@ WIKIDOC TOCXSL -->
 <td></td>
 </tr>
 <tr class="odd">
-<td><em>Affichage des t&#xE2;ches</em></td>
+<td><em>Affichage des t&acirc;ches</em></td>
 <td>Oui</td>
 </tr>
 <tr class="even">
@@ -1525,12 +1558,12 @@ WIKIDOC TOCXSL -->
 </tbody>
 </table>
 <p>Tests <code>1</code>:</p>
-<h3 id="afficher-les-p&#xE9;riodes-de-travail-&#xE0;-la-corbeille">Afficher les p&#xE9;riodes de travail &#xE0; la corbeille</h3>
+<h3 id="afficher-les-p&eacute;riodes-de-travail-&agrave;-la-corbeille">Afficher les p&eacute;riodes de travail &agrave; la corbeille</h3>
 <h4 id="table-de-decision-15">Table de decision:</h4>
 <table>
 <thead>
 <tr class="header">
-<th>Pr&#xE9;conditions</th>
+<th>Pr&eacute;conditions</th>
 <th>1</th>
 </tr>
 </thead>
@@ -1544,7 +1577,7 @@ WIKIDOC TOCXSL -->
 <td></td>
 </tr>
 <tr class="odd">
-<td><em>Affichage des p&#xE9;riodes de travail</em></td>
+<td><em>Affichage des p&eacute;riodes de travail</em></td>
 <td>Oui</td>
 </tr>
 <tr class="even">
@@ -1554,17 +1587,110 @@ WIKIDOC TOCXSL -->
 </tbody>
 </table>
 <p>Tests <code>1</code>:</p>
+<div class="breakafter"></div>
+
+<h3 id="restaurer-une-t&acirc;che">Restaurer une t&acirc;che</h3>
+<h4 id="table-de-decision-16">Table de decision:</h4>
+<table>
+<thead>
+<tr class="header">
+<th>Pr&eacute;conditions</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><em>activiteId fourni</em></td>
+<td>Non</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+</tr>
+<tr class="even">
+<td><em>tacheId fournie</em></td>
+<td></td>
+<td>Non</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+</tr>
+<tr class="odd">
+<td><em>activite existante</em></td>
+<td></td>
+<td></td>
+<td>Non</td>
+<td>Oui</td>
+<td>Oui</td>
+<td>Oui</td>
+</tr>
+<tr class="even">
+<td><em>tache existante</em></td>
+<td></td>
+<td></td>
+<td></td>
+<td>Non</td>
+<td>Oui</td>
+<td>Oui</td>
+</tr>
+<tr class="odd">
+<td><strong>Postconditions</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td><em>Tache enFonctionnement</em></td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Oui</td>
+</tr>
+<tr class="odd">
+<td><em>P&eacute;riodes de travail de la t&acirc;che enFonctionnement</em></td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Non</td>
+<td>Oui</td>
+</tr>
+<tr class="even">
+<td><strong>Nombre de tests</strong></td>
+<td>2</td>
+<td>2</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p>Tests <code>9</code>:</p>
 <h1 id="3-conception">3 Conception</h1>
 <div class="wiki_only">
     <p>
-        Vous trouverez ci-dessous la liste des documents de sp&#xE9;cifications du projet.
+        Vous trouverez ci-dessous la liste des documents de sp&eacute;cifications du projet.
     </p>
     <ul>
-        <li><a href="./3.1-Diagramme-de-classes">3.1&#x2006; &#x2006; Diagramme de classes</a></li>
-        <li><a href="./3.2-Diagrammes -de-s&#xE9;quences">3.2&#x2006; &#x2006; Diagrammes de s&#xE9;quences</a></li>
+        <li><a href="./3.1-Diagramme-de-classes">3.1&#8198; &#8198; Diagramme de classes</a></li>
+        <li><a href="./3.2-Diagrammes -de-s&eacute;quences">3.2&#8198; &#8198; Diagrammes de s&eacute;quences</a></li>
     </ul>
 </div>
 <h2 id="31-diagrammes-de-classes">3.1 Diagrammes de classes</h2>
+<p>Nous d&eacute;finissons ici les diagrammes de classes de notre projet. Le champ <code>enFonctionnement</code>indique si un &eacute;l&eacute;ment est dans la corbeille ou non.</p>
 <figure align="center">
     <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/ClassDiagram/classDiagram_bis.png" alt="Diagramme de classes" width="55%">
     <figcaption align="center">Fig.8 - Diagramme de classes</figcaption>
@@ -1574,7 +1700,7 @@ WIKIDOC TOCXSL -->
 
 <figure align="center">
     <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/ClassDiagram/otherClassDiagram.png" alt="Diagramme de classes" width="100%">
-    <figcaption align="center">Fig.9 - Diagramme de classes suppl&#xE9;mentaire</figcaption>
+    <figcaption align="center">Fig.9 - Diagramme de classes suppl&eacute;mentaire</figcaption>
 </figure>
 
 <figure align="center">
@@ -1583,62 +1709,79 @@ WIKIDOC TOCXSL -->
 </figure>
 
 <div class="breakafter"></div>
-<h2 id="32-diagrammes-de-s&#xE9;quences">3.2 Diagrammes de s&#xE9;quences</h2>
-<h3 id="cr&#xE9;er-un-d&#xE9;veloppeur">Cr&#xE9;er un d&#xE9;veloppeur</h3>
+<h2 id="32-diagrammes-de-s&eacute;quences">3.2 Diagrammes de s&eacute;quences</h2>
+<h3 id="cr&eacute;er-un-d&eacute;veloppeur">Cr&eacute;er un d&eacute;veloppeur</h3>
 <figure align="center">
-    <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/SequenceDiagrams/UC1.png" alt="Cr&#xE9;er un d&#xE9;veloppeur" width="100%">
-    <figcaption align="center">Fig.11 - Diagramme de s&#xE9;quence de cr&#xE9;ation d&apos;un d&#xE9;veloppeur</figcaption>
+    <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/SequenceDiagrams/UC1.png" alt="Cr&eacute;er un d&eacute;veloppeur" width="100%">
+    <figcaption align="center">Fig.11 - Diagramme de s&eacute;quence de cr&eacute;ation d&apos;un d&eacute;veloppeur</figcaption>
 </figure>
 
 <div class="breakafter"></div>
 
-<h3 id="cr&#xE9;er-une-activit&#xE9;">Cr&#xE9;er une activit&#xE9;</h3>
+<h3 id="cr&eacute;er-une-activit&eacute;">Cr&eacute;er une activit&eacute;</h3>
 <figure align="center">
-    <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/SequenceDiagrams/UC2.png" alt="Cr&#xE9;er uneactivit&#xE9;" width="100%">
-    <figcaption align="center">Fig.12 - Diagramme de s&#xE9;quence de cr&#xE9;ation d&apos;une activit&#xE9;e</figcaption>
+    <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/SequenceDiagrams/UC2.png" alt="Cr&eacute;er uneactivit&eacute;" width="100%">
+    <figcaption align="center">Fig.12 - Diagramme de s&eacute;quence de cr&eacute;ation d&apos;une activit&eacute;e</figcaption>
 </figure>
 
 <div class="breakafter"></div>
 
-<h3 id="cr&#xE9;er-une-t&#xE2;che">Cr&#xE9;er une t&#xE2;che</h3>
+<h3 id="cr&eacute;er-une-t&acirc;che">Cr&eacute;er une t&acirc;che</h3>
 <figure align="center">
-    <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/SequenceDiagrams/UC3.png" alt="Cr&#xE9;er une t&#xE2;che" width="100%">
-    <figcaption align="center">Fig.13 - Diagramme de s&#xE9;quence de cr&#xE9;ation d&apos;une t&#xE2;che</figcaption>
+    <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/SequenceDiagrams/UC3.png" alt="Cr&eacute;er une t&acirc;che" width="100%">
+    <figcaption align="center">Fig.13 - Diagramme de s&eacute;quence de cr&eacute;ation d&apos;une t&acirc;che</figcaption>
 </figure>
 
 <div class="breakafter"></div>
-<h1 id="4-diagrammes-de-machine-&#xE0;-&#xE9;tats-et-invariants">4 Diagrammes de machine &#xE0; &#xE9;tats et invariants</h1>
-<h2 id="41-diagramme-des-machines-&#xE0;-&#xE9;tats-des-d&#xE9;veloppeurs">4.1 Diagramme des machines &#xE0; &#xE9;tats des d&#xE9;veloppeurs</h2>
+
+<h3 id="mettre-un-d&eacute;veloppeur-&agrave;-la-corbeille">Mettre un d&eacute;veloppeur &agrave; la corbeille</h3>
 <figure align="center">
-    <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/StateDiagrams/State1.png" alt="Diagramme des machines &#xE0; &#xE9;tats des d&#xE9;veloppeurs" width="50%" >
-    <figcaption align="center">Fig.14 - Diagramme des machines &#xE0; &#xE9;tats des d&#xE9;veloppeurs</figcaption>
+    <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/SequenceDiagrams/UC4.png" alt="Mettre un d&eacute;veloppeur &agrave; la corbeille" width="100%">
+    <figcaption align="center">Fig.14 - Diagramme de s&eacute;quence de mise &agrave; la corbeille d&apos;un d&eacute;veloppeur</figcaption>
 </figure>
 
-<p>Invariant de la classe <code>D&#xE9;veloppeur</code> :</p>
+<div class="breakafter"></div>
+
+<h3 id="mettre-une-t&acirc;che-&agrave;-la-corbeille">Mettre une t&acirc;che &agrave; la corbeille</h3>
+<figure align="center">
+    <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/SequenceDiagrams/UC5.png" alt="Mettre une t&acirc;che &agrave; la corbeille" width="100%">
+    <figcaption align="center">Fig.15 - Diagramme de s&eacute;quence de mise &agrave; la corbeille d&apos;une t&acirc;che</figcaption>
+</figure>
+
+<div class="breakafter"></div>
+<h1 id="4-diagrammes-de-machine-&agrave;-&eacute;tats-et-invariants">4 Diagrammes de machine &agrave; &eacute;tats et invariants</h1>
+<h2 id="41-diagramme-des-machines-&agrave;-&eacute;tats-des-d&eacute;veloppeurs">4.1 Diagramme des machines &agrave; &eacute;tats des d&eacute;veloppeurs</h2>
+<figure align="center">
+    <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/StateDiagrams/State1.png" alt="Diagramme des machines &agrave; &eacute;tats des d&eacute;veloppeurs" width="50%" >
+    <figcaption align="center">Fig.16 - Diagramme des machines &agrave; &eacute;tats des d&eacute;veloppeurs</figcaption>
+</figure>
+
+<p>Invariant de la classe <code>D&eacute;veloppeur</code> :</p>
 <ul>
-<li><code>alias</code> ne peut pas &#xEA;tre <code>null</code> ou vide</li>
-<li><code>nom</code> ne peut pas &#xEA;tre <code>null</code> ou vide</li>
-<li><code>prenom</code> ne peut pas &#xEA;tre <code>null</code> ou vide</li>
-<li><code>periodesDeTravail</code> ne peut pas &#xEA;tre <code>null</code></li>
+<li><code>alias</code> ne peut pas &ecirc;tre <code>null</code> ou vide</li>
+<li><code>nom</code> ne peut pas &ecirc;tre <code>null</code> ou vide</li>
+<li><code>prenom</code> ne peut pas &ecirc;tre <code>null</code> ou vide</li>
+<li><code>periodesDeTravail</code> ne peut pas &ecirc;tre <code>null</code></li>
 </ul>
 <div class="breakafter"></div>
 
-<h2 id="42-diagramme-des-machines-&#xE0;-&#xE9;tats-des-t&#xE2;ches">4.2 Diagramme des machines &#xE0; &#xE9;tats des t&#xE2;ches</h2>
+<h2 id="42-diagramme-des-machines-&agrave;-&eacute;tats-des-t&acirc;ches">4.2 Diagramme des machines &agrave; &eacute;tats des t&acirc;ches</h2>
 <figure align="center">
-    <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/StateDiagrams/State2.png" alt="Diagramme des machines &#xE0; &#xE9;tats des t&#xE2;ches" width="50%">
-    <figcaption align="center">Fig.15 - Diagramme des machines &#xE0; &#xE9;tats des t&#xE2;ches</figcaption>
+    <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/StateDiagrams/State2.png" alt="Diagramme des machines &agrave; &eacute;tats des t&acirc;ches" width="50%">
+    <figcaption align="center">Fig.17 - Diagramme des machines &agrave; &eacute;tats des t&acirc;ches</figcaption>
 </figure>
 
-<p>Invariant de la classe <code>T&#xE2;che</code> :</p>
+<p>Invariant de la classe <code>T&acirc;che</code> :</p>
 <ul>
-<li><code>nom</code> ne peut pas &#xEA;tre <code>null</code> ou vide</li>
-<li><code>id</code> ne peut pas &#xEA;tre <code>null</code> ou vide</li>
-<li><code>activite</code> ne peut pas &#xEA;tre <code>null</code></li>
-<li><code>periodeDeTravail</code> ne peut pas &#xEA;tre <code>null</code></li>
+<li><code>nom</code> ne peut pas &ecirc;tre <code>null</code> ou vide</li>
+<li><code>id</code> ne peut pas &ecirc;tre <code>null</code> ou vide</li>
+<li><code>activite</code> ne peut pas &ecirc;tre <code>null</code></li>
+<li><code>periodeDeTravail</code> ne peut pas &ecirc;tre <code>null</code></li>
+<li><code>labels</code> ne peut pas &ecirc;tre <code>null</code></li>
 </ul>
 <div class="breakafter"></div>
 <h1 id="5-fiche-des-classes">5 Fiche des classes</h1>
-<h2 id="51-classe-d&#xE9;veloppeur">5.1 Classe <code>D&#xE9;veloppeur</code></h2>
+<h2 id="51-classe-d&eacute;veloppeur">5.1 Classe <code>D&eacute;veloppeur</code></h2>
 <table>
 <thead>
 <tr class="header">
@@ -1650,7 +1793,7 @@ WIKIDOC TOCXSL -->
 <td style="text-align: left;"><strong>Attributs par association</strong></td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">- <code>periodesDeTravail</code>: ArrayList&lt;PeriodeDeTravail&gt;</td>
+<td style="text-align: left;">- <code>periodesDeTravail</code>: List&lt;PeriodeDeTravail&gt;</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"></td>
@@ -1671,10 +1814,10 @@ WIKIDOC TOCXSL -->
 <td style="text-align: left;"></td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><strong>Attributs par h&#xE9;ritage de ElementJetable</strong></td>
+<td style="text-align: left;"><strong>Attributs par h&eacute;ritage de ElementJetable</strong></td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">- <code>actif</code>: boolean</td>
+<td style="text-align: left;">- <code>enFonctionnement</code>: boolean</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"></td>
@@ -1689,7 +1832,7 @@ WIKIDOC TOCXSL -->
 <td style="text-align: left;"></td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><strong>M&#xE9;thodes</strong></td>
+<td style="text-align: left;"><strong>M&eacute;thodes</strong></td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">+ <code>ajouterPeriodeDeTravail(periodeDeTravail: PeriodeDeTravail)</code>: void</td>
@@ -1698,53 +1841,67 @@ WIKIDOC TOCXSL -->
 <td style="text-align: left;">+ <code>invariant()</code>: boolean</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;"></td>
+<td style="text-align: left;">+ <code>calculerTempsTravail()</code>: double</td>
 </tr>
 <tr class="odd">
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
 <td style="text-align: left;"><strong>Getters</strong></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;">+ <code>getAlias()</code>: String</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;">+ <code>getNom()</code>: String</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;">+ <code>getPrenom()</code>: String</td>
 </tr>
+<tr class="even">
+<td style="text-align: left;">+ <code>getPeriodesDeTravail()</code>: Collection&lt;PeriodeDeTravail&gt;</td>
+</tr>
 <tr class="odd">
-<td style="text-align: left;">+ <code>getPeriodesDeTravail()</code>: ArrayList&lt;PeriodeDeTravail&gt;</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Red&eacute;finitions de Object</strong></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">+ <code>hashCode()</code>: int</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">+ <code>equals(obj: Object)</code>: boolean</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">+ <code>toString()</code>: String</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"></td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><strong>Red&#xE9;finitions</strong></td>
+<td style="text-align: left;"><strong>Sp&eacute;cification de ElementJetable</strong></td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">+ <code>hashCode()</code>: int</td>
+<td style="text-align: left;">+ <code>specificMettreALaCorbeille(corbeille: Corbeille)</code>: void</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">+ <code>equals(obj: Object)</code>: boolean</td>
+<td style="text-align: left;">+ <code>specificRestaurer(corbeille: Corbeille)</code>: void</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">+ <code>toString()</code>: String</td>
+<td style="text-align: left;"></td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">+ <code>mettreALaCorbeille()</code>: void</td>
+<td style="text-align: left;"><strong>Red&eacute;finitions de Subsciber</strong></td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">+ <code>restaurer()</code>: void</td>
+<td style="text-align: left;">+ <code>onNext(elementJetable: ElementJetable)</code>: void</td>
 </tr>
 </tbody>
 </table>
-<figure align="center">
-    <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/ClassDiagram/Developpeur.png" alt="Diagramme de classe developpeur" width="75%">
-</figure>
-
 <div class="breakafter"></div>
 
-<h2 id="52-classe-t&#xE2;che">5.2 Classe <code>T&#xE2;che</code></h2>
+<h2 id="52-classe-t&acirc;che">5.2 Classe <code>T&acirc;che</code></h2>
 <table>
 <thead>
 <tr class="header">
@@ -1756,120 +1913,131 @@ WIKIDOC TOCXSL -->
 <td style="text-align: left;"><strong>Attributs par association</strong></td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">- <code>periodesDeTravail</code>: ArrayList&lt;PeriodeDeTravail&gt;</td>
+<td style="text-align: left;">- <code>periodesDeTravail</code>: List&lt;PeriodeDeTravail&gt;</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">- <code>activite</code>: Activite</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;"></td>
+<td style="text-align: left;">- <code>labels</code>: List&lt;Label&gt;</td>
 </tr>
 <tr class="odd">
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
 <td style="text-align: left;"><strong>Attributs modifiables</strong></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;">- <code>nom</code>: String</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;">- <code>id</code>: String</td>
 </tr>
-<tr class="even">
-<td style="text-align: left;"></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><strong>Attributs par h&#xE9;ritage de ElementJetable</strong></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">- <code>actif</code>: boolean</td>
-</tr>
 <tr class="odd">
 <td style="text-align: left;"></td>
 </tr>
 <tr class="even">
+<td style="text-align: left;"><strong>Attributs par h&eacute;ritage de ElementJetable</strong></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">- <code>enFonctionnement</code>: boolean</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
 <td style="text-align: left;"><strong>Constructeur</strong></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;">+ <code>Tache(nom: String, id: String, activite: Activite)</code></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"></td>
 </tr>
-<tr class="odd">
-<td style="text-align: left;"><strong>M&#xE9;thodes</strong></td>
-</tr>
 <tr class="even">
+<td style="text-align: left;"><strong>M&eacute;thodes</strong></td>
+</tr>
+<tr class="odd">
 <td style="text-align: left;">+ <code>ajouterPeriodeDeTravail(periodeDeTravail: PeriodeDeTravail)</code>: void</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;">+ <code>invariant()</code>: boolean</td>
 </tr>
+<tr class="odd">
+<td style="text-align: left;">+ <code>calculerTempsTravail()</code>: double</td>
+</tr>
 <tr class="even">
-<td style="text-align: left;"></td>
+<td style="text-align: left;">+ <code>ajouterLabel(label: Label)</code>: void</td>
 </tr>
 <tr class="odd">
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
 <td style="text-align: left;"><strong>Getters</strong></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;">+ <code>getNom()</code>: String</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;">+ <code>getId()</code>: String</td>
 </tr>
-<tr class="even">
-<td style="text-align: left;">+ <code>getPeriodesDeTravail()</code>: ArrayList&lt;PeriodeDeTravail&gt;</td>
-</tr>
 <tr class="odd">
+<td style="text-align: left;">+ <code>getPeriodesDeTravail()</code>: List&lt;PeriodeDeTravail&gt;</td>
+</tr>
+<tr class="even">
 <td style="text-align: left;">+ <code>getActivite()</code>: Activite</td>
 </tr>
-<tr class="even">
-<td style="text-align: left;"></td>
-</tr>
 <tr class="odd">
-<td style="text-align: left;"><strong>Red&#xE9;finitions</strong></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">+ <code>toString()</code>: String</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">+ <code>mettreALaCorbeille()</code>: void</td>
+<td style="text-align: left;">+ <code>getLabels()</code>: List&lt;Label&gt;</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"></td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><strong>Red&#xE9;finitions de Object</strong></td>
+<td style="text-align: left;"><strong>Red&eacute;finitions de Object</strong></td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">+ <code>equals(obj: Object)</code>: boolean</td>
-</tr>
-<tr class="odd">
 <td style="text-align: left;">+ <code>hashCode()</code>: int</td>
 </tr>
+<tr class="odd">
+<td style="text-align: left;">+ <code>equals(obj: Object)</code>: boolean</td>
+</tr>
 <tr class="even">
 <td style="text-align: left;">+ <code>toString()</code>: String</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">+ <code>mettreALaCorbeille()</code>: void</td>
+<td style="text-align: left;"></td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">+ <code>restaurer()</code>: void</td>
+<td style="text-align: left;"><strong>Sp&eacute;cification de ElementJetable</strong></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">+ <code>specificMettreALaCorbeille(corbeille: Corbeille)</code>: void</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">+ <code>specificRestaurer(corbeille: Corbeille)</code>: void</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Red&eacute;finitions de Subsciber</strong></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">+ <code>onNext(elementJetable: ElementJetable)</code>: void</td>
 </tr>
 </tbody>
 </table>
-<figure align="center">
-    <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/ClassDiagram/Tache.png" alt="Diagramme de classe tache" width="75%">
-</figure>
-
 <div class="breakafter"></div>
-<h1 id="6-pr&#xE9;paration-des-tests-unitaires">6 Pr&#xE9;paration des tests unitaires</h1>
-<h2 id="61-classe-d&#xE9;veloppeur">6.1 Classe <code>D&#xE9;veloppeur</code></h2>
+<h1 id="6-pr&eacute;paration-des-tests-unitaires">6 Pr&eacute;paration des tests unitaires</h1>
+<h2 id="61-classe-d&eacute;veloppeur">6.1 Classe <code>D&eacute;veloppeur</code></h2>
 <blockquote>
-<p>M&#xE9;thode <code>Developpeur(String alias, String nom, String prenom)</code> de la classe <code>Developpeur</code></p>
+<p>M&eacute;thode <code>Developpeur(String alias, String nom, String prenom)</code> de la classe <code>Developpeur</code></p>
 </blockquote>
 <table>
 <thead>
 <tr class="header">
-<th>Num&#xE9;ro de test</th>
+<th>Num&eacute;ro de test</th>
 <th style="text-align: center;">1</th>
 <th style="text-align: center;">2</th>
 <th style="text-align: center;">3</th>
@@ -1892,7 +2060,7 @@ WIKIDOC TOCXSL -->
 <td style="text-align: center;">T</td>
 </tr>
 <tr class="odd">
-<td>pr&#xE9;nom non null et non vide</td>
+<td>pr&eacute;nom non null et non vide</td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;">F</td>
@@ -1941,14 +2109,14 @@ WIKIDOC TOCXSL -->
 <td style="text-align: center;"></td>
 </tr>
 <tr class="even">
-<td>L&#xE8;ve une exception</td>
+<td>L&egrave;ve une exception</td>
 <td style="text-align: center;">OUI</td>
 <td style="text-align: center;">OUI</td>
 <td style="text-align: center;">OUI</td>
 <td style="text-align: center;">NON</td>
 </tr>
 <tr class="odd">
-<td>Objet cr&#xE9;&#xE9;</td>
+<td>Objet cr&eacute;&eacute;</td>
 <td style="text-align: center;">NON</td>
 <td style="text-align: center;">NON</td>
 <td style="text-align: center;">NON</td>
@@ -1964,45 +2132,56 @@ WIKIDOC TOCXSL -->
 </tbody>
 </table>
 <blockquote>
-<p>M&#xE9;thode <code>mettreALaCorbeille()</code> de la classe <code>Developpeur</code></p>
+<p>M&eacute;thode <code>mettreALaCorbeille(Corbeille corbeille)</code> de la classe <code>Developpeur</code></p>
 </blockquote>
 <table>
 <thead>
 <tr class="header">
-<th>Num&#xE9;ro de test</th>
+<th>Num&eacute;ro de test</th>
 <th style="text-align: center;">1</th>
+<th style="text-align: center;">2</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
+<td>corbeille non null</td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="even">
 <td></td>
 <td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
 </tr>
-<tr class="even">
-<td>L&#xE8;ve une exception</td>
+<tr class="odd">
+<td>L&egrave;ve une exception</td>
+<td style="text-align: center;">OUI</td>
 <td style="text-align: center;">NON</td>
 </tr>
+<tr class="even">
+<td>Objet mis &agrave; la corbeille</td>
+<td style="text-align: center;">NON</td>
+<td style="text-align: center;">OUI</td>
+</tr>
 <tr class="odd">
-<td>Objet mis &#xE0; la corbeille</td>
+<td>P&eacute;riode de travail mise &agrave; la corbeille</td>
+<td style="text-align: center;">NON</td>
 <td style="text-align: center;">OUI</td>
 </tr>
 <tr class="even">
-<td>P&#xE9;riode de travail mise &#xE0; la corbeille</td>
-<td style="text-align: center;">OUI</td>
-</tr>
-<tr class="odd">
 <td>Nombre de jeu de tests</td>
+<td style="text-align: center;">1</td>
 <td style="text-align: center;">1</td>
 </tr>
 </tbody>
 </table>
 <blockquote>
-<p>M&#xE9;thode <code>ajouterPeriodeDeTravail(PeriodeDeTravail periodeDeTravail)</code> de la classe <code>Developpeur</code></p>
+<p>M&eacute;thode <code>ajouterPeriodeDeTravail(PeriodeDeTravail periodeDeTravail)</code> de la classe <code>Developpeur</code></p>
 </blockquote>
 <table>
 <thead>
 <tr class="header">
-<th>Num&#xE9;ro de test</th>
+<th>Num&eacute;ro de test</th>
 <th style="text-align: center;">1</th>
 <th style="text-align: center;">2</th>
 <th style="text-align: center;">3</th>
@@ -2031,7 +2210,7 @@ WIKIDOC TOCXSL -->
 <td style="text-align: center;">T</td>
 </tr>
 <tr class="odd">
-<td>periodeDeTravail active</td>
+<td>periodeDeTravail enFonctionnement</td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;">F</td>
 <td style="text-align: center;">T</td>
@@ -2040,7 +2219,7 @@ WIKIDOC TOCXSL -->
 <td style="text-align: center;">T</td>
 </tr>
 <tr class="even">
-<td>periodeDeTravail associ&#xE9;e au m&#xEA;me d&#xE9;veloppeur</td>
+<td>periodeDeTravail associ&eacute;e au m&ecirc;me d&eacute;veloppeur</td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;">F</td>
@@ -2049,7 +2228,7 @@ WIKIDOC TOCXSL -->
 <td style="text-align: center;">T</td>
 </tr>
 <tr class="odd">
-<td>chevauchement avec une autre p&#xE9;riode</td>
+<td>chevauchement avec une autre p&eacute;riode</td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
@@ -2058,7 +2237,7 @@ WIKIDOC TOCXSL -->
 <td style="text-align: center;">T</td>
 </tr>
 <tr class="even">
-<td>developeur actif</td>
+<td>developpeur enFonctionnement</td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
@@ -2094,7 +2273,7 @@ WIKIDOC TOCXSL -->
 <td style="text-align: center;"></td>
 </tr>
 <tr class="even">
-<td>L&#xE8;ve une exception</td>
+<td>L&egrave;ve une exception</td>
 <td style="text-align: center;">OUI</td>
 <td style="text-align: center;">OUI</td>
 <td style="text-align: center;">OUI</td>
@@ -2103,7 +2282,7 @@ WIKIDOC TOCXSL -->
 <td style="text-align: center;">NON</td>
 </tr>
 <tr class="odd">
-<td>periodeDeTravail ajout&#xE9;e</td>
+<td>periodeDeTravail ajout&eacute;e</td>
 <td style="text-align: center;">NON</td>
 <td style="text-align: center;">NON</td>
 <td style="text-align: center;">NON</td>
@@ -2122,17 +2301,17 @@ WIKIDOC TOCXSL -->
 </tr>
 </tbody>
 </table>
-<p>Pour information, on ne v&#xE9;rifie pas la pr&#xE9;sence dans la liste des p&#xE9;riodes de travail du d&#xE9;veloppeur car cela sera v&#xE9;rifi&#xE9; avec le chevauchement.</p>
+<p>Pour information, on ne v&eacute;rifie pas la pr&eacute;sence dans la liste des p&eacute;riodes de travail du d&eacute;veloppeur car cela sera v&eacute;rifi&eacute; avec le chevauchement.</p>
 <div class="breakafter"></div>
 
 <h2 id="62-classe-activite">6.2 Classe <code>Activite</code></h2>
 <blockquote>
-<p>M&#xE9;thode <code>Activite(String nom, String id)</code> de la classe <code>Activite</code></p>
+<p>M&eacute;thode <code>Activite(String nom, String id)</code> de la classe <code>Activite</code></p>
 </blockquote>
 <table>
 <thead>
 <tr class="header">
-<th>Num&#xE9;ro de test</th>
+<th>Num&eacute;ro de test</th>
 <th style="text-align: center;">1</th>
 <th style="text-align: center;">2</th>
 <th style="text-align: center;">3</th>
@@ -2182,13 +2361,13 @@ WIKIDOC TOCXSL -->
 <td style="text-align: center;"></td>
 </tr>
 <tr class="even">
-<td>L&#xE8;ve une exception</td>
+<td>L&egrave;ve une exception</td>
 <td style="text-align: center;">OUI</td>
 <td style="text-align: center;">OUI</td>
 <td style="text-align: center;">NON</td>
 </tr>
 <tr class="odd">
-<td>Objet cr&#xE9;&#xE9;</td>
+<td>Objet cr&eacute;&eacute;</td>
 <td style="text-align: center;">NON</td>
 <td style="text-align: center;">NON</td>
 <td style="text-align: center;">OUI</td>
@@ -2202,45 +2381,56 @@ WIKIDOC TOCXSL -->
 </tbody>
 </table>
 <blockquote>
-<p>M&#xE9;thode <code>mettreALaCorbeille()</code> de la classe <code>Activite</code></p>
+<p>M&eacute;thode <code>mettreALaCorbeille(Corbeille corbeille)</code> de la classe <code>Activite</code></p>
 </blockquote>
 <table>
 <thead>
 <tr class="header">
-<th>Num&#xE9;ro de test</th>
+<th>Num&eacute;ro de test</th>
 <th style="text-align: center;">1</th>
+<th style="text-align: center;">2</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
+<td>corbeille non null</td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="even">
 <td></td>
 <td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
 </tr>
-<tr class="even">
-<td>L&#xE8;ve une exception</td>
+<tr class="odd">
+<td>L&egrave;ve une exception</td>
+<td style="text-align: center;">OUI</td>
 <td style="text-align: center;">NON</td>
 </tr>
+<tr class="even">
+<td>Objet mis &agrave; la corbeille</td>
+<td style="text-align: center;">NON</td>
+<td style="text-align: center;">OUI</td>
+</tr>
 <tr class="odd">
-<td>Objet mis &#xE0; la corbeille</td>
+<td>Taches mise &agrave; la corbeille</td>
+<td style="text-align: center;">NON</td>
 <td style="text-align: center;">OUI</td>
 </tr>
 <tr class="even">
-<td>T&#xE2;ches mises &#xE0; la corbeille</td>
-<td style="text-align: center;">OUI</td>
-</tr>
-<tr class="odd">
 <td>Nombre de jeu de tests</td>
+<td style="text-align: center;">1</td>
 <td style="text-align: center;">1</td>
 </tr>
 </tbody>
 </table>
 <blockquote>
-<p>M&#xE9;thode <code>ajouterTache(Tache tache)</code> de la classe <code>Activite</code></p>
+<p>M&eacute;thode <code>ajouterTache(Tache tache)</code> de la classe <code>Activite</code></p>
 </blockquote>
 <table>
 <thead>
 <tr class="header">
-<th>Num&#xE9;ro de test</th>
+<th>Num&eacute;ro de test</th>
 <th style="text-align: center;">1</th>
 <th style="text-align: center;">2</th>
 <th style="text-align: center;">3</th>
@@ -2269,7 +2459,7 @@ WIKIDOC TOCXSL -->
 <td style="text-align: center;">T</td>
 </tr>
 <tr class="odd">
-<td>tache d&#xE9;j&#xE0; pr&#xE9;sente</td>
+<td>tache d&eacute;j&agrave; pr&eacute;sente</td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;">F</td>
 <td style="text-align: center;">T</td>
@@ -2278,7 +2468,7 @@ WIKIDOC TOCXSL -->
 <td style="text-align: center;">T</td>
 </tr>
 <tr class="even">
-<td>tache associ&#xE9;e non active</td>
+<td>tache enFonctionnement</td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;">F</td>
@@ -2287,7 +2477,7 @@ WIKIDOC TOCXSL -->
 <td style="text-align: center;">T</td>
 </tr>
 <tr class="odd">
-<td>tache associ&#xE9;e &#xE0; une autre activit&#xE9;</td>
+<td>tache associ&eacute;e &agrave; une autre activit&eacute;</td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
@@ -2296,7 +2486,7 @@ WIKIDOC TOCXSL -->
 <td style="text-align: center;">T</td>
 </tr>
 <tr class="even">
-<td>activit&#xE9; active</td>
+<td>activit&eacute; enFonctionnement</td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
@@ -2332,7 +2522,7 @@ WIKIDOC TOCXSL -->
 <td style="text-align: center;"></td>
 </tr>
 <tr class="even">
-<td>L&#xE8;ve une exception</td>
+<td>L&egrave;ve une exception</td>
 <td style="text-align: center;">OUI</td>
 <td style="text-align: center;">OUI</td>
 <td style="text-align: center;">OUI</td>
@@ -2341,7 +2531,7 @@ WIKIDOC TOCXSL -->
 <td style="text-align: center;">NON</td>
 </tr>
 <tr class="odd">
-<td>tache ajout&#xE9;e</td>
+<td>tache ajout&eacute;e</td>
 <td style="text-align: center;">NON</td>
 <td style="text-align: center;">NON</td>
 <td style="text-align: center;">NON</td>
@@ -2360,14 +2550,16 @@ WIKIDOC TOCXSL -->
 </tr>
 </tbody>
 </table>
-<h2 id="63-classe-t&#xE2;che">6.3 Classe <code>T&#xE2;che</code></h2>
+<div class="breakafter"></div>
+
+<h2 id="63-classe-t&acirc;che">6.3 Classe <code>T&acirc;che</code></h2>
 <blockquote>
-<p>M&#xE9;thode <code>Tache(String nom, String id, Activite activite)</code> de la classe <code>Tache</code></p>
+<p>M&eacute;thode <code>Tache(String nom, String id, Activite activite)</code> de la classe <code>Tache</code></p>
 </blockquote>
 <table>
 <thead>
 <tr class="header">
-<th>Num&#xE9;ro de test</th>
+<th>Num&eacute;ro de test</th>
 <th style="text-align: center;">1</th>
 <th style="text-align: center;">2</th>
 <th style="text-align: center;">3</th>
@@ -2401,7 +2593,7 @@ WIKIDOC TOCXSL -->
 <td style="text-align: center;">T</td>
 </tr>
 <tr class="even">
-<td>activite active</td>
+<td>activite enFonctionnement</td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
@@ -2457,7 +2649,7 @@ WIKIDOC TOCXSL -->
 <td style="text-align: center;"></td>
 </tr>
 <tr class="odd">
-<td>L&#xE8;ve une exception</td>
+<td>L&egrave;ve une exception</td>
 <td style="text-align: center;">OUI</td>
 <td style="text-align: center;">OUI</td>
 <td style="text-align: center;">OUI</td>
@@ -2465,7 +2657,7 @@ WIKIDOC TOCXSL -->
 <td style="text-align: center;">NON</td>
 </tr>
 <tr class="even">
-<td>Objet cr&#xE9;&#xE9;</td>
+<td>Objet cr&eacute;&eacute;</td>
 <td style="text-align: center;">NON</td>
 <td style="text-align: center;">NON</td>
 <td style="text-align: center;">NON</td>
@@ -2473,7 +2665,7 @@ WIKIDOC TOCXSL -->
 <td style="text-align: center;">OUI</td>
 </tr>
 <tr class="odd">
-<td>Activit&#xE9; modifi&#xE9;e</td>
+<td>Activit&eacute; modifi&eacute;e</td>
 <td style="text-align: center;">NON</td>
 <td style="text-align: center;">NON</td>
 <td style="text-align: center;">NON</td>
@@ -2491,45 +2683,56 @@ WIKIDOC TOCXSL -->
 </tbody>
 </table>
 <blockquote>
-<p>M&#xE9;thode <code>mettreALaCorbeille()</code> de la classe <code>Tache</code></p>
+<p>M&eacute;thode <code>mettreALaCorbeille(Corbeille corbeille)</code> de la classe <code>Tache</code></p>
 </blockquote>
 <table>
 <thead>
 <tr class="header">
-<th>Num&#xE9;ro de test</th>
+<th>Num&eacute;ro de test</th>
 <th style="text-align: center;">1</th>
+<th style="text-align: center;">2</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
+<td>corbeille non null</td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="even">
 <td></td>
 <td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
 </tr>
-<tr class="even">
-<td>L&#xE8;ve une exception</td>
+<tr class="odd">
+<td>L&egrave;ve une exception</td>
+<td style="text-align: center;">OUI</td>
 <td style="text-align: center;">NON</td>
 </tr>
+<tr class="even">
+<td>Objet mis &agrave; la corbeille</td>
+<td style="text-align: center;">NON</td>
+<td style="text-align: center;">OUI</td>
+</tr>
 <tr class="odd">
-<td>Objet mis &#xE0; la corbeille</td>
+<td>P&eacute;riode de travail mise &agrave; la corbeille</td>
+<td style="text-align: center;">NON</td>
 <td style="text-align: center;">OUI</td>
 </tr>
 <tr class="even">
-<td>Periode de travail mise &#xE0; la corbeille</td>
-<td style="text-align: center;">OUI</td>
-</tr>
-<tr class="odd">
 <td>Nombre de jeu de tests</td>
+<td style="text-align: center;">1</td>
 <td style="text-align: center;">1</td>
 </tr>
 </tbody>
 </table>
 <blockquote>
-<p>M&#xE9;thode <code>ajouterPeriodeDeTravail(PeriodeDeTravail periodeDeTravail)</code> de la classe <code>Tache</code></p>
+<p>M&eacute;thode <code>ajouterPeriodeDeTravail(PeriodeDeTravail periodeDeTravail)</code> de la classe <code>Tache</code></p>
 </blockquote>
 <table>
 <thead>
 <tr class="header">
-<th>Num&#xE9;ro de test</th>
+<th>Num&eacute;ro de test</th>
 <th style="text-align: center;">1</th>
 <th style="text-align: center;">2</th>
 <th style="text-align: center;">3</th>
@@ -2558,7 +2761,7 @@ WIKIDOC TOCXSL -->
 <td style="text-align: center;">T</td>
 </tr>
 <tr class="odd">
-<td>periodeDeTravail d&#xE9;j&#xE0; pr&#xE9;sente</td>
+<td>periodeDeTravail d&eacute;j&agrave; pr&eacute;sente</td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;">F</td>
 <td style="text-align: center;">T</td>
@@ -2567,7 +2770,7 @@ WIKIDOC TOCXSL -->
 <td style="text-align: center;">T</td>
 </tr>
 <tr class="even">
-<td>periodeDeTravail active</td>
+<td>periodeDeTravail enFonctionnement</td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;">F</td>
@@ -2576,7 +2779,7 @@ WIKIDOC TOCXSL -->
 <td style="text-align: center;">T</td>
 </tr>
 <tr class="odd">
-<td>periodeDeTravail associ&#xE9;e &#xE0; la m&#xEA;me t&#xE2;che</td>
+<td>periodeDeTravail associ&eacute;e &agrave; la m&ecirc;me t&acirc;che</td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
@@ -2585,7 +2788,7 @@ WIKIDOC TOCXSL -->
 <td style="text-align: center;">T</td>
 </tr>
 <tr class="even">
-<td>tache active</td>
+<td>tache enFonctionnement</td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
@@ -2621,7 +2824,7 @@ WIKIDOC TOCXSL -->
 <td style="text-align: center;"></td>
 </tr>
 <tr class="even">
-<td>L&#xE8;ve une exception</td>
+<td>L&egrave;ve une exception</td>
 <td style="text-align: center;">OUI</td>
 <td style="text-align: center;">OUI</td>
 <td style="text-align: center;">OUI</td>
@@ -2630,7 +2833,7 @@ WIKIDOC TOCXSL -->
 <td style="text-align: center;">NON</td>
 </tr>
 <tr class="odd">
-<td>periodeDeTravail ajout&#xE9;e</td>
+<td>periodeDeTravail ajout&eacute;e</td>
 <td style="text-align: center;">NON</td>
 <td style="text-align: center;">NON</td>
 <td style="text-align: center;">NON</td>
@@ -2649,16 +2852,73 @@ WIKIDOC TOCXSL -->
 </tr>
 </tbody>
 </table>
-<div class="breakafter"></div>
-
-<h2 id="64-classe-periodedetravail">6.4 Classe <code>PeriodeDeTravail</code></h2>
 <blockquote>
-<p>M&#xE9;thode <code>PeriodeDeTravail(Instant debut, Instant fin, Tache tache, Developpeur developpeur)</code> de la classe <code>PeriodeDeTravail</code></p>
+<p>M&eacute;thode <code>restaurer(Corbeille corbeille)</code> de la classe <code>Tache</code></p>
 </blockquote>
 <table>
 <thead>
 <tr class="header">
-<th>Num&#xE9;ro de test</th>
+<th>Num&eacute;ro de test</th>
+<th style="text-align: center;">1</th>
+<th style="text-align: center;">2</th>
+<th style="text-align: center;">3</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>corbeille non null</td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="even">
+<td>activit&eacute; enFonctionnement</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="even">
+<td>L&egrave;ve une exception</td>
+<td style="text-align: center;">OUI</td>
+<td style="text-align: center;">NON</td>
+<td style="text-align: center;">NON</td>
+</tr>
+<tr class="odd">
+<td>Objet restaur&eacute; de la corbeille</td>
+<td style="text-align: center;">NON</td>
+<td style="text-align: center;">NON</td>
+<td style="text-align: center;">OUI</td>
+</tr>
+<tr class="even">
+<td>P&eacute;riode de travail restaur&eacute; de la corbeille</td>
+<td style="text-align: center;">NON</td>
+<td style="text-align: center;">NON</td>
+<td style="text-align: center;">OUI</td>
+</tr>
+<tr class="odd">
+<td>Nombre de jeu de tests</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+</tr>
+</tbody>
+</table>
+<div class="breakafter"></div>
+
+<h2 id="64-classe-periodedetravail">6.4 Classe <code>PeriodeDeTravail</code></h2>
+<blockquote>
+<p>M&eacute;thode <code>PeriodeDeTravail(Instant debut, Instant fin, Tache tache, Developpeur developpeur)</code> de la classe <code>PeriodeDeTravail</code></p>
+</blockquote>
+<table>
+<thead>
+<tr class="header">
+<th>Num&eacute;ro de test</th>
 <th style="text-align: center;">1</th>
 <th style="text-align: center;">2</th>
 <th style="text-align: center;">3</th>
@@ -2712,7 +2972,7 @@ WIKIDOC TOCXSL -->
 <td style="text-align: center;">T</td>
 </tr>
 <tr class="even">
-<td>tache active</td>
+<td>tache enFonctionnement</td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
@@ -2738,7 +2998,7 @@ WIKIDOC TOCXSL -->
 <td style="text-align: center;">T</td>
 </tr>
 <tr class="even">
-<td>developpeur actif</td>
+<td>developpeur enFonctionnement</td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
@@ -2868,7 +3128,7 @@ WIKIDOC TOCXSL -->
 <td style="text-align: center;"></td>
 </tr>
 <tr class="even">
-<td>L&#xE8;ve une exception</td>
+<td>L&egrave;ve une exception</td>
 <td style="text-align: center;">OUI</td>
 <td style="text-align: center;">OUI</td>
 <td style="text-align: center;">OUI</td>
@@ -2881,7 +3141,7 @@ WIKIDOC TOCXSL -->
 <td style="text-align: center;">NON</td>
 </tr>
 <tr class="odd">
-<td>Objet cr&#xE9;&#xE9;</td>
+<td>Objet cr&eacute;&eacute;</td>
 <td style="text-align: center;">NON</td>
 <td style="text-align: center;">NON</td>
 <td style="text-align: center;">NON</td>
@@ -2894,7 +3154,7 @@ WIKIDOC TOCXSL -->
 <td style="text-align: center;">OUI</td>
 </tr>
 <tr class="even">
-<td>M&#xE9;thode <code>ajouterPeriodeDeTravail()</code> de tache appel&#xE9;e</td>
+<td>M&eacute;thode <code>ajouterPeriodeDeTravail()</code> de tache appel&eacute;e</td>
 <td style="text-align: center;">NON</td>
 <td style="text-align: center;">NON</td>
 <td style="text-align: center;">NON</td>
@@ -2907,7 +3167,7 @@ WIKIDOC TOCXSL -->
 <td style="text-align: center;">OUI</td>
 </tr>
 <tr class="odd">
-<td>M&#xE9;thode <code>ajouterPeriodeDeTravail()</code> de developpeur appel&#xE9;e</td>
+<td>M&eacute;thode <code>ajouterPeriodeDeTravail()</code> de developpeur appel&eacute;e</td>
 <td style="text-align: center;">NON</td>
 <td style="text-align: center;">NON</td>
 <td style="text-align: center;">NON</td>
@@ -2935,30 +3195,40 @@ WIKIDOC TOCXSL -->
 </tbody>
 </table>
 <blockquote>
-<p>M&#xE9;thode <code>mettreALaCorbeille()</code> de la classe <code>PeriodeDeTravail</code></p>
+<p>M&eacute;thode <code>mettreALaCorbeille(Corbeille corbeille)</code> de la classe <code>PeriodeDeTravail</code></p>
 </blockquote>
 <table>
 <thead>
 <tr class="header">
-<th>Num&#xE9;ro de test</th>
+<th>Num&eacute;ro de test</th>
 <th style="text-align: center;">1</th>
+<th style="text-align: center;">2</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
+<td>corbeille non null</td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">T</td>
+</tr>
+<tr class="even">
 <td></td>
 <td style="text-align: center;"></td>
-</tr>
-<tr class="even">
-<td>L&#xE8;ve une exception</td>
-<td style="text-align: center;">NON</td>
+<td style="text-align: center;"></td>
 </tr>
 <tr class="odd">
-<td>Objet mis &#xE0; la corbeille</td>
+<td>L&egrave;ve une exception</td>
 <td style="text-align: center;">OUI</td>
+<td style="text-align: center;">NON</td>
 </tr>
 <tr class="even">
+<td>Objet mis &agrave; la corbeille</td>
+<td style="text-align: center;">NON</td>
+<td style="text-align: center;">OUI</td>
+</tr>
+<tr class="odd">
 <td>Nombre de jeu de tests</td>
+<td style="text-align: center;">1</td>
 <td style="text-align: center;">1</td>
 </tr>
 </tbody>
@@ -2967,49 +3237,12 @@ WIKIDOC TOCXSL -->
 
 <h2 id="65-classe-corbeille">6.5 Classe <code>Corbeille</code></h2>
 <blockquote>
-<p>M&#xE9;thode <code>getInstance()</code> de la classe <code>Corbeille</code></p>
+<p>M&eacute;thode <code>ajouterALaCorbeille(ElementJetable elementJetable)</code> de la classe <code>Corbeille</code></p>
 </blockquote>
 <table>
 <thead>
 <tr class="header">
-<th>Num&#xE9;ro de test</th>
-<th style="text-align: center;">1</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td></td>
-<td style="text-align: center;"></td>
-</tr>
-<tr class="even">
-<td>invariant()</td>
-<td style="text-align: center;">T</td>
-</tr>
-<tr class="odd">
-<td></td>
-<td style="text-align: center;"></td>
-</tr>
-<tr class="even">
-<td>L&#xE8;ve une exception</td>
-<td style="text-align: center;">NON</td>
-</tr>
-<tr class="odd">
-<td>Retourne l'instance</td>
-<td style="text-align: center;">OUI</td>
-</tr>
-<tr class="even">
-<td>Nombre de jeu de tests</td>
-<td style="text-align: center;">1</td>
-</tr>
-</tbody>
-</table>
-<blockquote>
-<p>M&#xE9;thode <code>ajouterALaCorbeille(ElementJetable elementJetable)</code> de la classe <code>Corbeille</code></p>
-</blockquote>
-<table>
-<thead>
-<tr class="header">
-<th>Num&#xE9;ro de test</th>
+<th>Num&eacute;ro de test</th>
 <th style="text-align: center;">1</th>
 <th style="text-align: center;">2</th>
 </tr>
@@ -3031,12 +3264,12 @@ WIKIDOC TOCXSL -->
 <td style="text-align: center;"></td>
 </tr>
 <tr class="even">
-<td>L&#xE8;ve une exception</td>
+<td>L&egrave;ve une exception</td>
 <td style="text-align: center;">OUI</td>
 <td style="text-align: center;">NON</td>
 </tr>
 <tr class="odd">
-<td>Objet ajout&#xE9; &#xE0; la corbeille</td>
+<td>Objet ajout&eacute; &agrave; la corbeille</td>
 <td style="text-align: center;">NON</td>
 <td style="text-align: center;">OUI</td>
 </tr>
@@ -3048,12 +3281,12 @@ WIKIDOC TOCXSL -->
 </tbody>
 </table>
 <blockquote>
-<p>M&#xE9;thode <code>supprimerDeLaCorbeille(ElementJetable elementJetable)</code> de la classe <code>Corbeille</code></p>
+<p>M&eacute;thode <code>supprimerDeLaCorbeille(ElementJetable elementJetable)</code> de la classe <code>Corbeille</code></p>
 </blockquote>
 <table>
 <thead>
 <tr class="header">
-<th>Num&#xE9;ro de test</th>
+<th>Num&eacute;ro de test</th>
 <th style="text-align: center;">1</th>
 <th style="text-align: center;">2</th>
 </tr>
@@ -3075,12 +3308,12 @@ WIKIDOC TOCXSL -->
 <td style="text-align: center;"></td>
 </tr>
 <tr class="even">
-<td>L&#xE8;ve une exception</td>
+<td>L&egrave;ve une exception</td>
 <td style="text-align: center;">OUI</td>
 <td style="text-align: center;">NON</td>
 </tr>
 <tr class="odd">
-<td>Objet supprim&#xE9; de la corbeille</td>
+<td>Objet supprim&eacute; de la corbeille</td>
 <td style="text-align: center;">NON</td>
 <td style="text-align: center;">OUI</td>
 </tr>
@@ -3092,12 +3325,12 @@ WIKIDOC TOCXSL -->
 </tbody>
 </table>
 <blockquote>
-<p>M&#xE9;thode <code>getElementsJetable(Class&lt;T&gt; type)</code> de la classe <code>Corbeille</code></p>
+<p>M&eacute;thode <code>getElementsJetable(Class&lt;T&gt; type)</code> de la classe <code>Corbeille</code></p>
 </blockquote>
 <table>
 <thead>
 <tr class="header">
-<th>Num&#xE9;ro de test</th>
+<th>Num&eacute;ro de test</th>
 <th style="text-align: center;">1</th>
 <th style="text-align: center;">2</th>
 </tr>
@@ -3119,7 +3352,7 @@ WIKIDOC TOCXSL -->
 <td style="text-align: center;"></td>
 </tr>
 <tr class="even">
-<td>L&#xE8;ve une exception</td>
+<td>L&egrave;ve une exception</td>
 <td style="text-align: center;">OUI</td>
 <td style="text-align: center;">NON</td>
 </tr>
