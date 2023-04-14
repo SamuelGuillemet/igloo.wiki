@@ -1469,8 +1469,6 @@ WIKIDOC TOCXSL -->
 </tbody>
 </table>
 <p>Tests <code>7</code>:</p>
-<div class="breakafter"></div>
-
 <h3 id="afficher-les-d&eacute;veloppeurs-&agrave;-la-corbeille">Afficher les d&eacute;veloppeurs &agrave; la corbeille</h3>
 <h4 id="table-de-decision-12">Table de decision:</h4>
 <table>
@@ -1679,6 +1677,7 @@ WIKIDOC TOCXSL -->
 </tbody>
 </table>
 <p>Tests <code>9</code>:</p>
+<p>Par ailleurs la responsabilit&eacute; de condtion de restauratiopn a &eacute;t&eacute; d&eacute;port&eacute; dans les classes elles-m&ecirc;mes. Par exemple, la classe <code>Tache</code> a une m&eacute;thode <code>restaurer()</code> qui v&eacute;rifie si son activit&eacute; est en fonctionnement. Si c'est le cas, elle change son &eacute;tat et appelle sa m&eacute;thode <code>specificRestaurer()</code>. La m&eacute;thode <code>specificRestaurer()</code> dans les classes d'<code>ElementJetable</code> permet d'effectuer les op&eacute;rations plus sp&eacute;cifiques &agrave; chaque classe. Par exemple, la m&eacute;thode <code>specificRestaurer()</code> de la classe <code>Tache</code> appelle la m&eacute;thode <code>restaurer()</code> de ses p&eacute;riodes de travail.</p>
 <h1 id="3-conception">3 Conception</h1>
 <div class="wiki_only">
     <p>
@@ -1692,16 +1691,18 @@ WIKIDOC TOCXSL -->
 <h2 id="31-diagrammes-de-classes">3.1 Diagrammes de classes</h2>
 <p>Nous d&eacute;finissons ici les diagrammes de classes de notre projet. Le champ <code>enFonctionnement</code>indique si un &eacute;l&eacute;ment est dans la corbeille ou non.</p>
 <figure align="center">
-    <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/ClassDiagram/classDiagram_bis.png" alt="Diagramme de classes" width="55%">
+    <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/ClassDiagram/ClassDiagram.png" alt="Diagramme de classes" width="100%">
     <figcaption align="center">Fig.8 - Diagramme de classes</figcaption>
 </figure>
 
-<div class="breakafter"></div>
+<div class="separator"></div>
 
 <figure align="center">
     <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/ClassDiagram/otherClassDiagram.png" alt="Diagramme de classes" width="100%">
     <figcaption align="center">Fig.9 - Diagramme de classes suppl&eacute;mentaire</figcaption>
 </figure>
+
+<div class="breakafter"></div>
 
 <figure align="center">
     <img src="https://raw.githubusercontent.com/wiki/SamuelGuillemet/igloo/ClassDiagram/InterfaceDiagram.png" alt="Diagramme de classes" width="100%">
